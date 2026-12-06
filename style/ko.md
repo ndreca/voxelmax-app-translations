@@ -1,6 +1,6 @@
 # Voxel Max style guide · Korean (ko)
 
-Model: Apple's own Korean UI in iOS, iPadOS and macOS (Finder, 사진, Keynote, Freeform, Final Cut Pro, Pixelmator Pro). When in doubt, write what an Apple system app would show. Terms live in `Localization/glossary/ko.md`.
+Model: Apple's own Korean UI in iOS, iPadOS and macOS (Finder, 사진, Keynote, Freeform, Final Cut Pro, Pixelmator Pro). When in doubt, write what an Apple system app would show. Terms live in `glossary/ko.md`.
 
 ## Register and address
 - Full sentences (alerts, descriptions, help text, tooltips, VoiceOver hints, privacy strings) use the formal 합니다체, as Apple does: `장면을 저장할 수 없습니다.` `드래그하여 카메라를 회전합니다.`

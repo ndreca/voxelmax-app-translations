@@ -1,6 +1,6 @@
 # Voxel Max style guide · German (de)
 
-Model: Apple's own German UI in iOS, iPadOS and macOS (Finder, Fotos, Keynote, Motion, Final Cut Pro) and the German Apple Support pages. When in doubt, write what an Apple system app would show. Terms live in `Localization/glossary/de.md`.
+Model: Apple's own German UI in iOS, iPadOS and macOS (Finder, Fotos, Keynote, Motion, Final Cut Pro) and the German Apple Support pages. When in doubt, write what an Apple system app would show. Terms live in `glossary/de.md`.
 
 ## Form of address
 - Address the user with "du" (lower case: du, dein, dich, dir), as Apple's German system UI and Support pages do ("Mithilfe bestimmter Tastenkombinationen kannst du …", "Wähle „Format“ > „Formen und Linien“"). Never "Sie"/"Ihr"; machine drafts that use "Sie" are rewritten.

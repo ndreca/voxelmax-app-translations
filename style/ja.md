@@ -1,6 +1,6 @@
 # Voxel Max style guide · Japanese (ja)
 
-Model: Apple's own Japanese UI in iOS, iPadOS and macOS (Finder, Photos, Keynote, Motion, Final Cut Pro). When in doubt, write what an Apple system app would show. Terms live in `Localization/glossary/ja.md`.
+Model: Apple's own Japanese UI in iOS, iPadOS and macOS (Finder, Photos, Keynote, Motion, Final Cut Pro). When in doubt, write what an Apple system app would show. Terms live in `glossary/ja.md`.
 
 ## Register and address
 - Full sentences (alerts, descriptions, help text, tooltips, VoiceOver hints, privacy strings) use です/ます: 「シーンを保存できませんでした。」「ドラッグしてカメラを回転します。」

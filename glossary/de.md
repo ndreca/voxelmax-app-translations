@@ -2,7 +2,7 @@
 
 Use the platform terms below for standard commands and the Apple Motion terms for animation. Keep object names, user content, file extensions, product names, format names, and keyboard shortcut glyphs intact.
 
-Register, punctuation and button grammar are in `Localization/style/de.md` (du, infinitive commands, „…“ quotes, a space before …).
+Register, punctuation and button grammar are in `style/de.md` (du, infinitive commands, „…“ quotes, a space before …).
 
 Rendering “Outline” refers to the visible contour. The object tree uses “Hierarchy”. Animation “Key” is always “Keyframe”. Camera faces (Front, Back, Left, Right, Top, Bottom) are Vorne, Hinten, Links, Rechts, Oben, Unten; navigation “Back” is Zurück. “Asset” is a reusable model in the Asset-Manager and stays “Asset”; a scene “Object” is “Objekt”, a list “Item” is “Element”. Animation motion capture is “Aufnahme”; the Presenter screen recorder is “Bildschirmaufnahme”. Boolean combine modes follow Keynote (Verbinden, Überschneiden, Subtrahieren, Ausschließen). Apple's macOS menu wording wins over older glossary rows: Open Recent is „Benutzte Dokumente“, Clear Menu is „Einträge löschen“, Deselect All is „Auswahl aufheben“. The colour tool's Shuffle is „Zufällig anordnen“, so it never shares a root with the Mix modes (Mischung).
 

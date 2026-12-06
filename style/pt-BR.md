@@ -1,6 +1,6 @@
 # Voxel Max style guide · Brazilian Portuguese (pt-BR)
 
-Model: Apple's own Brazilian Portuguese UI in iOS, iPadOS and macOS (Finder, Arquivos, Fotos, Notas, Keynote, Final Cut Pro, Motion) and the pt-br Apple Support pages. When in doubt, write what an Apple system app would show. Decisions were checked against the pt-BR strings Apple ships in macOS 27 (`review/apple_terms.py pt-BR …`). Terms live in `Localization/glossary/pt-BR.md`.
+Model: Apple's own Brazilian Portuguese UI in iOS, iPadOS and macOS (Finder, Arquivos, Fotos, Notas, Keynote, Final Cut Pro, Motion) and the pt-br Apple Support pages. When in doubt, write what an Apple system app would show. Decisions were checked against the pt-BR strings Apple ships in macOS 27 (`review/apple_terms.py pt-BR …`). Terms live in `glossary/pt-BR.md`.
 
 ## Form of address
 - Address the user as "você" (seu, sua, seus, suas), as Apple's pt-BR UI does ("Você também pode…", "Deseja substituí-lo?"). Never "tu", never "o senhor".

@@ -1,6 +1,6 @@
 # Korean localization glossary
 
-Use Apple's Korean system terms for standard commands ([Apple Mac keyboard shortcuts](https://support.apple.com/ko-kr/102650)) and the Keynote / Final Cut Pro terms for animation. Keep object names, user content, file extensions, product names, format names and keyboard shortcut glyphs intact. Register, punctuation and button grammar are in `Localization/style/ko.md` (합니다 / 하십시오, noun-form commands, ‘ ’ quotes, no space before …).
+Use Apple's Korean system terms for standard commands ([Apple Mac keyboard shortcuts](https://support.apple.com/ko-kr/102650)) and the Keynote / Final Cut Pro terms for animation. Keep object names, user content, file extensions, product names, format names and keyboard shortcut glyphs intact. Register, punctuation and button grammar are in `style/ko.md` (합니다 / 하십시오, noun-form commands, ‘ ’ quotes, no space before …).
 
 Commands are nouns, as in Apple's menus: 복사, 삭제, 복제, 이름 변경, 열기, 닫기, 보기, 가리기. Show / Hide are 보기 / 가리기 (never 숨기기); a switch row "Show X" may read X 표시.
 

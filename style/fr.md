@@ -1,6 +1,6 @@
 # Voxel Max style guide · French (fr)
 
-Model: Apple's own French UI in iOS, iPadOS and macOS (Finder, Photos, Keynote, Final Cut Pro, Freeform) and the French Apple Support pages. When in doubt, write what an Apple system app would show. The decisions below were checked against the French strings Apple ships in macOS (AppKit, UIKit, Finder, Photos, Preview, Keynote, Final Cut Pro). Terms live in `Localization/glossary/fr.md`.
+Model: Apple's own French UI in iOS, iPadOS and macOS (Finder, Photos, Keynote, Final Cut Pro, Freeform) and the French Apple Support pages. When in doubt, write what an Apple system app would show. The decisions below were checked against the French strings Apple ships in macOS (AppKit, UIKit, Finder, Photos, Preview, Keynote, Final Cut Pro). Terms live in `glossary/fr.md`.
 
 ## Form of address
 - Address the user with "vous" (votre, vos), as Apple's French system UI does. Never "tu".

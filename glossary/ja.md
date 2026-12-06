@@ -1,6 +1,6 @@
 # Japanese localization glossary
 
-Use Apple's Japanese system terms for standard commands ([Apple Mac keyboard shortcuts](https://support.apple.com/ja-jp/102650)) and the Apple Motion / Final Cut Pro terms for animation. Keep object names, user content, file extensions, product names, format names and keyboard shortcut glyphs intact. Register, punctuation and button grammar are in `Localization/style/ja.md`.
+Use Apple's Japanese system terms for standard commands ([Apple Mac keyboard shortcuts](https://support.apple.com/ja-jp/102650)) and the Apple Motion / Final Cut Pro terms for animation. Keep object names, user content, file extensions, product names, format names and keyboard shortcut glyphs intact. Register, punctuation and button grammar are in `style/ja.md`.
 
 Buttons and menu items drop する (削除, 複製, 名前を変更); native verbs keep the dictionary form (開く, 閉じる, 書き出す, 読み込む, 取り消す, やり直す).
 

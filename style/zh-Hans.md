@@ -1,6 +1,6 @@
 # Voxel Max style guide · Simplified Chinese (zh-Hans)
 
-Model: Apple's own Simplified Chinese UI in iOS, iPadOS and macOS (Finder/访达, Photos, Keynote, Motion, Final Cut Pro). When in doubt, write what an Apple system app would show. Terms live in `Localization/glossary/zh-Hans.md`.
+Model: Apple's own Simplified Chinese UI in iOS, iPadOS and macOS (Finder/访达, Photos, Keynote, Motion, Final Cut Pro). When in doubt, write what an Apple system app would show. Terms live in `glossary/zh-Hans.md`.
 
 ## Register and address
 - Leave the subject out wherever the sentence works without it, as Apple does: `无法存储场景。`, `拖移以旋转相机。`

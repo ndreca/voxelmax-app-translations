@@ -1,6 +1,6 @@
 # Voxel Max style guide · Spanish (es)
 
-Model: Apple's own Spanish (Spain) UI in iOS, iPadOS and macOS (Finder, Archivos, Fotos, Keynote, Final Cut Pro, Motion) and the es-es Apple Support pages. The single `es` localisation is also what Latin American users see, so where Spain and Latin America differ we keep Apple's es-ES system word but avoid words that only exist on one side (no "ordenador", "vosotros", "coger"). When in doubt, write what an Apple system app would show. Terms live in `Localization/glossary/es.md`.
+Model: Apple's own Spanish (Spain) UI in iOS, iPadOS and macOS (Finder, Archivos, Fotos, Keynote, Final Cut Pro, Motion) and the es-es Apple Support pages. The single `es` localisation is also what Latin American users see, so where Spain and Latin America differ we keep Apple's es-ES system word but avoid words that only exist on one side (no "ordenador", "vosotros", "coger"). When in doubt, write what an Apple system app would show. Terms live in `glossary/es.md`.
 
 ## Form of address
 - Address the user with "tú" (tu, tus, te), as Apple's Spanish system UI and Support pages do ("Introduce tu contraseña", "Toca “OK”"). Never "usted" ("Seleccione", "Haga clic", "su escena") and never "vosotros"/"ustedes"; machine drafts in usted are rewritten.

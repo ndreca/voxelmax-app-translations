@@ -1,6 +1,6 @@
 # Voxel Max style guide · Italian (it)
 
-Model: Apple's own Italian UI in iOS, iPadOS and macOS (Finder, Foto, Note, Freeform, Keynote, Final Cut Pro) and the it-it Apple Support pages. When in doubt, write what an Apple system app would show. Every decision below was checked against the Italian strings Apple ships in macOS 27 (AppKit, UIKitCore for iOS and Mac Catalyst, Finder, Foto, Note, Keynote, Pages, Final Cut Pro, Pixelmator Pro): about 178,000 en→it pairs. Terms live in `Localization/glossary/it.md`.
+Model: Apple's own Italian UI in iOS, iPadOS and macOS (Finder, Foto, Note, Freeform, Keynote, Final Cut Pro) and the it-it Apple Support pages. When in doubt, write what an Apple system app would show. Every decision below was checked against the Italian strings Apple ships in macOS 27 (AppKit, UIKitCore for iOS and Mac Catalyst, Finder, Foto, Note, Keynote, Pages, Final Cut Pro, Pixelmator Pro): about 178,000 en→it pairs. Terms live in `glossary/it.md`.
 
 ## Form of address
 - Address the user with "tu" (tuo, tua, ti), as Apple's Italian system UI does ("Vuoi continuare l’esportazione?", "Tocca due volte per modificare"). Never "Lei" ("Selezioni", "Faccia clic", "la Sua scena") and never the impersonal infinitive for instructions ("Toccare per…", "Selezionare…"); machine drafts in those forms are rewritten.

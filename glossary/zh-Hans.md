@@ -1,6 +1,6 @@
 # Simplified Chinese localization glossary
 
-Use Apple's Simplified Chinese system terms for standard commands ([Apple Mac keyboard shortcuts](https://support.apple.com/zh-cn/102650)) and the Apple Motion / Final Cut Pro terms for animation. Keep object names, user content, file extensions, product names, format names and keyboard shortcut glyphs intact. Register, punctuation, spacing and button grammar are in `Localization/style/zh-Hans.md`.
+Use Apple's Simplified Chinese system terms for standard commands ([Apple Mac keyboard shortcuts](https://support.apple.com/zh-cn/102650)) and the Apple Motion / Final Cut Pro terms for animation. Keep object names, user content, file extensions, product names, format names and keyboard shortcut glyphs intact. Register, punctuation, spacing and button grammar are in `style/zh-Hans.md`.
 
 Apple's pairs: Copy 拷贝 / Duplicate 复制; Save 存储 (never 保存; Apple zh-cn: Command-S 存储, 存储为…, 未存储的更改); Undo 撤销 / Redo 重做; Share 共享; Choose 选取 / Select 选择; Remove 移除 / Delete 删除; Document 文稿; Finder 访达.
 

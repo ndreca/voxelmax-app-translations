@@ -1,6 +1,6 @@
 # Romanian localization glossary
 
-Use Apple's Romanian system wording (formal imperative for commands: Anulați, Partajați, Exportați) and the terms below for animation. Keep object names, user content, file extensions, product names, format names and keyboard shortcut glyphs intact. See `Localization/style/ro.md` for register, articles, plurals and punctuation.
+Use Apple's Romanian system wording (formal imperative for commands: Anulați, Partajați, Exportați) and the terms below for animation. Keep object names, user content, file extensions, product names, format names and keyboard shortcut glyphs intact. See `style/ro.md` for register, articles, plurals and punctuation.
 
 Rendering “Outline” is the visible contour (Contur). The object tree uses “Hierarchy” (Ierarhie).
 
