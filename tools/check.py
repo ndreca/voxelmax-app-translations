@@ -4,20 +4,18 @@ import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from placeholders import placeholders_match, self_test
+
 NS = {"x": "urn:oasis:names:tc:xliff:document:1.2"}
-PLACEHOLDER = re.compile(r"%(?:\d+\$)?[-+0#]*\d*(?:\.\d+)?(?:lld|llu|ld|lu|hhd|d|i|u|x|X|f|g|e|@|s|c|%)|%#@[A-Za-z0-9_]+@")
 MARKUP = re.compile(r"</?[a-z]+>")
 PROTECTED = ["Voxel Max", "Foundry", "MagicaVoxel", "Qubicle", "VoxEdit", "Blockbench", "VMAX", "VOX", "GLTF", "GLB", "OBJ", "FBX", "STL", "USDZ", "DAE", "SCNZ", "PNG", "MP4", "iCloud", "Apple Pencil"]
 CEDILLA = re.compile("[şţŞŢ]")
 
 
-def unpositioned(text):
-    return sorted(re.sub(r"\d+\$", "", p) for p in PLACEHOLDER.findall(text))
-
-
 def check(source, target, lang):
     problems = []
-    if unpositioned(source) != unpositioned(target):
+    if not placeholders_match(source, target):
         problems.append("placeholders differ from the English")
     if sorted(MARKUP.findall(source)) != sorted(MARKUP.findall(target)):
         problems.append("markup tags differ from the English")
@@ -42,6 +40,8 @@ def warnings(source, target):
 
 
 def main(paths):
+    if not self_test():
+        return 1
     failures = 0
     notes = 0
     files = [Path(p) for p in paths] or sorted(Path(__file__).resolve().parents[1].joinpath("languages").glob("*.xliff"))

@@ -1,0 +1,11 @@
+[
+  {"source": "%@%lld animations", "target": "%@%lld animacji", "valid": true, "why": "same order"},
+  {"source": "%lld keys · %@", "target": "%2$@ · %1$lld kluczy", "valid": true, "why": "a correct reorder"},
+  {"source": "%@%lld animations", "target": "%1$lld animacji %2$@", "valid": false, "why": "positions swap the types"},
+  {"source": "%@ and %@", "target": "%2$@ i %3$@", "valid": false, "why": "position 3 does not exist"},
+  {"source": "%@ and %lld", "target": "%1$@ i %lld", "valid": false, "why": "mixes numbered and unnumbered"},
+  {"source": "Broken %@", "target": "Zepsute %d", "valid": false, "why": "different type"},
+  {"source": "%lld of %lld", "target": "%1$lld z %1$lld", "valid": false, "why": "drops an argument"},
+  {"source": "100%% done %@", "target": "%@ gotowe w 100%%", "valid": true, "why": "literal percent is not an argument"},
+  {"source": "%#@frames@", "target": "%#@frames@", "valid": true, "why": "plural variable kept"}
+]
