@@ -2,7 +2,7 @@
 
 This guide is for anyone who speaks a language well and wants Voxel Max to read well in it: fixing a word, reviewing a whole language, or starting a new one. You don't need to write code.
 
-If you'd rather not use GitHub, write to contact@voxelmax.com with the screen, the current wording and your suggestion.
+To suggest a fix without editing files, open a [Translation problem](https://github.com/ndreca/voxelmax-app-translations/issues/new?template=translation-problem.yml) issue with the screen, the current wording and your suggestion.
 
 ## The files
 

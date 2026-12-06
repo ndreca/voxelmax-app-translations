@@ -155,11 +155,6 @@
       <trans-unit id="SHORTCUT_ADD_NEW_TITLE" xml:space="preserve">
         <source>New Scene</source>
         <target state="translated">Nuova scena</target>
-        <note>InfoPlist.strings
-  Voxel
-
-  Created by Adrian Andreca on 8/11/20.
-  Copyright © 2020 Adrian Andreca. All rights reserved.</note>
       </trans-unit>
       <trans-unit id="USDZ" xml:space="preserve">
         <source>USDZ</source>
@@ -7554,11 +7549,6 @@ Selezionalo nella scena o nel gestore risorse.</target>
       <trans-unit id="CreateDocument" xml:space="preserve">
         <source>New Scene</source>
         <target state="translated">Nuova scena</target>
-        <note>Localizable.strings
-  Voxel
-
-  Created by Adrian Andreca on 3/5/20.
-  Copyright © 2020 Adrian Andreca. All rights reserved.</note>
       </trans-unit>
       <trans-unit id="Created %@ ago" xml:space="preserve">
         <source>Created %@ ago</source>
