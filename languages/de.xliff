@@ -13173,6 +13173,11 @@ Erstelle eine Animation und lege im Zeitverlauf Posen fest.</target>
         <source>Voxel Max Scene render style.</source>
         <target state="translated">Renderstil der Voxel Max-Szene.</target>
       </trans-unit>
+      <trans-unit id="Voxel Max can no longer read “%@”. Open the folder that holds it again to restore access, then try again." xml:space="preserve">
+        <source>Voxel Max can no longer read “%@”. Open the folder that holds it again to restore access, then try again.</source>
+        <target state="translated">Voxel Max kann „%@“ nicht mehr lesen. Öffne den Ordner, der die Datei enthält, erneut, um den Zugriff wiederherzustellen, und versuche es dann noch einmal.</target>
+        <note>Message shown when a scene can’t be moved, exported or shared because Voxel Max lost access to it.</note>
+      </trans-unit>
       <trans-unit id="Voxel Max can’t open this type of file." xml:space="preserve">
         <source>Voxel Max can’t open this type of file.</source>
         <target state="translated">Voxel Max kann diesen Dateityp nicht öffnen.</target>

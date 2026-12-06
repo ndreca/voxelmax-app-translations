@@ -13029,6 +13029,11 @@ Create an animation, then set poses over time.</source>
         <source>Voxel Max Scene render style.</source>
         <target state="translated">Voxel Max 장면의 렌더링 스타일입니다.</target>
       </trans-unit>
+      <trans-unit id="Voxel Max can no longer read “%@”. Open the folder that holds it again to restore access, then try again." xml:space="preserve">
+        <source>Voxel Max can no longer read “%@”. Open the folder that holds it again to restore access, then try again.</source>
+        <target state="translated">Voxel Max에서 더 이상 ‘%@’을(를) 읽을 수 없습니다. 접근 권한을 복원하려면 해당 항목이 있는 폴더를 다시 연 다음 다시 시도하십시오.</target>
+        <note>Message shown when a scene can’t be moved, exported or shared because Voxel Max lost access to it.</note>
+      </trans-unit>
       <trans-unit id="Voxel Max can’t open this type of file." xml:space="preserve">
         <source>Voxel Max can’t open this type of file.</source>
         <target state="translated">Voxel Max에서 이 유형의 파일을 열 수 없습니다.</target>

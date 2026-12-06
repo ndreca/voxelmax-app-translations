@@ -13317,6 +13317,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>Voxel Max Scene render style.</source>
         <target state="translated">Stilul de randare al scenei Voxel Max.</target>
       </trans-unit>
+      <trans-unit id="Voxel Max can no longer read “%@”. Open the folder that holds it again to restore access, then try again." xml:space="preserve">
+        <source>Voxel Max can no longer read “%@”. Open the folder that holds it again to restore access, then try again.</source>
+        <target state="translated">Voxel Max nu mai poate citi „%@”. Deschideți din nou dosarul care îl conține pentru a restabili accesul, apoi încercați din nou.</target>
+        <note>Message shown when a scene can’t be moved, exported or shared because Voxel Max lost access to it.</note>
+      </trans-unit>
       <trans-unit id="Voxel Max can’t open this type of file." xml:space="preserve">
         <source>Voxel Max can’t open this type of file.</source>
         <target state="translated">Voxel Max nu poate deschide acest tip de fișier.</target>

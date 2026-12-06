@@ -4552,6 +4552,7 @@
   "Voxel Max Feedback": "Voxel Max Feedback",
   "Voxel Max Scene meshing mode.": "Voxel Max Scene meshing mode.",
   "Voxel Max Scene render style.": "Voxel Max Scene render style.",
+  "Voxel Max can no longer read “%@”. Open the folder that holds it again to restore access, then try again.": "Voxel Max can no longer read “%@”. Open the folder that holds it again to restore access, then try again.",
   "Voxel Max can’t open this type of file.": "Voxel Max can’t open this type of file.",
   "Voxel Max closed unexpectedly while using a translation pack, so the pack was removed.": "Voxel Max closed unexpectedly while using a translation pack, so the pack was removed.",
   "Voxel Max couldn’t access this file.": "Voxel Max couldn’t access this file.",
