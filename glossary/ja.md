@@ -4,7 +4,7 @@ Use Apple's Japanese system terms for standard commands ([Apple Mac keyboard sho
 
 Buttons and menu items drop する (削除, 複製, 名前を変更); native verbs keep the dictionary form (開く, 閉じる, 書き出す, 読み込む, 取り消す, やり直す).
 
-“Key” means an animation key (キー); a physical keyboard key is also キー, made clear by context (Returnキー). Rendering “Outline” is the visible contour (輪郭線); the object tree is the アウトライン. Camera faces (Front, Back, Left, Right, Top, Bottom) use the drafting view names 正面, 背面, 左側面, 右側面, 上面, 底面; navigation “Back” is 戻る. Animation motion capture is 記録 (Apple Motion); the Presenter screen recorder is 収録 (画面収録). Error titles of the form “X Not Changed/Moved/Pasted” read 「Xを変更できませんでした」.
+“Key” means an animation key and is always キーフレーム, as in Apple Motion and Final Cut Pro (キーフレームを追加, %lld個のキーフレーム, 次のキーフレーム, プライマリキーフレーム, Keyed キーフレームあり); never bare キー, which readers take for a keyboard key. キー alone is reserved for physical keyboard keys (Returnキー, Shiftキー, ⌘キー). “Animation keys” is also just キーフレーム (not アニメーションキー). Rendering “Outline” is the visible contour (輪郭線); the object tree is the アウトライン. Camera faces (Front, Back, Left, Right, Top, Bottom) use the drafting view names 正面, 背面, 左側面, 右側面, 上面, 底面; navigation “Back” is 戻る. Animation motion capture is 記録 (Apple Motion); the Presenter screen recorder is 収録 (画面収録). Error titles of the form “X Not Changed/Moved/Pasted” read 「Xを変更できませんでした」.
 
 ## Terminology
 
@@ -65,6 +65,7 @@ Buttons and menu items drop する (削除, 複製, 名前を変更); native ver
 | Bottom (camera face) | 底面 |
 | Brush | ブラシ |
 | Brush Size | ブラシサイズ |
+| Decrease / Increase Brush Size | ブラシサイズを縮小 / ブラシサイズを拡大 |
 | Brush Texture | ブラシテクスチャ |
 | Brush Type | ブラシの種類 |
 | Build (version) | ビルド |
@@ -114,10 +115,10 @@ Buttons and menu items drop する (削除, 複製, 名前を変更); native ver
 | Continuous | 連続 |
 | Contract (selection) | 縮小 |
 | Copy | コピー |
-| Copy Key | キーをコピー |
+| Copy Key | キーフレームをコピー |
 | Copy Palette | パレットをコピー |
 | Copy Pose | ポーズをコピー |
-| Copy Selected Keys | 選択したキーをコピー |
+| Copy Selected Keys | 選択したキーフレームをコピー |
 | Counterclockwise | 反時計回り |
 | Create | 作成 |
 | Create New Scene | 新規シーンを作成 |
@@ -160,7 +161,7 @@ Buttons and menu items drop する (削除, 複製, 名前を変更); native ver
 | Emission (glTF) | 発光 |
 | Edit | 編集 |
 | Edit Color | カラーを編集 |
-| Edit Keys | キーを編集 |
+| Edit Keys | キーフレームを編集 |
 | Edit Material | マテリアルを編集 |
 | Edit Object | オブジェクトを編集 |
 | Edit Palette | パレットを編集 |
@@ -176,6 +177,7 @@ Buttons and menu items drop する (削除, 複製, 名前を変更); native ver
 | Erase | 消去 |
 | Erase Tool | 消去ツール |
 | Error | エラー |
+| Error: %@ | エラー：%@ (full-width colon in Japanese text) |
 | ETA (progress) | 残り |
 | Execute Command | コマンドを実行 |
 | Exit | 終了 |
@@ -220,6 +222,8 @@ Buttons and menu items drop する (削除, 複製, 名前を変更); native ver
 | Front (camera face) | 正面 |
 | Full Screen | フルスクリーン |
 | Gallery | ギャラリー |
+| Grain (film grain, renderer) | グレイン (never 粒子) |
+| Grain Intensity | グレインの強度 |
 | Geometry | ジオメトリ |
 | Gesture | ジェスチャ |
 | Gizmo | ギズモ |
@@ -260,12 +264,13 @@ Buttons and menu items drop する (削除, 複製, 名前を変更); native ver
 | Joint | 関節 |
 | Joint Type | 関節の種類 |
 | Keep Editing | 編集を続ける |
-| Key | キー |
+| Key (animation) | キーフレーム |
+| Key (keyboard) | キー (Returnキー) |
 | Keyboard Shortcuts | キーボードショートカット |
 | Keyframe | キーフレーム |
 | Keyframes | キーフレーム |
-| Keys | キー |
-| Keyed | キーあり |
+| Keys (animation) | キーフレーム |
+| Keyed | キーフレームあり |
 | Keep (conflict resolution) | 保持 |
 | Keep Direction | 向きを維持 |
 | Keep End Direction | 先端の向きを維持 |
@@ -286,7 +291,7 @@ Buttons and menu items drop する (削除, 複製, 名前を変更); native ver
 | Lock | ロック |
 | Loop | ループ |
 | Loop preview range | プレビュー範囲をループ |
-| Loop selected keys | 選択したキーをループ |
+| Loop selected keys | 選択したキーフレームをループ |
 | Magic Mouse | Magic Mouse |
 | Manual | 手動 |
 | Manual Mix | 手動ミックス |
@@ -304,7 +309,7 @@ Buttons and menu items drop する (削除, 複製, 名前を変更); native ver
 | Motion Blur | モーションブラー |
 | Motion Preview | モーションプレビュー |
 | Move | 移動 |
-| Move Selected Keys to Frame | 選択したキーを指定フレームに移動 |
+| Move Selected Keys to Frame | 選択したキーフレームを指定フレームに移動 |
 | Naive (mesher) | ナイーブ |
 | Name | 名前 |
 | Navigate | ナビゲート |
@@ -315,15 +320,15 @@ Buttons and menu items drop する (削除, 複製, 名前を変更); native ver
 | New Scene | 新規シーン |
 | Next | 次へ |
 | Next Animation Frame | 次のアニメーションフレーム |
-| Next Key | 次のキー |
+| Next Key | 次のキーフレーム |
 | No Animation Selected | アニメーションが選択されていません |
-| No keys yet | キーはまだありません |
+| No keys yet | キーフレームはまだありません |
 | No Tooltips | ツールヒントなし |
 | None | なし |
 | Not selected | 未選択 |
 | Object | オブジェクト |
 | Object Editor | オブジェクトエディタ |
-| Object Capture subject | 被写体 |
+| Object Capture subject (the physical thing being scanned) | 被写体; the capture mode name stays オブジェクトモード |
 | Object Properties | オブジェクトのプロパティ |
 | Objects | オブジェクト |
 | Off | オフ |
@@ -341,7 +346,7 @@ Buttons and menu items drop する (削除, 複製, 名前を変更); native ver
 | Opening project… | プロジェクトを開いています… |
 | Options | オプション |
 | Order | 並び順 |
-| Orthographic (projection) | 平行投影 |
+| Orthographic (projection) | 平行投影 (never 正投影) |
 | Outline (rendering contour) | 輪郭線 |
 | Outline (scene tree) | アウトライン |
 | Outline Hierarchy | 階層 |
@@ -353,7 +358,7 @@ Buttons and menu items drop する (削除, 複製, 名前を変更); native ver
 | Part | パーツ |
 | Parts | パーツ |
 | Paste | ペースト |
-| Paste Keys at Playhead | 再生ヘッドの位置にキーをペースト |
+| Paste Keys at Playhead | 再生ヘッドの位置にキーフレームをペースト |
 | Paste Palette | パレットをペースト |
 | Pause | 一時停止 |
 | Pause animation | アニメーションを一時停止 |
@@ -379,6 +384,7 @@ Buttons and menu items drop する (削除, 複製, 名前を変更); native ver
 | Preferred Frame Rate | 優先フレームレート |
 | Presenter | プレゼンター |
 | Presenter View | プレゼンター表示 |
+| Present (menu title) | プレゼンテーション |
 | Preset | プリセット |
 | Pressure (pen) | 筆圧 |
 | Preview | プレビュー |
@@ -387,10 +393,10 @@ Buttons and menu items drop する (削除, 複製, 名前を変更); native ver
 | Preview unavailable | プレビューを利用できません |
 | Previous | 前へ |
 | Previous Animation Frame | 前のアニメーションフレーム |
-| Previous Key | 前のキー |
+| Previous Key | 前のキーフレーム |
 | Primary | プライマリ |
-| Primary Key | プライマリキー |
-| Primary key | プライマリキー |
+| Primary Key | プライマリキーフレーム |
+| Primary key | プライマリキーフレーム |
 | Privacy Policy | プライバシーポリシー |
 | Process | 処理 |
 | Processing | 処理中… |
@@ -460,7 +466,7 @@ Buttons and menu items drop する (削除, 複製, 名前を変更); native ver
 | Seed | シード |
 | Select | 選択 |
 | Select All | すべてを選択 |
-| Select All Keys | すべてのキーを選択 |
+| Select All Keys | すべてのキーフレームを選択 |
 | Select Objects | オブジェクトを選択 |
 | Select Parts | パーツを選択 |
 | Selected | 選択済み |
@@ -472,7 +478,7 @@ Buttons and menu items drop する (削除, 複製, 名前を変更); native ver
 | Settings | 設定 |
 | Shadows | 影 |
 | Share | 共有 |
-| Share 2D / 3D / Voxel | 2Dで共有 / 3Dで共有 / ボクセルで共有 |
+| Share 2D / 3D / Voxel | 2D形式で共有 / 3D形式で共有 / ボクセル形式で共有 |
 | Share Scene | シーンを共有 |
 | Shortcuts | ショートカット |
 | Show | 表示 |

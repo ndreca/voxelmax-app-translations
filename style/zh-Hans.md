@@ -3,9 +3,9 @@
 Model: Apple's own Simplified Chinese UI in iOS, iPadOS and macOS (Finder/访达, Photos, Keynote, Motion, Final Cut Pro). When in doubt, write what an Apple system app would show. Terms live in `Localization/glossary/zh-Hans.md`.
 
 ## Register and address
-- Leave the subject out wherever the sentence works without it, as Apple does: `无法保存场景。`, `拖移以旋转相机。`
+- Leave the subject out wherever the sentence works without it, as Apple does: `无法存储场景。`, `拖移以旋转相机。`
 - When the user must be named, use 您 (as macOS and Apple's permission prompts do: `您的更改将会丢失。`). Never 你.
-- Requests use 请 only where the English asks the user to do something: `请输入名称。`, `请先在最新版 VoxEdit 中打开并保存该项目。` Plain descriptions need no 请.
+- Requests use 请 only where the English asks the user to do something: `请输入名称。`, `请先在最新版 VoxEdit 中打开并存储该项目。` Plain descriptions need no 请.
 - VoiceOver hints: English "Activate to …" becomes `激活以…` (激活以选择此关键帧). Announcements of a finished action use 已… (已添加到所选内容, 已开始录制表演).
 - Technical error strings (export, runtime, glTF) stay precise and plain: `…不明确`, `找不到…`, `缺少…`, `…无效`, `…不可用`, `不支持…`. Matrix is 矩阵, transform is 变换, actor is 角色, runtime is 运行时, node is 节点, root is 根, authored is 已创作的, emission is 自发光, "not qualified" is 不受支持 / 尚不支持. Add 。 only when the English sentence has a period.
 
@@ -21,8 +21,8 @@ Model: Apple's own Simplified Chinese UI in iOS, iPadOS and macOS (Finder/访达
 - Format labels put the format first, Latin names unchanged: PNG 图像, GIF 动画, VMAX 素材包, Autodesk FBX.
 
 ## Progress and status
-- Progress uses Apple's 正在… pattern with the single …: 正在加载…, 正在导出…, 正在保存…, 正在处理…, 正在准备…, 正在渲染…, 正在下载…, 正在打开项目…. Without an English ellipsis the status keeps none (正在处理, 正在录制, 正在确认).
-- Finished states use 已… (已保存, 已拷贝, 已删除, 已取消); short badges may use a noun or adjective (完成, 就绪, 不可用, 失败, 成功).
+- Progress uses Apple's 正在… pattern with the single …: 正在加载…, 正在导出…, 正在存储…, 正在处理…, 正在准备…, 正在渲染…, 正在下载…, 正在打开项目…. Without an English ellipsis the status keeps none (正在处理, 正在录制, 正在确认).
+- Finished states use 已… (已存储, 已拷贝, 已删除, 已取消); short badges may use a noun or adjective (完成, 就绪, 不可用, 失败, 成功).
 - Errors: `无法…。` for failures and for things that are not possible.
 - Alert titles of the form "Keys Not Moved", "Interpolation Not Changed", "Animation Not Duplicated" read `无法移动关键帧`, `无法更改插值`, `无法复制动画`.
 - Validation messages ("Enter a name", "Choose a speed from 0.05 to 20") read `请输入名称`, `请选择 0.05 到 20 之间的速度`; ranges in compact labels use – as in English (0–%lld).
@@ -33,7 +33,7 @@ Model: Apple's own Simplified Chinese UI in iOS, iPadOS and macOS (Finder/访达
 - Quote UI names, menu items and user-entered names with “ ” (Apple's zh-Hans quotes): 轻点“完成”，确定要删除“%@”吗？ Never corner quotes or ASCII "".
 - Questions end with ？. Avoid ！ unless the English is an exclamation that must stay one.
 - Fragments (labels, buttons, short status) take no 。; full sentences end with 。. Tooltips and Settings subtitles mirror the English final period.
-- Apple's zh-Hans UI puts one half-width space between Chinese and Latin words or Arabic numerals: 在访达中显示, 打开 IK, 保存到 iCloud 云盘, 3 个对象, 第 %@ 帧, %.2f 秒, Foundry 模型. No space next to full-width punctuation (“Foundry”的设置, IK：打开).
+- Apple's zh-Hans UI puts one half-width space between Chinese and Latin words or Arabic numerals: 在访达中显示, 打开 IK, 存储到 iCloud 云盘, 3 个对象, 第 %@ 帧, %.2f 秒, Foundry 模型. No space next to full-width punctuation (“Foundry”的设置, IK：打开).
 - Number, ID and axis placeholders (%lld, %d, %.2f, a frame number, an identifier or axis letter in %@) take that space on both sides where they meet Chinese text. Name and text placeholders (%@ for a part, channel, interpolation or tool name) take no space: 添加%@关键帧, %@的值, %@通道; in full sentences quote user-entered names: 无法打开“%@”。
 - Separators copied from English layout strings stay as they are, with their spaces: " · ", " → ", " – ", "%@ - %@". Never double spaces. Leading and trailing spaces in the English are kept.
 - Pure format strings with no words (%@, %@ %@, %@, %@) stay unchanged.
@@ -75,4 +75,4 @@ Model: Apple's own Simplified Chinese UI in iOS, iPadOS and macOS (Finder/访达
 - 你 instead of 您 or no subject; 的 chains; 进行/执行 padding in buttons; repeated words (自动自动, 连续连续).
 - Literal word sense: Key 钥匙/键 → 关键帧, Frame 框架 → 帧, Channel 频道 → 通道, Actor 演员 → 角色, Bake 烤 → 烘焙, Order 订单 → 顺序, Editor 编辑 → 编辑器, Resume 简历 → 继续, Scale 天平 → 缩放, Tap 磁带 → 轻点, Emission 发射 → 自发光, Contract 合同 → 收缩.
 - Half-width , : ( ) ? in Chinese text, three dots, double spaces and stray spaces around name placeholders.
-- Progress text as a bare noun (加载 → 正在加载…); Copy as 复制 (复制 is Duplicate; Copy is 拷贝); Save as 保存 (Apple uses 保存); Rename as 重命名 (Apple uses 重新命名); Share as 分享 (Apple uses 共享).
+- Progress text as a bare noun (加载 → 正在加载…); Copy as 复制 (复制 is Duplicate; Copy is 拷贝); Save as 保存 (Apple uses 存储: 存储, 存储为…, 存储副本…, 已存储, 未存储); Rename as 重命名 (Apple uses 重新命名); Share as 分享 (Apple uses 共享).

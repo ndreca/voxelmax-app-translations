@@ -429,6 +429,7 @@ Where a row lists two forms, the first is the command (button, menu item), the s
 | Transparency | Transparență |
 | Unavailable | Indisponibil |
 | Undo | Infirmați |
+| Undo (noun, running text: "on undo", "undo history", "can't be undone") | infirmare ("la infirmare", "istoricul de infirmare", "nu poate fi infirmat"); never "anulare", which is Cancel |
 | Undo/Redo | Infirmați/Refaceți |
 | Ungroup | Degrupați |
 | Unlock | Deblocați |
@@ -480,7 +481,7 @@ Where a row lists two forms, the first is the command (button, menu item), the s
 | Performance (Perform take) | Interpretare |
 | Pressure High / Medium / Low | Presiune ridicată / medie / scăzută |
 | Qualified (developer errors) | Validat |
-| Required runtime (developer errors) | Rulare necesară |
+| Runtime / Required runtime (developer errors) | mediu de rulare / mediul de rulare necesar ("Pachetul mediului de rulare necesar"); "at runtime" as a modifier stays "la rulare" / "de rulare" |
 | Resume | Reluați |
 | Revert | Reveniți |
 | Seed (random generation) | Seed |
@@ -534,7 +535,7 @@ Where a row lists two forms, the first is the command (button, menu item), the s
 | Experimental Renderer | Motor de randare experimental |
 | Render Mode | Mod de randare |
 | Replay (Presenter) | Reluare |
-| 360 Spin / 360 Spin CCW | Rotire 360 / Rotire 360 antiorară |
+| 360 Spin / 360 Spin CCW | Rotire 360° / Rotire 360° antiorară |
 | View Cube | cub de vizualizare |
 | Bookmarks (camera, palette, settings) | Marcaje |
 | Slices (PNG export) | Secțiuni |
@@ -544,7 +545,9 @@ Where a row lists two forms, the first is the command (button, menu item), the s
 | Token (Replicate) | Token |
 | Example Scenes | Scene exemplu |
 | Object Capture (menu item) | Captură de obiect |
-| Trim start / Trim end (recording) | Tăiați începutul / Tăiați sfârșitul |
+| Trim start / Trim end (recording) | Scurtați începutul / Scurtați sfârșitul (Apple ro: Trim = Scurtați) |
+| Select All Clones | Selectare toate clonele |
+| Number sign "#" before an index (Material #%@, Camera #%@) | nr. ("Material nr. %@", "Culoare nr. %@ copiată"); a literal "#" stays only in hex colour strings |
 | Clear Menu (Open Recent) | Goliți meniul |
 | Untitled | Fără titlu |
 | Build (version number) | Compilare |

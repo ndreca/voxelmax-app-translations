@@ -29,12 +29,12 @@
       </trans-unit>
       <trans-unit id="Open recent document in ${applicationName}|==|phrase.1" xml:space="preserve">
         <source>Open recent document in ${applicationName}</source>
-        <target state="translated">Deschide documentul recent în ${applicationName}</target>
+        <target state="translated">Deschide un document recent în ${applicationName}</target>
         <note>Siri phrase: one of several alternative ways to say this command. The variants in your language need not match the English ones line by line; leave a variant empty if your language needs fewer. Keep ${applicationName} and ${target} as they are.</note>
       </trans-unit>
       <trans-unit id="Open recent document in ${applicationName}|==|phrase.2" xml:space="preserve">
         <source>Open recent file in ${applicationName}</source>
-        <target state="translated">Deschide fișierul recent în ${applicationName}</target>
+        <target state="translated">Deschide un fișier recent în ${applicationName}</target>
         <note>Siri phrase: one of several alternative ways to say this command. The variants in your language need not match the English ones line by line; leave a variant empty if your language needs fewer. Keep ${applicationName} and ${target} as they are.</note>
       </trans-unit>
       <trans-unit id="Open recent document in ${applicationName}|==|phrase.3" xml:space="preserve">
@@ -49,22 +49,22 @@
       </trans-unit>
       <trans-unit id="Open recent document in ${applicationName}|==|phrase.5" xml:space="preserve">
         <source>Open recent ${applicationName} scene</source>
-        <target state="translated">Deschide scena recentă din ${applicationName}</target>
+        <target state="translated">Deschide o scenă recentă din ${applicationName}</target>
         <note>Siri phrase: one of several alternative ways to say this command. The variants in your language need not match the English ones line by line; leave a variant empty if your language needs fewer. Keep ${applicationName} and ${target} as they are.</note>
       </trans-unit>
       <trans-unit id="Execute command in ${applicationName}|==|phrase.1" xml:space="preserve">
         <source>Execute command in ${applicationName}</source>
-        <target state="translated">Execută comanda în ${applicationName}</target>
+        <target state="translated">Execută o comandă în ${applicationName}</target>
         <note>Siri phrase: one of several alternative ways to say this command. The variants in your language need not match the English ones line by line; leave a variant empty if your language needs fewer. Keep ${applicationName} and ${target} as they are.</note>
       </trans-unit>
       <trans-unit id="Execute command in ${applicationName}|==|phrase.2" xml:space="preserve">
         <source>Run command in ${applicationName}</source>
-        <target state="translated">Rulează comanda în ${applicationName}</target>
+        <target state="translated">Rulează o comandă în ${applicationName}</target>
         <note>Siri phrase: one of several alternative ways to say this command. The variants in your language need not match the English ones line by line; leave a variant empty if your language needs fewer. Keep ${applicationName} and ${target} as they are.</note>
       </trans-unit>
       <trans-unit id="Execute command in ${applicationName}|==|phrase.3" xml:space="preserve">
         <source>Open command in ${applicationName}</source>
-        <target state="translated">Deschide comanda în ${applicationName}</target>
+        <target state="translated">Deschide o comandă în ${applicationName}</target>
         <note>Siri phrase: one of several alternative ways to say this command. The variants in your language need not match the English ones line by line; leave a variant empty if your language needs fewer. Keep ${applicationName} and ${target} as they are.</note>
       </trans-unit>
       <trans-unit id="Execute command in ${applicationName}|==|phrase.4" xml:space="preserve">
@@ -309,6 +309,41 @@
         <source>%@ resource %@ needs packaged data before playback.</source>
         <target state="translated">Resursa %@ „%@” necesită date incluse în pachet înainte de redare.</target>
       </trans-unit>
+      <trans-unit id="%@ s" xml:space="preserve">
+        <source>%@ s</source>
+        <target state="translated">%@ s</target>
+        <note>Keyframe subtitle: the key's time in seconds, with the short unit for seconds</note>
+      </trans-unit>
+      <trans-unit id="%@ s · %lld frames · %@ fps|==|plural.one" xml:space="preserve">
+        <source>%@ s · %lld frame · %@ fps</source>
+        <target state="translated">%@ s · %lld cadru · %@ fps</target>
+        <note>Exporter summary: the movie length in seconds, its frame count and its average frame rate</note>
+      </trans-unit>
+      <trans-unit id="%@ s · %lld frames · %@ fps|==|plural.few" xml:space="preserve">
+        <source>%@ s · %lld frames · %@ fps</source>
+        <target state="translated">%@ s · %lld cadre · %@ fps</target>
+        <note>Exporter summary: the movie length in seconds, its frame count and its average frame rate</note>
+      </trans-unit>
+      <trans-unit id="%@ s · %lld frames · %@ fps|==|plural.other" xml:space="preserve">
+        <source>%@ s · %lld frames · %@ fps</source>
+        <target state="translated">%@ s · %lld de cadre · %@ fps</target>
+        <note>Exporter summary: the movie length in seconds, its frame count and its average frame rate</note>
+      </trans-unit>
+      <trans-unit id="%@ seconds · %lld tracks|==|plural.one" xml:space="preserve">
+        <source>%@ seconds · %lld track</source>
+        <target state="translated">%@ s · %lld pistă</target>
+        <note>Animation Settings note: the animation's length in seconds and how many tracks it has</note>
+      </trans-unit>
+      <trans-unit id="%@ seconds · %lld tracks|==|plural.few" xml:space="preserve">
+        <source>%@ seconds · %lld tracks</source>
+        <target state="translated">%@ s · %lld piste</target>
+        <note>Animation Settings note: the animation's length in seconds and how many tracks it has</note>
+      </trans-unit>
+      <trans-unit id="%@ seconds · %lld tracks|==|plural.other" xml:space="preserve">
+        <source>%@ seconds · %lld tracks</source>
+        <target state="translated">%@ s · %lld de piste</target>
+        <note>Animation Settings note: the animation's length in seconds and how many tracks it has</note>
+      </trans-unit>
       <trans-unit id="%@ value" xml:space="preserve">
         <source>%@ value</source>
         <target state="translated">Valoarea %@</target>
@@ -317,6 +352,21 @@
       <trans-unit id="%@ · %@" xml:space="preserve">
         <source>%@ · %@</source>
         <target state="translated">%@ · %@</target>
+      </trans-unit>
+      <trans-unit id="%@ · %@ seconds · %lld tracks|==|plural.one" xml:space="preserve">
+        <source>%@ · %@ seconds · %lld track</source>
+        <target state="translated">%@ · %@ s · %lld pistă</target>
+        <note>Rename Animation subtitle: the animation's name, its length in seconds and how many tracks it has</note>
+      </trans-unit>
+      <trans-unit id="%@ · %@ seconds · %lld tracks|==|plural.few" xml:space="preserve">
+        <source>%@ · %@ seconds · %lld tracks</source>
+        <target state="translated">%@ · %@ s · %lld piste</target>
+        <note>Rename Animation subtitle: the animation's name, its length in seconds and how many tracks it has</note>
+      </trans-unit>
+      <trans-unit id="%@ · %@ seconds · %lld tracks|==|plural.other" xml:space="preserve">
+        <source>%@ · %@ seconds · %lld tracks</source>
+        <target state="translated">%@ · %@ s · %lld de piste</target>
+        <note>Rename Animation subtitle: the animation's name, its length in seconds and how many tracks it has</note>
       </trans-unit>
       <trans-unit id="%@ · %@ · Current F%@" xml:space="preserve">
         <source>%@ · %@ · Current F%@</source>
@@ -327,8 +377,8 @@
         <target state="translated">%@ · %@ · Interval 0–%lld · %@ fps</target>
       </trans-unit>
       <trans-unit id="%@ · %lld keys · Primary %@ · Spacing preserved · Range 0–%lld" xml:space="preserve">
-        <source>%@ · %lld keys · Primary %@ · Spacing preserved · Range 0–%lld</source>
-        <target state="translated">%@ · Chei: %lld · Principala: %@ · Spațiere păstrată · Interval 0–%lld</target>
+        <source>%1$@ · %#@keys@ · Primary %3$@ · Spacing preserved · Range 0–%4$lld</source>
+        <target state="translated">%1$@ · %#@keys@ · Principala: %3$@ · Spațiere păstrată · Interval 0–%4$lld</target>
       </trans-unit>
       <trans-unit id="%@ · Current F%lld · %@ fps. Frames after %lld extend the animation." xml:space="preserve">
         <source>%@ · Current F%lld · %@ fps. Frames after %lld extend the animation.</source>
@@ -362,7 +412,7 @@
       </trans-unit>
       <trans-unit id="%@ · Leave Repeat blank to follow the animation's Playback; 0 repeats forever." xml:space="preserve">
         <source>%@ · Leave Repeat blank to follow the animation's Playback; 0 repeats forever.</source>
-        <target state="translated">%@ · Lăsați Repetare necompletat pentru a urma Redarea animației; 0 repetă la nesfârșit.</target>
+        <target state="translated">%@ · Lăsați „Repetare” necompletat pentru a urma redarea animației; 0 repetă la nesfârșit.</target>
       </trans-unit>
       <trans-unit id="%@ · No animation track" xml:space="preserve">
         <source>%@ · No animation track</source>
@@ -380,9 +430,17 @@
         <source>%@%@ · IK</source>
         <target state="translated">%@%@ · IK</target>
       </trans-unit>
-      <trans-unit id="%@%lld animations" xml:space="preserve">
+      <trans-unit id="%@%lld animations|==|plural.one" xml:space="preserve">
+        <source>%@%lld animation</source>
+        <target state="translated">%@%lld animație</target>
+      </trans-unit>
+      <trans-unit id="%@%lld animations|==|plural.few" xml:space="preserve">
         <source>%@%lld animations</source>
-        <target state="translated">%@animații: %lld</target>
+        <target state="translated">%@%lld animații</target>
+      </trans-unit>
+      <trans-unit id="%@%lld animations|==|plural.other" xml:space="preserve">
+        <source>%@%lld animations</source>
+        <target state="translated">%@%lld de animații</target>
       </trans-unit>
       <trans-unit id="%@, %@" xml:space="preserve">
         <source>%@, %@</source>
@@ -564,9 +622,17 @@
         <source>%lld keys selected</source>
         <target state="translated">%lld de chei selectate</target>
       </trans-unit>
-      <trans-unit id="%lld keys · First key stays at frame %@" xml:space="preserve">
+      <trans-unit id="%lld keys · First key stays at frame %@|==|plural.one" xml:space="preserve">
+        <source>%lld key · First key stays at frame %@</source>
+        <target state="translated">%lld cheie · Prima cheie rămâne la cadrul %@</target>
+      </trans-unit>
+      <trans-unit id="%lld keys · First key stays at frame %@|==|plural.few" xml:space="preserve">
         <source>%lld keys · First key stays at frame %@</source>
-        <target state="translated">Chei: %lld · Prima cheie rămâne la cadrul %@</target>
+        <target state="translated">%lld chei · Prima cheie rămâne la cadrul %@</target>
+      </trans-unit>
+      <trans-unit id="%lld keys · First key stays at frame %@|==|plural.other" xml:space="preserve">
+        <source>%lld keys · First key stays at frame %@</source>
+        <target state="translated">%lld de chei · Prima cheie rămâne la cadrul %@</target>
       </trans-unit>
       <trans-unit id="%lld object|==|plural.one" xml:space="preserve">
         <source>%lld object</source>
@@ -642,6 +708,11 @@
         <source>512</source>
         <target state="translated">512</target>
       </trans-unit>
+      <trans-unit id="8Bit Font" xml:space="preserve">
+        <source>8Bit Font</source>
+        <target state="translated">Font 8Bit</target>
+        <note>Stencil library section: letters in an 8-bit typeface</note>
+      </trans-unit>
       <trans-unit id="A %@ key has no valid UUID." xml:space="preserve">
         <source>A %@ key has no valid UUID.</source>
         <target state="translated">O cheie din canalul %@ nu are un UUID valid.</target>
@@ -649,6 +720,11 @@
       <trans-unit id="A composed glTF node pose is not a TRS transform" xml:space="preserve">
         <source>A composed glTF node pose is not a TRS transform</source>
         <target state="translated">O postură compusă a unui nod glTF nu este o transformare TRS</target>
+      </trans-unit>
+      <trans-unit id="A file this project needs is missing." xml:space="preserve">
+        <source>A file this project needs is missing.</source>
+        <target state="translated">Lipsește un fișier necesar acestui proiect.</target>
+        <note>Error message shown when a file that the open project depends on can’t be found</note>
       </trans-unit>
       <trans-unit id="A glTF core node cannot mix matrix and TRS" xml:space="preserve">
         <source>A glTF core node cannot mix matrix and TRS</source>
@@ -669,6 +745,11 @@
       <trans-unit id="A nonempty native export cannot omit its physical root hierarchy" xml:space="preserve">
         <source>A nonempty native export cannot omit its physical root hierarchy</source>
         <target state="translated">Un export nativ care nu este gol nu poate omite ierarhia rădăcinii fizice</target>
+      </trans-unit>
+      <trans-unit id="A part of Voxel Max needed to play this animation is missing. Reinstall Voxel Max and try again." xml:space="preserve">
+        <source>A part of Voxel Max needed to play this animation is missing. Reinstall Voxel Max and try again.</source>
+        <target state="translated">Lipsește o componentă Voxel Max necesară pentru redarea acestei animații. Reinstalați Voxel Max și încercați din nou.</target>
+        <note>Import error dialog: a bundled animation runtime file is missing from the app</note>
       </trans-unit>
       <trans-unit id="A present glTF core transform cannot be null" xml:space="preserve">
         <source>A present glTF core transform cannot be null</source>
@@ -801,6 +882,11 @@
         <source>Add a starting pose for %@.</source>
         <target state="translated">Adăugați o postură de început pentru %@.</target>
       </trans-unit>
+      <trans-unit id="Add an image to generate a model from." xml:space="preserve">
+        <source>Add an image to generate a model from.</source>
+        <target state="translated">Adăugați o imagine din care să fie generat un model.</target>
+        <note>Shortcuts error: the generate model action ran without an input image</note>
+      </trans-unit>
       <trans-unit id="Add to Selection" xml:space="preserve">
         <source>Add to Selection</source>
         <target state="translated">Adăugați la selecție</target>
@@ -919,6 +1005,11 @@
       <trans-unit id="An unkeyed matrix node has a competing transform writer" xml:space="preserve">
         <source>An unkeyed matrix node has a competing transform writer</source>
         <target state="translated">Un nod de matrice fără chei are un scriitor de transformare concurent</target>
+      </trans-unit>
+      <trans-unit id="Animals" xml:space="preserve">
+        <source>Animals</source>
+        <target state="translated">Animale</target>
+        <note>Stencil library section</note>
       </trans-unit>
       <trans-unit id="Animate" xml:space="preserve">
         <source>Animate</source>
@@ -1159,6 +1250,11 @@
         <source>Assimp could not write the export</source>
         <target state="translated">Assimp nu a putut scrie exportul</target>
       </trans-unit>
+      <trans-unit id="Authored %@ s · keys extend playback to %@ s" xml:space="preserve">
+        <source>Authored %@ s · keys extend playback to %@ s</source>
+        <target state="translated">Durată definită: %@ s · cheile prelungesc redarea până la %@ s</target>
+        <note>Animation Settings note: the authored length in seconds, and the longer length that keys beyond it make the animation play</note>
+      </trans-unit>
       <trans-unit id="Authored Duration (seconds)" xml:space="preserve">
         <source>Authored Duration (seconds)</source>
         <target state="translated">Durată definită (secunde)</target>
@@ -1217,6 +1313,11 @@
         <target state="translated">Dimensiune între 8 cm și 1,8 m</target>
         <note>First set of tips for the Supported Objects page in the object Capture Help screen.</note>
       </trans-unit>
+      <trans-unit id="Birds" xml:space="preserve">
+        <source>Birds</source>
+        <target state="translated">Păsări</target>
+        <note>Stencil library section</note>
+      </trans-unit>
       <trans-unit id="Black" xml:space="preserve">
         <source>Black</source>
         <target state="translated">Negru</target>
@@ -1265,6 +1366,11 @@
         <source>Building</source>
         <target state="translated">Clădiri</target>
         <note>Art kit brush name</note>
+      </trans-unit>
+      <trans-unit id="Buildings" xml:space="preserve">
+        <source>Buildings</source>
+        <target state="translated">Clădiri</target>
+        <note>Stencil library section</note>
       </trans-unit>
       <trans-unit id="BundledName.Aerial" xml:space="preserve">
         <source>Aerial</source>
@@ -6845,6 +6951,16 @@
         <source>Bézier</source>
         <target state="translated">Bézier</target>
       </trans-unit>
+      <trans-unit id="CCW" xml:space="preserve">
+        <source>CCW</source>
+        <target state="translated">Antiorar</target>
+        <note>Exporter turntable direction, short for counterclockwise</note>
+      </trans-unit>
+      <trans-unit id="CW" xml:space="preserve">
+        <source>CW</source>
+        <target state="translated">Orar</target>
+        <note>Exporter turntable direction, short for clockwise</note>
+      </trans-unit>
       <trans-unit id="Calculating… (Estimated time, Object Capture)" xml:space="preserve">
         <source>Calculating…</source>
         <target state="translated">Se calculează…</target>
@@ -7063,7 +7179,7 @@
       </trans-unit>
       <trans-unit id="Choose Scene or an animation to edit" xml:space="preserve">
         <source>Choose Scene or an animation to edit</source>
-        <target state="translated">Alegeți Scenă sau o animație de editat</target>
+        <target state="translated">Alegeți „Scenă” sau o animație de editat</target>
       </trans-unit>
       <trans-unit id="Choose a channel" xml:space="preserve">
         <source>Choose a channel</source>
@@ -7112,7 +7228,7 @@
       </trans-unit>
       <trans-unit id="Choose an animation or enable Turntable." xml:space="preserve">
         <source>Choose an animation or enable Turntable.</source>
-        <target state="translated">Alegeți o animație sau activați Platou rotativ.</target>
+        <target state="translated">Alegeți o animație sau activați „Platou rotativ”.</target>
       </trans-unit>
       <trans-unit id="Choose an object and create its first animation." xml:space="preserve">
         <source>Choose an object and create its first animation.</source>
@@ -7205,6 +7321,11 @@ Selectați-l în scenă sau în Managerul de resurse.</target>
       <trans-unit id="Clear Text" xml:space="preserve">
         <source>Clear Text</source>
         <target state="translated">Ștergeți textul</target>
+      </trans-unit>
+      <trans-unit id="Clear value" xml:space="preserve">
+        <source>Clear value</source>
+        <target state="translated">Ștergeți valoarea</target>
+        <note>VoiceOver label of the numeric keypad key that clears the field</note>
       </trans-unit>
       <trans-unit id="Clip Keys" xml:space="preserve">
         <source>Clip Keys</source>
@@ -7419,9 +7540,17 @@ Selectați-l în scenă sau în Managerul de resurse.</target>
         <target state="translated">Copiați</target>
         <note>Option to copy to pasteboard</note>
       </trans-unit>
-      <trans-unit id="Copy %lld Keys" xml:space="preserve">
+      <trans-unit id="Copy %lld Keys|==|plural.one" xml:space="preserve">
+        <source>Copy %lld Key</source>
+        <target state="translated">Copiați %lld cheie</target>
+      </trans-unit>
+      <trans-unit id="Copy %lld Keys|==|plural.few" xml:space="preserve">
         <source>Copy %lld Keys</source>
-        <target state="translated">Copiați cheile (%lld)</target>
+        <target state="translated">Copiați %lld chei</target>
+      </trans-unit>
+      <trans-unit id="Copy %lld Keys|==|plural.other" xml:space="preserve">
+        <source>Copy %lld Keys</source>
+        <target state="translated">Copiați %lld de chei</target>
       </trans-unit>
       <trans-unit id="Copy %lld keys|==|plural.one" xml:space="preserve">
         <source>Copy %lld keys</source>
@@ -7462,6 +7591,16 @@ Selectați-l în scenă sau în Managerul de resurse.</target>
       <trans-unit id="Could not preserve the OBJ mesh groups" xml:space="preserve">
         <source>Could not preserve the OBJ mesh groups</source>
         <target state="translated">Nu s-au putut păstra grupurile de plase OBJ</target>
+      </trans-unit>
+      <trans-unit id="Couldn’t open the ZIP file: %@" xml:space="preserve">
+        <source>Couldn’t open the ZIP file: %@</source>
+        <target state="translated">Fișierul ZIP nu a putut fi deschis: %@</target>
+        <note>Sprite slices viewer: the ZIP archive could not be opened; the system’s reason follows</note>
+      </trans-unit>
+      <trans-unit id="Couldn’t read the image: %@" xml:space="preserve">
+        <source>Couldn’t read the image: %@</source>
+        <target state="translated">Imaginea nu a putut fi citită: %@</target>
+        <note>Sprite slices viewer: an image in the archive could not be read; the system’s reason follows</note>
       </trans-unit>
       <trans-unit id="Counterclockwise" xml:space="preserve">
         <source>Counterclockwise</source>
@@ -7695,6 +7834,21 @@ Selectați-l în scenă sau în Managerul de resurse.</target>
         <source>Delete selected scenes</source>
         <target state="translated">Ștergeți scenele selectate</target>
         <note>A button that deletes the selected scenes.</note>
+      </trans-unit>
+      <trans-unit id="Delete “%@”? %@ seconds · %lld tracks. You can undo this change.|==|plural.one" xml:space="preserve">
+        <source>Delete “%@”? %@ seconds · %lld track. You can undo this change.</source>
+        <target state="translated">Ștergeți „%@”? %@ s · %lld pistă. Puteți infirma această modificare.</target>
+        <note>Delete Animation confirmation: the animation's name, its length in seconds and how many tracks it has</note>
+      </trans-unit>
+      <trans-unit id="Delete “%@”? %@ seconds · %lld tracks. You can undo this change.|==|plural.few" xml:space="preserve">
+        <source>Delete “%@”? %@ seconds · %lld tracks. You can undo this change.</source>
+        <target state="translated">Ștergeți „%@”? %@ s · %lld piste. Puteți infirma această modificare.</target>
+        <note>Delete Animation confirmation: the animation's name, its length in seconds and how many tracks it has</note>
+      </trans-unit>
+      <trans-unit id="Delete “%@”? %@ seconds · %lld tracks. You can undo this change.|==|plural.other" xml:space="preserve">
+        <source>Delete “%@”? %@ seconds · %lld tracks. You can undo this change.</source>
+        <target state="translated">Ștergeți „%@”? %@ s · %lld de piste. Puteți infirma această modificare.</target>
+        <note>Delete Animation confirmation: the animation's name, its length in seconds and how many tracks it has</note>
       </trans-unit>
       <trans-unit id="Deleting scene…" xml:space="preserve">
         <source>Deleting scene…</source>
@@ -8070,7 +8224,7 @@ Selectați-l în scenă sau în Managerul de resurse.</target>
       </trans-unit>
       <trans-unit id="Enable Microphone and Speech Recognition in Settings to use voice search." xml:space="preserve">
         <source>Enable Microphone and Speech Recognition in Settings to use voice search.</source>
-        <target state="translated">Activați Microfon și Recunoaștere vorbire în Configurări pentru a folosi căutarea vocală.</target>
+        <target state="translated">Activați „Microfon” și „Recunoaștere vorbire” în Configurări pentru a folosi căutarea vocală.</target>
       </trans-unit>
       <trans-unit id="Enabled" xml:space="preserve">
         <source>Enabled</source>
@@ -8408,6 +8562,11 @@ Selectați-l în scenă sau în Managerul de resurse.</target>
         <source>Follow clip</source>
         <target state="translated">Conform clipului</target>
       </trans-unit>
+      <trans-unit id="Food" xml:space="preserve">
+        <source>Food</source>
+        <target state="translated">Mâncare</target>
+        <note>Stencil library section</note>
+      </trans-unit>
       <trans-unit id="For best quality, three segments are recommended. (Review, Object Capture, 1st Segment)" xml:space="preserve">
         <source>For best quality, three segments are recommended.</source>
         <target state="translated">Pentru o calitate optimă, se recomandă trei segmente.</target>
@@ -8420,20 +8579,20 @@ Selectați-l în scenă sau în Managerul de resurse.</target>
       </trans-unit>
       <trans-unit id="For best quality, three segments are recommended. If you're done, tap Finish to complete your object. (Review, Object Capture)" xml:space="preserve">
         <source>For best quality, three segments are recommended. If you're done, tap Finish to complete your object.</source>
-        <target state="translated">Pentru o calitate optimă, se recomandă trei segmente. Dacă ați terminat, atingeți Finalizați pentru a încheia obiectul.</target>
+        <target state="translated">Pentru o calitate optimă, se recomandă trei segmente. Dacă ați terminat, atingeți „Finalizați” pentru a încheia obiectul.</target>
         <note>Feedback for when user still has work to do to complete the final segment.</note>
       </trans-unit>
       <trans-unit id="For best quality, three segments are recommended. Tap Skip if you can't make it all the way around but your final&#10;model may have missing areas. (Review, Object Capture, 1st Segment)" xml:space="preserve">
         <source>For best quality, three segments are recommended. Tap Skip if you can't make it all the way around but your
 final model may have missing areas.</source>
-        <target state="translated">Pentru o calitate optimă, se recomandă trei segmente. Atingeți Omiteți dacă nu puteți ocoli complet obiectul, dar modelul
+        <target state="translated">Pentru o calitate optimă, se recomandă trei segmente. Atingeți „Omiteți” dacă nu puteți ocoli complet obiectul, dar modelul
 final poate avea zone lipsă.</target>
         <note>Feedback for when user still has work to do to complete the first segment.</note>
       </trans-unit>
       <trans-unit id="For best quality, three segments are recommended. Tap Skip if you can't make it all the way around the object; your final&#10;model may have missing areas. (Review, Object Capture, 2nd Segment)" xml:space="preserve">
         <source>For best quality, three segments are recommended. Tap Skip if you can't make it all the way around the object; your
 final model may have missing areas.</source>
-        <target state="translated">Pentru o calitate optimă, se recomandă trei segmente. Atingeți Omiteți dacă nu puteți ocoli complet obiectul; modelul
+        <target state="translated">Pentru o calitate optimă, se recomandă trei segmente. Atingeți „Omiteți” dacă nu puteți ocoli complet obiectul; modelul
 final poate avea zone lipsă.</target>
         <note>Feedback for when the person hasn't finished capturing the second segment.</note>
       </trans-unit>
@@ -8452,6 +8611,16 @@ final poate avea zone lipsă.</target>
       <trans-unit id="Frame %@" xml:space="preserve">
         <source>Frame %@</source>
         <target state="translated">Cadrul %@</target>
+      </trans-unit>
+      <trans-unit id="Frame %@ (off-grid)" xml:space="preserve">
+        <source>Frame %@ (off-grid)</source>
+        <target state="translated">Cadrul %@ (în afara grilei)</target>
+        <note>Keyframe subtitle: a frame position between whole frames</note>
+      </trans-unit>
+      <trans-unit id="Frame %@ of %lld, %@ seconds, off grid" xml:space="preserve">
+        <source>Frame %@ of %lld, %@ seconds, off grid</source>
+        <target state="translated">Cadrul %@ din %lld, %@ secunde, în afara grilei</target>
+        <note>VoiceOver value of the time counter when the playhead is between whole frames</note>
       </trans-unit>
       <trans-unit id="Frame %lld already has a key" xml:space="preserve">
         <source>Frame %lld already has a key</source>
@@ -8639,6 +8808,11 @@ final poate avea zone lipsă.</target>
         <source>Heavy Bag</source>
         <target state="translated">Sac de box</target>
       </trans-unit>
+      <trans-unit id="Heightmaps" xml:space="preserve">
+        <source>Heightmaps</source>
+        <target state="translated">Hărți de înălțime</target>
+        <note>Stencil library section: height map images</note>
+      </trans-unit>
       <trans-unit id="Held" xml:space="preserve">
         <source>Held</source>
         <target state="translated">Menținut</target>
@@ -8683,6 +8857,11 @@ final poate avea zone lipsă.</target>
       <trans-unit id="Hide Properties" xml:space="preserve">
         <source>Hide Properties</source>
         <target state="translated">Ascundeți proprietățile</target>
+      </trans-unit>
+      <trans-unit id="Hide keyboard" xml:space="preserve">
+        <source>Hide keyboard</source>
+        <target state="translated">Ascundeți tastatura</target>
+        <note>VoiceOver label of the key that hides the numeric keypad</note>
       </trans-unit>
       <trans-unit id="Hierarchy %lld points, properties %lld points" xml:space="preserve">
         <source>Hierarchy %lld points, properties %lld points</source>
@@ -9117,6 +9296,11 @@ final poate avea zone lipsă.</target>
         <source>KHR_node_visibility.visible must be a boolean</source>
         <target state="translated">KHR_node_visibility.visible trebuie să fie boolean</target>
       </trans-unit>
+      <trans-unit id="Karma Font" xml:space="preserve">
+        <source>Karma Font</source>
+        <target state="translated">Font Karma</target>
+        <note>Stencil library section: letters in the Karma typeface</note>
+      </trans-unit>
       <trans-unit id="Keep Direction" xml:space="preserve">
         <source>Keep Direction</source>
         <target state="translated">Păstrați direcția</target>
@@ -9419,6 +9603,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>Marker %@, frame %@</source>
         <target state="translated">Marcaj %@, cadrul %@</target>
       </trans-unit>
+      <trans-unit id="Marker %lld" xml:space="preserve">
+        <source>Marker %lld</source>
+        <target state="translated">Marcaj %lld</target>
+        <note>Default name of a new timeline marker, numbered</note>
+      </trans-unit>
       <trans-unit id="Marker name" xml:space="preserve">
         <source>Marker name</source>
         <target state="translated">Numele marcajului</target>
@@ -9474,6 +9663,11 @@ Creați o animație, apoi setați posturi în timp.</target>
       <trans-unit id="Meshing Mode" xml:space="preserve">
         <source>Meshing Mode</source>
         <target state="translated">Mod de generare a plasei</target>
+      </trans-unit>
+      <trans-unit id="Military" xml:space="preserve">
+        <source>Military</source>
+        <target state="translated">Militar</target>
+        <note>Stencil library section</note>
       </trans-unit>
       <trans-unit id="Min" xml:space="preserve">
         <source>Min</source>
@@ -9656,7 +9850,7 @@ Creați o animație, apoi setați posturi în timp.</target>
       </trans-unit>
       <trans-unit id="Move close and center the dot on your object, then tap Continue. (Object Capture, State)" xml:space="preserve">
         <source>Move close and center the dot on your object, then tap Continue.</source>
-        <target state="translated">Apropiați-vă și centrați punctul pe obiect, apoi atingeți Continuați.</target>
+        <target state="translated">Apropiați-vă și centrați punctul pe obiect, apoi atingeți „Continuați”.</target>
         <note>Feedback message to fill the camera feed with the object.</note>
       </trans-unit>
       <trans-unit id="Move down to be level with the base of your object and capture again. (Review, Object Capture)" xml:space="preserve">
@@ -9730,6 +9924,11 @@ Creați o animație, apoi setați posturi în timp.</target>
       <trans-unit id="Multiple or unbound runtime execution scenarios cannot be combined implicitly" xml:space="preserve">
         <source>Multiple or unbound runtime execution scenarios cannot be combined implicitly</source>
         <target state="translated">Scenariile de execuție multiple sau nelegate nu pot fi combinate implicit</target>
+      </trans-unit>
+      <trans-unit id="My Stencils" xml:space="preserve">
+        <source>My Stencils</source>
+        <target state="translated">Șabloanele mele</target>
+        <note>Stencil library section: stencils the user saved</note>
       </trans-unit>
       <trans-unit id="Name" xml:space="preserve">
         <source>Name</source>
@@ -9848,6 +10047,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>Next Marker</source>
         <target state="translated">Marcajul următor</target>
       </trans-unit>
+      <trans-unit id="Next field" xml:space="preserve">
+        <source>Next field</source>
+        <target state="translated">Câmpul următor</target>
+        <note>VoiceOver label of the numeric keypad key that moves to the next field</note>
+      </trans-unit>
       <trans-unit id="Next key" xml:space="preserve">
         <source>Next key</source>
         <target state="translated">Cheia următoare</target>
@@ -9883,6 +10087,11 @@ Creați o animație, apoi setați posturi în timp.</target>
       <trans-unit id="No earlier key" xml:space="preserve">
         <source>No earlier key</source>
         <target state="translated">Nicio cheie anterioară</target>
+      </trans-unit>
+      <trans-unit id="No images found in this ZIP file." xml:space="preserve">
+        <source>No images found in this ZIP file.</source>
+        <target state="translated">Nu s-au găsit imagini în acest fișier ZIP.</target>
+        <note>Sprite slices viewer: the ZIP archive has no images</note>
       </trans-unit>
       <trans-unit id="No keys at the playhead to copy" xml:space="preserve">
         <source>No keys at the playhead to copy</source>
@@ -10052,9 +10261,17 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>On</source>
         <target state="translated">Activat</target>
       </trans-unit>
-      <trans-unit id="On, %lld selected" xml:space="preserve">
+      <trans-unit id="On, %lld selected|==|plural.one" xml:space="preserve">
         <source>On, %lld selected</source>
-        <target state="translated">Activat, selectate: %lld</target>
+        <target state="translated">Activat, %lld cheie selectată</target>
+      </trans-unit>
+      <trans-unit id="On, %lld selected|==|plural.few" xml:space="preserve">
+        <source>On, %lld selected</source>
+        <target state="translated">Activat, %lld chei selectate</target>
+      </trans-unit>
+      <trans-unit id="On, %lld selected|==|plural.other" xml:space="preserve">
+        <source>On, %lld selected</source>
+        <target state="translated">Activat, %lld de chei selectate</target>
       </trans-unit>
       <trans-unit id="One or more destination frames are already occupied." xml:space="preserve">
         <source>One or more destination frames are already occupied.</source>
@@ -10102,6 +10319,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>Open Scene in Mode</source>
         <target state="translated">Deschideți scena într-un mod</target>
         <note>Title of the intent to open a scene in a specific mode.</note>
+      </trans-unit>
+      <trans-unit id="Open Voxel Max and try again." xml:space="preserve">
+        <source>Open Voxel Max and try again.</source>
+        <target state="translated">Deschideți Voxel Max și încercați din nou.</target>
+        <note>Shortcuts error: the action ran before a Voxel Max window was ready</note>
       </trans-unit>
       <trans-unit id="Open a project or create a new scene. Your recent projects will appear here." xml:space="preserve">
         <source>Open a project or create a new scene. Your recent projects will appear here.</source>
@@ -10216,23 +10438,43 @@ Creați o animație, apoi setați posturi în timp.</target>
       </trans-unit>
       <trans-unit id="Owned required runtime import: " xml:space="preserve">
         <source>Owned required runtime import: </source>
-        <target state="translated">Importul propriu al rulării necesare: </target>
+        <target state="translated">Importul propriu al mediului de rulare necesar: </target>
       </trans-unit>
       <trans-unit id="Owned required runtime import: actual restored native rig differs from the qualified wire" xml:space="preserve">
         <source>Owned required runtime import: actual restored native rig differs from the qualified wire</source>
-        <target state="translated">Importul propriu al rulării necesare: rig-ul nativ restaurat diferă de formatul de transfer validat</target>
+        <target state="translated">Importul propriu al mediului de rulare necesar: rig-ul nativ restaurat diferă de formatul de transfer validat</target>
       </trans-unit>
       <trans-unit id="Owned required runtime import: invalid native rig comparison" xml:space="preserve">
         <source>Owned required runtime import: invalid native rig comparison</source>
-        <target state="translated">Importul propriu al rulării necesare: comparație nevalidă a rig-ului nativ</target>
+        <target state="translated">Importul propriu al mediului de rulare necesar: comparație nevalidă a rig-ului nativ</target>
       </trans-unit>
       <trans-unit id="Owned required runtime import: restored native goals differ from the qualified rig" xml:space="preserve">
         <source>Owned required runtime import: restored native goals differ from the qualified rig</source>
-        <target state="translated">Importul propriu al rulării necesare: obiectivele native restaurate diferă de rig-ul validat</target>
+        <target state="translated">Importul propriu al mediului de rulare necesar: obiectivele native restaurate diferă de rig-ul validat</target>
       </trans-unit>
       <trans-unit id="PICK" xml:space="preserve">
         <source>PICK</source>
         <target state="translated">ALEGEȚI</target>
+      </trans-unit>
+      <trans-unit id="Paint medieval keeps, timber houses, and gatehouses" xml:space="preserve">
+        <source>Paint medieval keeps, timber houses, and gatehouses</source>
+        <target state="translated">Pictați donjoane medievale, case din lemn și porți fortificate</target>
+        <note>Tooltip of the Medieval art kit brush</note>
+      </trans-unit>
+      <trans-unit id="Paint modular containers, stairs, catwalks, and supports" xml:space="preserve">
+        <source>Paint modular containers, stairs, catwalks, and supports</source>
+        <target state="translated">Pictați containere, scări, pasarele și suporturi modulare</target>
+        <note>Tooltip of the Industrial art kit brush</note>
+      </trans-unit>
+      <trans-unit id="Paint picturesque modular buildings" xml:space="preserve">
+        <source>Paint picturesque modular buildings</source>
+        <target state="translated">Pictați clădiri modulare pitorești</target>
+        <note>Tooltip of the Building art kit brush</note>
+      </trans-unit>
+      <trans-unit id="Paint with the %@ art kit" xml:space="preserve">
+        <source>Paint with the %@ art kit</source>
+        <target state="translated">Pictați cu kitul de artă %@</target>
+        <note>Tooltip of an art kit brush: the kit's name</note>
       </trans-unit>
       <trans-unit id="Palette Page" xml:space="preserve">
         <source>Palette Page</source>
@@ -10435,6 +10677,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>Placed</source>
         <target state="translated">Plasat</target>
       </trans-unit>
+      <trans-unit id="Plants" xml:space="preserve">
+        <source>Plants</source>
+        <target state="translated">Plante</target>
+        <note>Stencil library section</note>
+      </trans-unit>
       <trans-unit id="Play %lld Times|==|plural.one" xml:space="preserve">
         <source>Play %lld Times</source>
         <target state="translated">Redați %lld dată</target>
@@ -10554,7 +10801,7 @@ Creați o animație, apoi setați posturi în timp.</target>
       </trans-unit>
       <trans-unit id="Portable runtime changed after its immutable export snapshot" xml:space="preserve">
         <source>Portable runtime changed after its immutable export snapshot</source>
-        <target state="translated">Rularea portabilă s-a modificat după instantaneul imuabil al exportului</target>
+        <target state="translated">Mediul de rulare portabil s-a modificat după instantaneul imuabil al exportului</target>
       </trans-unit>
       <trans-unit id="Portable runtime graph requires an unselected native target" xml:space="preserve">
         <source>Portable runtime graph requires an unselected native target</source>
@@ -10654,7 +10901,7 @@ Creați o animație, apoi setați posturi în timp.</target>
       </trans-unit>
       <trans-unit id="Preview range: Play repeats frames %@ through %@, playing all transform channels. Clear it in the Preview menu. Activate to enter an exact frame." xml:space="preserve">
         <source>Preview range: Play repeats frames %@ through %@, playing all transform channels. Clear it in the Preview menu. Activate to enter an exact frame.</source>
-        <target state="translated">Interval de previzualizare: redarea repetă cadrele de la %@ la %@, cu toate canalele de transformare. Eliminați-l din meniul Previzualizare. Activați pentru a introduce un cadru exact.</target>
+        <target state="translated">Interval de previzualizare: redarea repetă cadrele de la %@ la %@, cu toate canalele de transformare. Eliminați-l din meniul „Previzualizare”. Activați pentru a introduce un cadru exact.</target>
       </trans-unit>
       <trans-unit id="Preview selected frame" xml:space="preserve">
         <source>Preview selected frame</source>
@@ -10958,7 +11205,7 @@ Creați o animație, apoi setați posturi în timp.</target>
       </trans-unit>
       <trans-unit id="Required Source runtime attachment: " xml:space="preserve">
         <source>Required Source runtime attachment: </source>
-        <target state="translated">Atașarea rulării necesare la sursă: </target>
+        <target state="translated">Atașarea mediului de rulare necesar la sursă: </target>
       </trans-unit>
       <trans-unit id="Required clip export needs one explicit dynamic clip and no competing program choice" xml:space="preserve">
         <source>Required clip export needs one explicit dynamic clip and no competing program choice</source>
@@ -10970,7 +11217,7 @@ Creați o animație, apoi setați posturi în timp.</target>
       </trans-unit>
       <trans-unit id="Required glTF runtime: " xml:space="preserve">
         <source>Required glTF runtime: </source>
-        <target state="translated">Rulare glTF necesară: </target>
+        <target state="translated">Mediu de rulare glTF necesar: </target>
       </trans-unit>
       <trans-unit id="Required native local matrix capture is missing" xml:space="preserve">
         <source>Required native local matrix capture is missing</source>
@@ -10982,51 +11229,51 @@ Creați o animație, apoi setați posturi în timp.</target>
       </trans-unit>
       <trans-unit id="Required runtime actor preparation: " xml:space="preserve">
         <source>Required runtime actor preparation: </source>
-        <target state="translated">Pregătirea actorilor pentru rularea necesară: </target>
+        <target state="translated">Pregătirea actorilor pentru mediul de rulare necesar: </target>
       </trans-unit>
       <trans-unit id="Required runtime competes with existing glTF pose writers" xml:space="preserve">
         <source>Required runtime competes with existing glTF pose writers</source>
-        <target state="translated">Rularea necesară concurează cu scriitorii de postură glTF existenți</target>
+        <target state="translated">Mediul de rulare necesar concurează cu scriitorii de postură glTF existenți</target>
       </trans-unit>
       <trans-unit id="Required runtime data qualification: " xml:space="preserve">
         <source>Required runtime data qualification: </source>
-        <target state="translated">Validarea datelor pentru rularea necesară: </target>
+        <target state="translated">Validarea datelor pentru mediul de rulare necesar: </target>
       </trans-unit>
       <trans-unit id="Required runtime envelope: " xml:space="preserve">
         <source>Required runtime envelope: </source>
-        <target state="translated">Învelișul rulării necesare: </target>
+        <target state="translated">Învelișul mediului de rulare necesar: </target>
       </trans-unit>
       <trans-unit id="Required runtime materialization contains an unselected actor" xml:space="preserve">
         <source>Required runtime materialization contains an unselected actor</source>
-        <target state="translated">Materializarea rulării necesare conține un actor neselectat</target>
+        <target state="translated">Materializarea mediului de rulare necesar conține un actor neselectat</target>
       </trans-unit>
       <trans-unit id="Required runtime node extensions must be an object" xml:space="preserve">
         <source>Required runtime node extensions must be an object</source>
-        <target state="translated">Extensiile nodurilor pentru rularea necesară trebuie să fie un obiect</target>
+        <target state="translated">Extensiile nodurilor pentru mediul de rulare necesar trebuie să fie un obiect</target>
       </trans-unit>
       <trans-unit id="Required runtime package exceeds its exact-byte transport budget" xml:space="preserve">
         <source>Required runtime package exceeds its exact-byte transport budget</source>
-        <target state="translated">Pachetul rulării necesare depășește bugetul de transport exact în octeți</target>
+        <target state="translated">Pachetul mediului de rulare necesar depășește bugetul de transport exact în octeți</target>
       </trans-unit>
       <trans-unit id="Required runtime package header disagrees with its execution envelope" xml:space="preserve">
         <source>Required runtime package header disagrees with its execution envelope</source>
-        <target state="translated">Antetul pachetului rulării necesare nu corespunde învelișului de execuție</target>
+        <target state="translated">Antetul pachetului mediului de rulare necesar nu corespunde învelișului de execuție</target>
       </trans-unit>
       <trans-unit id="Required runtime package: " xml:space="preserve">
         <source>Required runtime package: </source>
-        <target state="translated">Pachetul rulării necesare: </target>
+        <target state="translated">Pachetul mediului de rulare necesar: </target>
       </trans-unit>
       <trans-unit id="Required runtime qualification does not match this immutable container" xml:space="preserve">
         <source>Required runtime qualification does not match this immutable container</source>
-        <target state="translated">Validarea rulării necesare nu corespunde acestui container imuabil</target>
+        <target state="translated">Validarea mediului de rulare necesar nu corespunde acestui container imuabil</target>
       </trans-unit>
       <trans-unit id="Required runtime visibility has no valid node table" xml:space="preserve">
         <source>Required runtime visibility has no valid node table</source>
-        <target state="translated">Vizibilitatea rulării necesare nu are un tabel de noduri valid</target>
+        <target state="translated">Vizibilitatea mediului de rulare necesar nu are un tabel de noduri valid</target>
       </trans-unit>
       <trans-unit id="Required runtime2 package: " xml:space="preserve">
         <source>Required runtime2 package: </source>
-        <target state="translated">Pachetul rulării necesare (runtime2): </target>
+        <target state="translated">Pachetul mediului de rulare necesar (runtime2): </target>
       </trans-unit>
       <trans-unit id="Reset" xml:space="preserve">
         <source>Reset</source>
@@ -11280,7 +11527,7 @@ Creați o animație, apoi setați posturi în timp.</target>
       </trans-unit>
       <trans-unit id="Saves this take as one undoable edit" xml:space="preserve">
         <source>Saves this take as one undoable edit</source>
-        <target state="translated">Salvează această dublă ca o singură editare care poate fi anulată</target>
+        <target state="translated">Salvează această dublă ca o singură editare care poate fi infirmată</target>
       </trans-unit>
       <trans-unit id="Saving Recording" xml:space="preserve">
         <source>Saving Recording</source>
@@ -11476,7 +11723,7 @@ Creați o animație, apoi setați posturi în timp.</target>
       </trans-unit>
       <trans-unit id="Select an explicit dynamic clip or actor runtime before exporting alternative clips" xml:space="preserve">
         <source>Select an explicit dynamic clip or actor runtime before exporting alternative clips</source>
-        <target state="translated">Selectați un clip dinamic explicit sau o rulare de actor înainte de a exporta clipuri alternative</target>
+        <target state="translated">Selectați un clip dinamic explicit sau un mediu de rulare al actorului înainte de a exporta clipuri alternative</target>
       </trans-unit>
       <trans-unit id="Select another animation target for this copied channel" xml:space="preserve">
         <source>Select another animation target for this copied channel</source>
@@ -11858,6 +12105,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>Step</source>
         <target state="translated">Treaptă</target>
       </trans-unit>
+      <trans-unit id="Step %@" xml:space="preserve">
+        <source>Step %@</source>
+        <target state="translated">Pas %@</target>
+        <note>Numeric field button: the amount each nudge changes the value</note>
+      </trans-unit>
       <trans-unit id="Steps" xml:space="preserve">
         <source>Steps</source>
         <target state="translated">Pași</target>
@@ -11894,7 +12146,7 @@ Creați o animație, apoi setați posturi în timp.</target>
       </trans-unit>
       <trans-unit id="Tap Finish to process your object. (Review, Object Capture)" xml:space="preserve">
         <source>Tap Finish to process your object.</source>
-        <target state="translated">Atingeți Finalizați pentru a procesa obiectul.</target>
+        <target state="translated">Atingeți „Finalizați” pentru a procesa obiectul.</target>
         <note>Feedback for when the person has captured the final segment and can process the object model.</note>
       </trans-unit>
       <trans-unit id="Tap keys or frame labels to add or remove keys. Drag the frame ruler to select a range across all lanes. Play loops the selected range with all transforms." xml:space="preserve">
@@ -11981,6 +12233,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>The Qubicle file has too many matrices (%u; maximum %@).</source>
         <target state="translated">Fișierul Qubicle are prea multe matrice (%u; maxim %@).</target>
       </trans-unit>
+      <trans-unit id="The VoxEdit animation doesn’t match its rig." xml:space="preserve">
+        <source>The VoxEdit animation doesn’t match its rig.</source>
+        <target state="translated">Animația VoxEdit nu corespunde rig-ului său.</target>
+        <note>Import error dialog: a VoxEdit animation file was made for a different rig</note>
+      </trans-unit>
       <trans-unit id="The VoxEdit file ends unexpectedly." xml:space="preserve">
         <source>The VoxEdit file ends unexpectedly.</source>
         <target state="translated">Fișierul VoxEdit se termină în mod neașteptat.</target>
@@ -11989,6 +12246,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>The VoxEdit file is damaged (%@).</source>
         <target state="translated">Fișierul VoxEdit este deteriorat (%@).</target>
       </trans-unit>
+      <trans-unit id="The action couldn’t be completed." xml:space="preserve">
+        <source>The action couldn’t be completed.</source>
+        <target state="translated">Acțiunea nu a putut fi finalizată.</target>
+        <note>Generic error message shown when an action fails for an internal reason</note>
+      </trans-unit>
       <trans-unit id="The actual glTF scene does not match its authored-native coordinate root" xml:space="preserve">
         <source>The actual glTF scene does not match its authored-native coordinate root</source>
         <target state="translated">Scena glTF reală nu corespunde rădăcinii sale de coordonate native definite</target>
@@ -11996,6 +12258,11 @@ Creați o animație, apoi setați posturi în timp.</target>
       <trans-unit id="The animation already ends on its first pose" xml:space="preserve">
         <source>The animation already ends on its first pose</source>
         <target state="translated">Animația se încheie deja pe prima postură</target>
+      </trans-unit>
+      <trans-unit id="The animation data in this glTF file is damaged or incomplete." xml:space="preserve">
+        <source>The animation data in this glTF file is damaged or incomplete.</source>
+        <target state="translated">Datele de animație din acest fișier glTF sunt deteriorate sau incomplete.</target>
+        <note>Import error dialog: the animation data inside a glTF file failed validation</note>
       </trans-unit>
       <trans-unit id="The animation duration exceeds the movie timing range." xml:space="preserve">
         <source>The animation duration exceeds the movie timing range.</source>
@@ -12067,6 +12334,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <target state="translated">Editarea a fost salvată, dar previzualizarea animației nu a putut fi restaurată.
 %@</target>
       </trans-unit>
+      <trans-unit id="The editable animation in this glTF file doesn’t match its playback data." xml:space="preserve">
+        <source>The editable animation in this glTF file doesn’t match its playback data.</source>
+        <target state="translated">Animația editabilă din acest fișier glTF nu corespunde datelor sale de redare.</target>
+        <note>Import error dialog: a glTF file’s editable animation and its playable animation disagree</note>
+      </trans-unit>
       <trans-unit id="The explicitly selected glTF animation clip no longer exists" xml:space="preserve">
         <source>The explicitly selected glTF animation clip no longer exists</source>
         <target state="translated">Clipul de animație glTF selectat explicit nu mai există</target>
@@ -12077,11 +12349,11 @@ Creați o animație, apoi setați posturi în timp.</target>
       </trans-unit>
       <trans-unit id="The glTF runtime geometry input changed after fixed-consumer qualification" xml:space="preserve">
         <source>The glTF runtime geometry input changed after fixed-consumer qualification</source>
-        <target state="translated">Geometria de intrare pentru rularea glTF s-a modificat după validarea pentru consumatorul fix</target>
+        <target state="translated">Geometria de intrare pentru mediul de rulare glTF s-a modificat după validarea pentru consumatorul fix</target>
       </trans-unit>
       <trans-unit id="The glTF scene contains an unsupported native animation runtime version (%@)." xml:space="preserve">
         <source>The glTF scene contains an unsupported native animation runtime version (%@).</source>
-        <target state="translated">Scena glTF conține o versiune neacceptată a rulării native a animației (%@).</target>
+        <target state="translated">Scena glTF conține o versiune neacceptată a mediului de rulare nativ al animației (%@).</target>
       </trans-unit>
       <trans-unit id="The glTF scene's owned native execution data does not match its required portable graph." xml:space="preserve">
         <source>The glTF scene's owned native execution data does not match its required portable graph.</source>
@@ -12109,7 +12381,7 @@ Creați o animație, apoi setați posturi în timp.</target>
       </trans-unit>
       <trans-unit id="The installed required runtime module is unavailable: " xml:space="preserve">
         <source>The installed required runtime module is unavailable: </source>
-        <target state="translated">Modulul instalat al rulării necesare nu este disponibil: </target>
+        <target state="translated">Modulul instalat al mediului de rulare necesar nu este disponibil: </target>
       </trans-unit>
       <trans-unit id="The key change could not be applied." xml:space="preserve">
         <source>The key change could not be applied.</source>
@@ -12142,7 +12414,7 @@ Creați o animație, apoi setați posturi în timp.</target>
       </trans-unit>
       <trans-unit id="The qualified glTF runtime has no exact binary buffer" xml:space="preserve">
         <source>The qualified glTF runtime has no exact binary buffer</source>
-        <target state="translated">Rularea glTF validată nu are un buffer binar exact</target>
+        <target state="translated">Mediul de rulare glTF validat nu are un buffer binar exact</target>
       </trans-unit>
       <trans-unit id="The raytracing export scene is not ready." xml:space="preserve">
         <source>The raytracing export scene is not ready.</source>
@@ -12266,6 +12538,26 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>This Pose</source>
         <target state="translated">Această postură</target>
       </trans-unit>
+      <trans-unit id="This VoxEdit file is damaged or incomplete." xml:space="preserve">
+        <source>This VoxEdit file is damaged or incomplete.</source>
+        <target state="translated">Acest fișier VoxEdit este deteriorat sau incomplet.</target>
+        <note>Import error dialog: a VoxEdit file has invalid or unreadable data</note>
+      </trans-unit>
+      <trans-unit id="This VoxEdit project is too large or complex to import." xml:space="preserve">
+        <source>This VoxEdit project is too large or complex to import.</source>
+        <target state="translated">Acest proiect VoxEdit este prea mare sau prea complex pentru a fi importat.</target>
+        <note>Import error dialog: a VoxEdit project exceeds the size, file count, node or key limits</note>
+      </trans-unit>
+      <trans-unit id="This animation can’t be exported exactly as it plays in Voxel Max." xml:space="preserve">
+        <source>This animation can’t be exported exactly as it plays in Voxel Max.</source>
+        <target state="translated">Această animație nu poate fi exportată exact așa cum este redată în Voxel Max.</target>
+        <note>Export error dialog: the exported glTF animation would not match the animation in the app</note>
+      </trans-unit>
+      <trans-unit id="This animation contains data Voxel Max can’t export." xml:space="preserve">
+        <source>This animation contains data Voxel Max can’t export.</source>
+        <target state="translated">Această animație conține date pe care Voxel Max nu le poate exporta.</target>
+        <note>Export error dialog: the animation’s editable data can’t be converted for export</note>
+      </trans-unit>
       <trans-unit id="This animation's motion path could not be evaluated with the available preview inputs." xml:space="preserve">
         <source>This animation's motion path could not be evaluated with the available preview inputs.</source>
         <target state="translated">Traiectoria acestei animații nu a putut fi evaluată cu datele de previzualizare disponibile.</target>
@@ -12274,17 +12566,27 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>This document's animations were made in a newer version of Voxel Max. They are kept as they are; update to play or edit them.</source>
         <target state="translated">Animațiile acestui document au fost create într-o versiune mai nouă de Voxel Max. Sunt păstrate neschimbate; actualizați aplicația pentru a le reda sau edita.</target>
       </trans-unit>
+      <trans-unit id="This glTF file is damaged or incomplete." xml:space="preserve">
+        <source>This glTF file is damaged or incomplete.</source>
+        <target state="translated">Acest fișier glTF este deteriorat sau incomplet.</target>
+        <note>Error dialog: a glTF file’s node, skin or animation tables are malformed</note>
+      </trans-unit>
+      <trans-unit id="This glTF file’s animation controls objects in a way Voxel Max doesn’t support." xml:space="preserve">
+        <source>This glTF file’s animation controls objects in a way Voxel Max doesn’t support.</source>
+        <target state="translated">Animația acestui fișier glTF controlează obiectele într-un mod pe care Voxel Max nu îl acceptă.</target>
+        <note>Error dialog: a glTF animation writes object properties Voxel Max can’t track</note>
+      </trans-unit>
       <trans-unit id="This glTF scene requires an animation execution capability that this importer does not implement: %@." xml:space="preserve">
         <source>This glTF scene requires an animation execution capability that this importer does not implement: %@.</source>
         <target state="translated">Această scenă glTF necesită o capacitate de execuție a animației pe care acest importator nu o implementează: %@.</target>
       </trans-unit>
       <trans-unit id="This limb's joints are not set, so its parts may separate when it bends. To set them, open %@'s menu in the Scene outline and choose Set Joint Pivots of Group. Keys already on the limb will then turn about the new joints." xml:space="preserve">
         <source>This limb's joints are not set, so its parts may separate when it bends. To set them, open %@'s menu in the Scene outline and choose Set Joint Pivots of Group. Keys already on the limb will then turn about the new joints.</source>
-        <target state="translated">Articulațiile acestui membru nu sunt setate, așa că părțile lui se pot separa când se îndoaie. Pentru a le seta, deschideți meniul pentru %@ în ierarhia scenei și alegeți Setați pivoturile articulațiilor pentru Grup. Cheile existente ale membrului se vor roti apoi în jurul noilor articulații.</target>
+        <target state="translated">Articulațiile acestui membru nu sunt setate, așa că părțile lui se pot separa când se îndoaie. Pentru a le seta, deschideți meniul pentru %@ în ierarhia scenei și alegeți „Setați pivoturile articulațiilor pentru Grup”. Cheile existente ale membrului se vor roti apoi în jurul noilor articulații.</target>
       </trans-unit>
       <trans-unit id="This limb's joints could not be found, so its parts may separate when it bends. Set each part's pivot where it meets its parent, or try Set Joint Pivots of Group from %@'s menu in the Scene outline." xml:space="preserve">
         <source>This limb's joints could not be found, so its parts may separate when it bends. Set each part's pivot where it meets its parent, or try Set Joint Pivots of Group from %@'s menu in the Scene outline.</source>
-        <target state="translated">Articulațiile acestui membru nu au fost găsite, așa că părțile lui se pot separa când se îndoaie. Setați pivotul fiecărei părți acolo unde se întâlnește cu părintele sau încercați Setați pivoturile articulațiilor pentru Grup din meniul pentru %@ din ierarhia scenei.</target>
+        <target state="translated">Articulațiile acestui membru nu au fost găsite, așa că părțile lui se pot separa când se îndoaie. Setați pivotul fiecărei părți acolo unde se întâlnește cu părintele sau încercați „Setați pivoturile articulațiilor pentru Grup” din meniul pentru %@ din ierarhia scenei.</target>
       </trans-unit>
       <trans-unit id="This part" xml:space="preserve">
         <source>This part</source>
@@ -12304,7 +12606,7 @@ Creați o animație, apoi setați posturi în timp.</target>
       </trans-unit>
       <trans-unit id="This step can’t be undone because the imported rig’s rest pose has changed since this step was made." xml:space="preserve">
         <source>This step can’t be undone because the imported rig’s rest pose has changed since this step was made.</source>
-        <target state="translated">Acest pas nu poate fi anulat deoarece postura de repaus a rig-ului importat s-a modificat de când a fost făcut pasul.</target>
+        <target state="translated">Acest pas nu poate fi infirmat deoarece postura de repaus a rig-ului importat s-a modificat de când a fost făcut pasul.</target>
       </trans-unit>
       <trans-unit id="This transform cannot be represented in the current viewing level." xml:space="preserve">
         <source>This transform cannot be represented in the current viewing level.</source>
@@ -12368,6 +12670,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <target state="translated">Imagini necesare pentru a crea un model pe dispozitiv: minimum %1$d, maximum %2$d.</target>
         <note>Text to explain the photo limits in object capture.</note>
       </trans-unit>
+      <trans-unit id="Toggle sign" xml:space="preserve">
+        <source>Toggle sign</source>
+        <target state="translated">Schimbați semnul</target>
+        <note>VoiceOver label of the numeric keypad key that switches between positive and negative</note>
+      </trans-unit>
       <trans-unit id="Too many materials" xml:space="preserve">
         <source>Too many materials</source>
         <target state="translated">Prea multe materiale</target>
@@ -12412,7 +12719,7 @@ Creați o animație, apoi setați posturi în timp.</target>
       </trans-unit>
       <trans-unit id="Transport metadata for clip %@ requires actor runtime sampling." xml:space="preserve">
         <source>Transport metadata for clip %@ requires actor runtime sampling.</source>
-        <target state="translated">Metadatele de transport pentru clipul %@ necesită eșantionarea rulării actorului.</target>
+        <target state="translated">Metadatele de transport pentru clipul %@ necesită eșantionarea mediului de rulare al actorului.</target>
       </trans-unit>
       <trans-unit id="Trees" xml:space="preserve">
         <source>Trees</source>
@@ -12481,6 +12788,11 @@ Creați o animație, apoi setați posturi în timp.</target>
       <trans-unit id="Turntable" xml:space="preserve">
         <source>Turntable</source>
         <target state="translated">Platou rotativ</target>
+      </trans-unit>
+      <trans-unit id="Turntable: %@" xml:space="preserve">
+        <source>Turntable: %@</source>
+        <target state="translated">Platou rotativ: %@</target>
+        <note>Exporter turntable button: the spin direction, or Off</note>
       </trans-unit>
       <trans-unit id="Turtle Island" xml:space="preserve">
         <source>Turtle Island</source>
@@ -12671,11 +12983,11 @@ Creați o animație, apoi setați posturi în timp.</target>
       </trans-unit>
       <trans-unit id="Unsupported required runtime envelope version" xml:space="preserve">
         <source>Unsupported required runtime envelope version</source>
-        <target state="translated">Versiune neacceptată a învelișului rulării necesare</target>
+        <target state="translated">Versiune neacceptată a învelișului mediului de rulare necesar</target>
       </trans-unit>
       <trans-unit id="Unsupported serialized glTF native animation runtime version %@" xml:space="preserve">
         <source>Unsupported serialized glTF native animation runtime version %@</source>
-        <target state="translated">Versiune neacceptată a rulării native serializate a animației glTF: %@</target>
+        <target state="translated">Versiune neacceptată a mediului de rulare nativ serializat al animației glTF: %@</target>
       </trans-unit>
       <trans-unit id="Unsupported texture coordinate format: %@ bytes per component, %@ components" xml:space="preserve">
         <source>Unsupported texture coordinate format: %@ bytes per component, %@ components</source>
@@ -12703,6 +13015,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>Use iCloud Drive / Voxel Max</source>
         <target state="translated">Folosiți iCloud Drive / Voxel Max</target>
         <note>The title of a button that lets the user choose to use iCloud Drive for storing scenes.</note>
+      </trans-unit>
+      <trans-unit id="VCR Font" xml:space="preserve">
+        <source>VCR Font</source>
+        <target state="translated">Font VCR</target>
+        <note>Stencil library section: letters in the VCR typeface</note>
       </trans-unit>
       <trans-unit id="Value" xml:space="preserve">
         <source>Value</source>
@@ -12769,6 +13086,41 @@ Creați o animație, apoi setați posturi în timp.</target>
       <trans-unit id="Voxel Max Scene render style." xml:space="preserve">
         <source>Voxel Max Scene render style.</source>
         <target state="translated">Stilul de randare al scenei Voxel Max.</target>
+      </trans-unit>
+      <trans-unit id="Voxel Max can’t open this type of file." xml:space="preserve">
+        <source>Voxel Max can’t open this type of file.</source>
+        <target state="translated">Voxel Max nu poate deschide acest tip de fișier.</target>
+        <note>Import error dialog: the chosen file’s format isn’t one Voxel Max can import</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t access this file." xml:space="preserve">
+        <source>Voxel Max couldn’t access this file.</source>
+        <target state="translated">Voxel Max nu a putut accesa acest fișier.</target>
+        <note>Shortcuts error: a convert action received a file it can’t open</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t create the scene." xml:space="preserve">
+        <source>Voxel Max couldn’t create the scene.</source>
+        <target state="translated">Voxel Max nu a putut crea scena.</target>
+        <note>Shortcuts error: the Create Voxel Max Scene action failed to make or open the new scene</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t process this animation." xml:space="preserve">
+        <source>Voxel Max couldn’t process this animation.</source>
+        <target state="translated">Voxel Max nu a putut procesa această animație.</target>
+        <note>Error message shown when the animation engine rejects an animation during playback, import or export</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t read the dropped item." xml:space="preserve">
+        <source>Voxel Max couldn’t read the dropped item.</source>
+        <target state="translated">Voxel Max nu a putut citi elementul plasat.</target>
+        <note>Import error dialog: a dragged or pasted item couldn’t be loaded as a file</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t read the objects in this glTF file." xml:space="preserve">
+        <source>Voxel Max couldn’t read the objects in this glTF file.</source>
+        <target state="translated">Voxel Max nu a putut citi obiectele din acest fișier glTF.</target>
+        <note>Import error dialog: the object geometry in a glTF file can’t be read</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t run the animation in this glTF file." xml:space="preserve">
+        <source>Voxel Max couldn’t run the animation in this glTF file.</source>
+        <target state="translated">Voxel Max nu a putut rula animația din acest fișier glTF.</target>
+        <note>Import error dialog: the animation program inside a glTF file failed to start or run</note>
       </trans-unit>
       <trans-unit id="Voxel Max needs access to the VoxEdit project folder." xml:space="preserve">
         <source>Voxel Max needs access to the VoxEdit project folder.</source>
@@ -12843,7 +13195,7 @@ Creați o animație, apoi setați posturi în timp.</target>
       </trans-unit>
       <trans-unit id="Whole-scene native runtime import requires an explicit destination scene identity" xml:space="preserve">
         <source>Whole-scene native runtime import requires an explicit destination scene identity</source>
-        <target state="translated">Importul rulării native pentru întreaga scenă necesită o identitate explicită a scenei de destinație</target>
+        <target state="translated">Importul mediului de rulare nativ pentru întreaga scenă necesită o identitate explicită a scenei de destinație</target>
       </trans-unit>
       <trans-unit id="Works best in controlled indoor environments (Help, Object Capture)" xml:space="preserve">
         <source>Works best in controlled indoor environments.</source>
@@ -12876,8 +13228,8 @@ Creați o animație, apoi setați posturi în timp.</target>
       <trans-unit id="Your object may have single color surfaces or be too reflective to add more segments. Tap Continue to capture more detail&#10;without flipping, or Flip Object Anyway. (Review, Object Capture)" xml:space="preserve">
         <source>Your object may have single color surfaces or be too reflective to add more segments. Tap Continue to capture more
 detail without flipping, or Flip Object Anyway.</source>
-        <target state="translated">Obiectul poate avea suprafețe de o singură culoare sau poate fi prea reflectorizant pentru a adăuga mai multe segmente. Atingeți Continuați pentru a captura mai multe
-detalii fără a-l întoarce sau Întoarceți obiectul oricum.</target>
+        <target state="translated">Obiectul poate avea suprafețe de o singură culoare sau poate fi prea reflectorizant pentru a adăuga mai multe segmente. Atingeți „Continuați” pentru a captura mai multe
+detalii fără a-l întoarce sau „Întoarceți obiectul oricum”.</target>
         <note>Feedback that this object is likely to fail if flipped.</note>
       </trans-unit>
       <trans-unit id="Your scene folder is unavailable. Choose a scene folder in the Gallery, then try again." xml:space="preserve">
@@ -12962,6 +13314,11 @@ detalii fără a-l întoarce sau Întoarceți obiectul oricum.</target>
         <source>color format</source>
         <target state="translated">formatul de culoare</target>
         <note>Qubicle file header field</note>
+      </trans-unit>
+      <trans-unit id="copy" xml:space="preserve">
+        <source>copy</source>
+        <target state="translated">copie</target>
+        <note>Word added after a document's name when it is duplicated, as in “Castle copy” and “Castle copy 2”</note>
       </trans-unit>
       <trans-unit id="degrees" xml:space="preserve">
         <source>degrees</source>
@@ -13162,11 +13519,11 @@ detalii fără a-l întoarce sau Întoarceți obiectul oricum.</target>
       </trans-unit>
       <trans-unit id="iCloud keeps “%@” downloaded because it or a folder above it is set to Keep Downloaded. To free up the space, turn off Keep Downloaded for that folder in Finder." xml:space="preserve">
         <source>iCloud keeps “%@” downloaded because it or a folder above it is set to Keep Downloaded. To free up the space, turn off Keep Downloaded for that folder in Finder.</source>
-        <target state="translated">iCloud păstrează descărcat elementul „%@” deoarece el sau un dosar care îl conține are setarea Păstrați descărcat. Pentru a elibera spațiul, dezactivați Păstrați descărcat pentru dosarul respectiv în Finder.</target>
+        <target state="translated">iCloud păstrează descărcat elementul „%@” deoarece el sau un dosar care îl conține are setarea „Păstrați descărcat”. Pentru a elibera spațiul, dezactivați „Păstrați descărcat” pentru dosarul respectiv în Finder.</target>
       </trans-unit>
       <trans-unit id="iCloud keeps “%@” downloaded because it or a folder above it is set to Keep Downloaded. To free up the space, turn off Keep Downloaded for that folder in the Files app." xml:space="preserve">
         <source>iCloud keeps “%@” downloaded because it or a folder above it is set to Keep Downloaded. To free up the space, turn off Keep Downloaded for that folder in the Files app.</source>
-        <target state="translated">iCloud păstrează descărcat elementul „%@” deoarece el sau un dosar care îl conține are setarea Păstrați descărcat. Pentru a elibera spațiul, dezactivați Păstrați descărcat pentru dosarul respectiv în aplicația Fișiere.</target>
+        <target state="translated">iCloud păstrează descărcat elementul „%@” deoarece el sau un dosar care îl conține are setarea „Păstrați descărcat”. Pentru a elibera spațiul, dezactivați „Păstrați descărcat” pentru dosarul respectiv în aplicația Fișiere.</target>
       </trans-unit>
       <trans-unit id="import destination unavailable" xml:space="preserve">
         <source>import destination unavailable</source>
@@ -13214,7 +13571,7 @@ detalii fără a-l întoarce sau Întoarceți obiectul oricum.</target>
       </trans-unit>
       <trans-unit id="ref #%@" xml:space="preserve">
         <source>ref #%@</source>
-        <target state="translated">ref. #%@</target>
+        <target state="translated">ref. nr. %@</target>
       </trans-unit>
       <trans-unit id="registered=%@; attempts=" xml:space="preserve">
         <source>registered=%@; attempts=</source>
@@ -13294,7 +13651,7 @@ detalii fără a-l întoarce sau Întoarceți obiectul oricum.</target>
       </trans-unit>
       <trans-unit id="unexpected failed undo completion: %@" xml:space="preserve">
         <source>unexpected failed undo completion: %@</source>
-        <target state="translated">finalizare neașteptată a anulării eșuate: %@</target>
+        <target state="translated">finalizare neașteptată a infirmării eșuate: %@</target>
       </trans-unit>
       <trans-unit id="visibility channel" xml:space="preserve">
         <source>visibility channel</source>
@@ -13312,6 +13669,11 @@ detalii fără a-l întoarce sau Întoarceți obiectul oricum.</target>
         <source>z-axis orientation</source>
         <target state="translated">orientarea axei z</target>
         <note>Qubicle file header field</note>
+      </trans-unit>
+      <trans-unit id="“%@” isn’t in the ZIP file." xml:space="preserve">
+        <source>“%@” isn’t in the ZIP file.</source>
+        <target state="translated">„%@” nu se află în fișierul ZIP.</target>
+        <note>Sprite slices viewer: an image the sheet lists is missing from the archive</note>
       </trans-unit>
       <trans-unit id="↻ %@–%@f" xml:space="preserve">
         <source>↻ %@–%@f</source>
@@ -13724,12 +14086,12 @@ detalii fără a-l întoarce sau Întoarceți obiectul oricum.</target>
       </trans-unit>
       <trans-unit id="Oq7-fO-Vdt.normalTitle" xml:space="preserve">
         <source>Material #1</source>
-        <target state="translated">Material #1</target>
+        <target state="translated">Material nr. 1</target>
         <note>Class = "VXButton"; normalTitle = "Material #1"; ObjectID = "Oq7-fO-Vdt";</note>
       </trans-unit>
       <trans-unit id="r4p-Vo-s0X.normalTitle" xml:space="preserve">
         <source>Material #1</source>
-        <target state="translated">Material #1</target>
+        <target state="translated">Material nr. 1</target>
         <note>Class = "UIButton"; normalTitle = "Material #1"; ObjectID = "r4p-Vo-s0X";</note>
       </trans-unit>
     </body>
@@ -14024,7 +14386,7 @@ detalii fără a-l întoarce sau Întoarceți obiectul oricum.</target>
         <source>The document was deleted on another device.
 Navigate to Recently Deleted to recover it.</source>
         <target state="translated">Documentul a fost șters pe alt dispozitiv.
-Accesați Șterse recent pentru a-l recupera.</target>
+Accesați „Șterse recent” pentru a-l recupera.</target>
       </trans-unit>
       <trans-unit id="Alert.Document.Deleted.Title" xml:space="preserve">
         <source>Document Deleted</source>
@@ -14092,7 +14454,7 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="Alert.Document.SaveFailed.RecoveryHint.None" xml:space="preserve">
         <source>No recovery copy could be written. Use Save a Copy… to keep your latest changes somewhere else.</source>
-        <target state="translated">Nu s-a putut scrie nicio copie de recuperare. Folosiți Salvați o copie… pentru a păstra ultimele modificări în altă parte.</target>
+        <target state="translated">Nu s-a putut scrie nicio copie de recuperare. Folosiți „Salvați o copie…” pentru a păstra ultimele modificări în altă parte.</target>
       </trans-unit>
       <trans-unit id="Alert.Document.SaveFailed.SaveCopy" xml:space="preserve">
         <source>Save a Copy…</source>
@@ -14108,7 +14470,7 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="Alert.EditObject.ConvertMesh.Message" xml:space="preserve">
         <source>Edit Object turns this mesh into voxels.</source>
-        <target state="translated">Comanda Editați obiectul transformă această plasă în voxeli.</target>
+        <target state="translated">Comanda „Editați obiectul” transformă această plasă în voxeli.</target>
       </trans-unit>
       <trans-unit id="Alert.EditObject.ConvertMesh.Title" xml:space="preserve">
         <source>Convert Mesh to Voxels?</source>
@@ -14250,7 +14612,7 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="Scene.TransformUnavailable" xml:space="preserve">
         <source>Cannot transform in this view. Use Select Items.</source>
-        <target state="translated">Nu se poate transforma în această vizualizare. Folosiți Selectați elemente.</target>
+        <target state="translated">Nu se poate transforma în această vizualizare. Folosiți „Selectați elemente”.</target>
       </trans-unit>
       <trans-unit id="VXAntialiasingStyle.Button" xml:space="preserve">
         <source>Anti-Aliasing Style</source>
@@ -14928,7 +15290,7 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="VXComposeType.Select.Color.Instances" xml:space="preserve">
         <source>Select All Clones - Color</source>
-        <target state="translated">Selectare clone - Culoare</target>
+        <target state="translated">Selectare toate clonele - Culoare</target>
       </trans-unit>
       <trans-unit id="VXComposeType.Select.Color.Invert" xml:space="preserve">
         <source>Invert Selection - Color</source>
@@ -14968,7 +15330,7 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="VXComposeType.Select.Volume.Instances" xml:space="preserve">
         <source>Select All Clones</source>
-        <target state="translated">Selectare clone</target>
+        <target state="translated">Selectare toate clonele</target>
       </trans-unit>
       <trans-unit id="VXComposeType.Select.Volume.Invert" xml:space="preserve">
         <source>Invert Selection</source>
@@ -15948,7 +16310,7 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="VXRenderStyle.ToolTip.SurfaceNets" xml:space="preserve">
         <source>💡Rounds voxels into an organic surface. Use the Smoothness slider to control how round.</source>
-        <target state="translated">💡Rotunjește voxelii într-o suprafață organică. Folosiți glisorul Netezime pentru a controla cât de rotundă este.</target>
+        <target state="translated">💡Rotunjește voxelii într-o suprafață organică. Folosiți glisorul „Netezime” pentru a controla cât de rotundă este.</target>
       </trans-unit>
       <trans-unit id="VXRenderStyle.ToolTip.Voxels" xml:space="preserve">
         <source>💡Displays individual cubic blocks maintaining the original voxel structure.</source>
@@ -15960,19 +16322,19 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="VXReplayRecordMenu.360" xml:space="preserve">
         <source>Record - 360 Spin</source>
-        <target state="translated">Înregistrare - Rotire 360</target>
+        <target state="translated">Înregistrare - Rotire 360°</target>
       </trans-unit>
       <trans-unit id="VXReplayRecordMenu.360CCW" xml:space="preserve">
         <source>Record - 360 Spin CCW</source>
-        <target state="translated">Înregistrare - Rotire 360 antiorară</target>
+        <target state="translated">Înregistrare - Rotire 360° antiorară</target>
       </trans-unit>
       <trans-unit id="VXReplayRecordMenu.Button.360" xml:space="preserve">
         <source>360 Spin</source>
-        <target state="translated">Rotire 360</target>
+        <target state="translated">Rotire 360°</target>
       </trans-unit>
       <trans-unit id="VXReplayRecordMenu.Button.360CCW" xml:space="preserve">
         <source>360 Spin CCW</source>
-        <target state="translated">Rotire 360 antiorară</target>
+        <target state="translated">Rotire 360° antiorară</target>
       </trans-unit>
       <trans-unit id="VXReplayRecordMenu.Button.Manual" xml:space="preserve">
         <source>Manual</source>
@@ -15984,19 +16346,19 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="VXReplayShareMenu.360" xml:space="preserve">
         <source>AR - 360 Spin</source>
-        <target state="translated">AR - Rotire 360</target>
+        <target state="translated">AR - Rotire 360°</target>
       </trans-unit>
       <trans-unit id="VXReplayShareMenu.360CCW" xml:space="preserve">
         <source>AR - 360 Spin CCW</source>
-        <target state="translated">AR - Rotire 360 antiorară</target>
+        <target state="translated">AR - Rotire 360° antiorară</target>
       </trans-unit>
       <trans-unit id="VXReplayShareMenu.Button.360" xml:space="preserve">
         <source>360 Spin</source>
-        <target state="translated">Rotire 360</target>
+        <target state="translated">Rotire 360°</target>
       </trans-unit>
       <trans-unit id="VXReplayShareMenu.Button.360CCW" xml:space="preserve">
         <source>360 Spin CCW</source>
-        <target state="translated">Rotire 360 antiorară</target>
+        <target state="translated">Rotire 360° antiorară</target>
       </trans-unit>
       <trans-unit id="VXReplayShareMenu.Button.Static" xml:space="preserve">
         <source>Static</source>
@@ -17864,7 +18226,7 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Palette.Copy.Colors.Index" xml:space="preserve">
         <source>Color #%@ Copied</source>
-        <target state="translated">Culoare #%@ copiată</target>
+        <target state="translated">Culoare nr. %@ copiată</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Palette.Copy.Colors.Range" xml:space="preserve">
         <source>Color Range [%@, %@] Copied</source>
@@ -17876,7 +18238,7 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Palette.Copy.Materials.Index" xml:space="preserve">
         <source>Material #%@ Copied</source>
-        <target state="translated">Material #%@ copiat</target>
+        <target state="translated">Material nr. %@ copiat</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Palette.Done" xml:space="preserve">
         <source>Close</source>
@@ -17916,7 +18278,7 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Palette.MaterialsList" xml:space="preserve">
         <source>Material #%@</source>
-        <target state="translated">Material #%@</target>
+        <target state="translated">Material nr. %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Palette.More" xml:space="preserve">
         <source>More</source>
@@ -17936,7 +18298,7 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Palette.Paste.Colors.Index" xml:space="preserve">
         <source>Color #%@ Pasted</source>
-        <target state="translated">Culoare #%@ lipită</target>
+        <target state="translated">Culoare nr. %@ lipită</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Palette.Paste.Colors.Range" xml:space="preserve">
         <source>Color Range [%@, %@] Pasted</source>
@@ -17948,7 +18310,7 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Palette.Paste.Materials.Index" xml:space="preserve">
         <source>Material #%@ Pasted</source>
-        <target state="translated">Material #%@ lipit</target>
+        <target state="translated">Material nr. %@ lipit</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Palette.Pick" xml:space="preserve">
         <source>Pick Color</source>
@@ -17960,11 +18322,11 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Palette.Select.Color.Index" xml:space="preserve">
         <source>Select Color #%@</source>
-        <target state="translated">Selectați culoarea #%@</target>
+        <target state="translated">Selectați culoarea nr. %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Palette.Select.Color.Index.WithDoubleTap" xml:space="preserve">
         <source>Select Color #%@</source>
-        <target state="translated">Selectați culoarea #%@</target>
+        <target state="translated">Selectați culoarea nr. %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Palette.Select.Color.Range" xml:space="preserve">
         <source>Select Color Range [%@, %@]</source>
@@ -17976,7 +18338,7 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Palette.Select.Material.Index" xml:space="preserve">
         <source>Select Material #%@</source>
-        <target state="translated">Selectați materialul #%@</target>
+        <target state="translated">Selectați materialul nr. %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.PaletteEditor" xml:space="preserve">
         <source>Palette Editor</source>
@@ -18156,11 +18518,11 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Recorder.Preview.TrimEnd" xml:space="preserve">
         <source>Trim end</source>
-        <target state="translated">Tăiați sfârșitul</target>
+        <target state="translated">Scurtați sfârșitul</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Recorder.Preview.TrimStart" xml:space="preserve">
         <source>Trim start</source>
-        <target state="translated">Tăiați începutul</target>
+        <target state="translated">Scurtați începutul</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Recorder.Rendering" xml:space="preserve">
         <source>Rendering Recording</source>
@@ -18328,7 +18690,7 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Scene.Recent.Camera.Index" xml:space="preserve">
         <source>Camera #%@</source>
-        <target state="translated">Cameră #%@</target>
+        <target state="translated">Cameră nr. %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Scene.Recent.Gallery" xml:space="preserve">
         <source>Open Recent…</source>
@@ -18340,7 +18702,7 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Scene.Recent.Palette.Index" xml:space="preserve">
         <source>Palette #%@</source>
-        <target state="translated">Paletă #%@</target>
+        <target state="translated">Paletă nr. %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Scene.Recent.Settings" xml:space="preserve">
         <source>Settings Bookmarks…</source>
@@ -18348,7 +18710,7 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Scene.Recent.Settings.Index" xml:space="preserve">
         <source>Settings #%@</source>
-        <target state="translated">Configurări #%@</target>
+        <target state="translated">Configurări nr. %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Scene.Refresh.Selected" xml:space="preserve">
         <source>Refresh Selected</source>
@@ -21158,7 +21520,7 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="SIMULATE_SAVE_FAILURE.tooltip" xml:space="preserve">
         <source>Every save fails after the package is written, so retries, the recovery copy and Close Anyway can be exercised. Turn off to let the next autosave succeed.</source>
-        <target state="translated">Fiecare salvare eșuează după scrierea pachetului, astfel încât reîncercările, copia de recuperare și Închideți oricum pot fi testate. Dezactivați opțiunea pentru ca următoarea salvare automată să reușească.</target>
+        <target state="translated">Fiecare salvare eșuează după scrierea pachetului, astfel încât reîncercările, copia de recuperare și „Închideți oricum” pot fi testate. Dezactivați opțiunea pentru ca următoarea salvare automată să reușească.</target>
       </trans-unit>
       <trans-unit id="TOOLTIPS_MODE" xml:space="preserve">
         <source>Tooltips</source>
@@ -21194,7 +21556,7 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="HISTORY_PERSISTENCE.tooltip" xml:space="preserve">
         <source>When disabled, undo and edit history stays available only for the current session and is not saved into scene files</source>
-        <target state="translated">Când opțiunea este dezactivată, istoricul de anulare și editare rămâne disponibil doar pentru sesiunea curentă și nu este salvat în fișierele scenelor</target>
+        <target state="translated">Când opțiunea este dezactivată, istoricul de infirmare și editare rămâne disponibil doar pentru sesiunea curentă și nu este salvat în fișierele scenelor</target>
       </trans-unit>
       <trans-unit id="SIDE_HELPERS" xml:space="preserve">
         <source>Side Guides Always On</source>
@@ -21218,7 +21580,7 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="UNDO_REDO_RESTORE_VIEW_ORIGIN.tooltip" xml:space="preserve">
         <source>When enabled, camera view's origin is restored on undo or redo</source>
-        <target state="translated">Când opțiunea este activată, originea vizualizării camerei este restaurată la anulare sau refacere</target>
+        <target state="translated">Când opțiunea este activată, originea vizualizării camerei este restaurată la infirmare sau refacere</target>
       </trans-unit>
       <trans-unit id="UNDO_REDO_TAP_GESTURES" xml:space="preserve">
         <source>Undo/Redo Tap Gestures</source>
@@ -21226,7 +21588,7 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="UNDO_REDO_TAP_GESTURES.tooltip" xml:space="preserve">
         <source>When disabled, two-finger and three-finger tap will not undo or redo</source>
-        <target state="translated">Când opțiunea este dezactivată, atingerea cu două sau cu trei degete nu anulează și nu reface</target>
+        <target state="translated">Când opțiunea este dezactivată, atingerea cu două sau cu trei degete nu mai declanșează infirmarea sau refacerea</target>
       </trans-unit>
       <trans-unit id="VERSION_NUMBER" xml:space="preserve">
         <source>Version</source>
@@ -21302,7 +21664,7 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="SOCIAL_CONTACT_US_FOOTER" xml:space="preserve">
         <source>You're using Voxel Max #VERSION#</source>
-        <target state="translated">Folosiți Voxel Max #VERSION#</target>
+        <target state="translated">Versiune Voxel Max #VERSION#</target>
       </trans-unit>
       <trans-unit id="SOCIAL_DISCORD" xml:space="preserve">
         <source>Support</source>
@@ -21414,7 +21776,7 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="WHATSNEW_SCENES_SUBTITLE" xml:space="preserve">
         <source>Open one in New Scene. It plays.</source>
-        <target state="translated">Deschideți una din Scenă nouă. Se redă singură.</target>
+        <target state="translated">Deschideți una din „Scenă nouă”. Se redă singură.</target>
       </trans-unit>
     </body>
   </file>

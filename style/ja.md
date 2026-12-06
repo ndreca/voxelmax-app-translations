@@ -6,7 +6,7 @@ Model: Apple's own Japanese UI in iOS, iPadOS and macOS (Finder, Photos, Keynote
 - Full sentences (alerts, descriptions, help text, tooltips, VoiceOver hints, privacy strings) use です/ます: 「シーンを保存できませんでした。」「ドラッグしてカメラを回転します。」
 - Never address the user as あなた; leave the subject out as Apple does.
 - Requests use 〜してください only where English asks the user to do something; plain descriptions end in 〜します.
-- VoiceOver hints follow Apple's pattern: 「ダブルタップすると開きます。」/「〜します。」 English "Activate to …" hints become 「実行すると〜します」 (実行するとこのキーを選択します). VoiceOver announcements of a finished action use 〜しました (選択に追加しました).
+- VoiceOver hints follow Apple's pattern: 「ダブルタップすると開きます。」/「〜します。」 English "Activate to …" hints become 「実行すると〜します」 (実行するとこのキーフレームを選択します). VoiceOver announcements of a finished action use 〜しました (選択に追加しました).
 - Technical error strings (export, runtime, glTF) stay precise and plain: 「〇〇があいまいです」「〇〇が見つかりません」「〇〇を利用できません」. Export as a noun is 書き出し (never エクスポート), matrix is 行列, transform is トランスフォーム, actor is アクター, runtime is ランタイム. Add 。 only when the English sentence has a period.
 
 ## Buttons, menu items, toolbar and segment titles
@@ -26,7 +26,7 @@ Model: Apple's own Japanese UI in iOS, iPadOS and macOS (Finder, Photos, Keynote
 - With an object: 「プロジェクトを開いています…」 or 「〇〇を書き出し中…」; keep the 〜中… form when it is shorter.
 - Finished states use 〜しました (保存しました, コピーしました); short badges may use a noun (完了, 準備完了, 利用不可).
 - Errors: 「〇〇できませんでした。」 for failures, 「〇〇できません。」 for things that are not possible.
-- Alert titles of the form "Keys Not Moved", "Interpolation Not Changed" read 「キーを移動できませんでした」「補間を変更できませんでした」.
+- Alert titles of the form "Keys Not Moved", "Interpolation Not Changed" read 「キーフレームを移動できませんでした」「補間を変更できませんでした」.
 - Validation messages ("Enter a name", "Choose a speed from 0.05 to 20") end in 〜してください; ranges use 〜 (0.05〜20, 0〜%lld).
 - Undo action names and status prefixes ("Playback: %@") use the full-width colon: 「再生：%@」.
 - Compact progress HUD labels stay short nouns: SPP サンプル, Pct. 進捗, ETA 残り, Avg. 平均.
@@ -37,7 +37,7 @@ Model: Apple's own Japanese UI in iOS, iPadOS and macOS (Finder, Photos, Keynote
 - Questions end with ？ (シーンを削除しますか？). Avoid ！ unless the English is an exclamation that must stay one.
 - Fragments (labels, buttons, short status) take no 。; full sentences end with 。.
 - Settings subtitles and tooltips mirror the English final period: add 。 only when the English sentence ends with one.
-- No space between Japanese and Latin text or numbers: Finderに表示, iCloudに保存, IKをオン, %lld個のキー, フレーム%@. Keep spaces inside Latin phrases (Foundry AI, Apple Pencil, Wavefront OBJ).
+- No space between Japanese and Latin text or numbers: Finderに表示, iCloudに保存, IKをオン, %lld個のキーフレーム, フレーム%@. Keep spaces inside Latin phrases (Foundry AI, Apple Pencil, Wavefront OBJ).
 - Separators copied from English layout strings stay as they are, with their spaces: " · ", " → ", " – ", "%@ - %@". Do not add spaces around placeholders beyond what the English has between non-Japanese parts.
 - Pure format strings with no words (%@, %@ %@, %@, %@) stay unchanged.
 
@@ -51,7 +51,7 @@ Model: Apple's own Japanese UI in iOS, iPadOS and macOS (Finder, Photos, Keynote
 - Frame shorthand F%@ (current frame) stays as in English.
 
 ## Plurals
-- Japanese has only `plural.other`. Write one form that reads for every number, using a counter (「%lld個のキー」「%lldフレーム」) rather than a plural noun.
+- Japanese has only `plural.other`. Write one form that reads for every number, using a counter (「%lld個のキーフレーム」「%lldフレーム」) rather than a plural noun.
 
 ## Keyboard shortcuts
 - Keep glyphs exactly (⌘ ⌥ ⇧ ⌃ ⌫ ↩︎ ⎋). In prose use Apple's key names: Command, Option, Shift, Control, Return, Delete, Esc, Tab, スペースバー, 矢印キー; join with ＋ as Apple Support does (Command＋Z), or copy the English form when the string shows glyphs.

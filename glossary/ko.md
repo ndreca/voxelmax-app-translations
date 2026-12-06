@@ -35,9 +35,10 @@ Animation “Key” is always 키 프레임 (Apple writes it with a space); a ph
 | Animation Timeline | 애니메이션 타임라인 |
 | Animation | 애니메이션 |
 | Animations | 애니메이션 |
-| Anti-Aliasing (Dithered / Smooth) | 안티에일리어싱 (디더링 / 부드럽게) |
-| Appearance - Light / Dark / Auto | 모양 - 라이트 / 모양 - 다크 / 모양 - 자동 |
-| Appearance | 모양 |
+| Anti-Aliasing (Dithered / Smooth) | 안티에일리어싱 (디더링 / 부드러움) |
+| Appearance - Light / Dark / Auto (light/dark setting) | 화면 모드 - 라이트 / 화면 모드 - 다크 / 화면 모드 - 자동 |
+| Appearance (light/dark setting; Apple: 화면 모드) | 화면 모드 |
+| Appearance (stencil look, geometric look) | 모양 |
 | Apply | 적용 |
 | Art Kit | 아트 키트 |
 | Ascending | 오름차순 |
@@ -283,7 +284,8 @@ Animation “Key” is always 키 프레임 (Apple writes it with a space); a ph
 | Hinge | 경첩 |
 | History | 기록 |
 | Hold Last Frame | 마지막 프레임 유지 |
-| Hollow (brush) | 속이 빈 |
+| Hollow (brush, before a noun: Hollow Cubic Brush) | 속이 빈 |
+| Hollow (brush, after a dash: Cubic - Hollow) | 속 빔 |
 | Hue | 색조 |
 | Image | 이미지 |
 | Import File | 파일 가져오기 |
@@ -291,7 +293,7 @@ Animation “Key” is always 키 프레임 (Apple writes it with a space); a ph
 | Import to Foundry | Foundry로 가져오기 |
 | Import | 가져오기 |
 | Import/Export | 가져오기/내보내기 |
-| Increase / Decrease Brush Size | 브러시 크기 증가 / 브러시 크기 감소 |
+| Increase / Decrease Brush Size | 브러시 크기 늘리기 / 브러시 크기 줄이기 |
 | Info | 정보 |
 | Inline Color Editor | 인라인 색상 편집기 |
 | Inspector | 인스펙터 |
@@ -306,7 +308,7 @@ Animation “Key” is always 키 프레임 (Apple writes it with a space); a ph
 | Keep (conflict resolution) | 유지 |
 | Keep Direction | 방향 유지 |
 | Keep Downloaded (iCloud) | 다운로드 항목 유지 |
-| Keep Editing | 계속 편집하기 |
+| Keep Editing | 계속 편집 |
 | Keep End Direction / Free End Direction | 끝 방향 유지 / 끝 방향 해제 |
 | Key Selected | 선택 항목에 키 프레임 추가 |
 | Key | 키 프레임 |
@@ -326,7 +328,7 @@ Animation “Key” is always 키 프레임 (Apple writes it with a space); a ph
 | Light (appearance) | 라이트 |
 | Light (lamp, intensity) | 조명 |
 | Lighting | 조명 |
-| Lighting - Blinn / Constant / Physically Based | 조명 - 블린 / 조명 - 상수 / 조명 - 물리 기반 |
+| Lighting - Blinn / Constant / Physically Based | 조명 - Blinn / 조명 - 상수 / 조명 - 물리 기반 (Blinn is a model name and stays Latin) |
 | Limb End | 팔다리 끝 |
 | Limb | 팔다리 |
 | Limit (joint limit) | 제한 |
@@ -356,6 +358,7 @@ Animation “Key” is always 키 프레임 (Apple writes it with a space); a ph
 | Mode | 모드 |
 | Model | 모델 |
 | More | 더 보기 |
+| More options (tooltip) | 추가 옵션 |
 | Motion Blur | 모션 흐림 효과 |
 | Motion Preview | 모션 미리보기 |
 | Move (file to a folder) | 이동 |
@@ -380,7 +383,7 @@ Animation “Key” is always 키 프레임 (Apple writes it with a space); a ph
 | None | 없음 |
 | Not selected | 선택 안 됨 |
 | Nudge Selection Earlier / Later | 선택 항목을 1프레임 앞당기기 / 선택 항목을 1프레임 늦추기 |
-| Nudge | 조금 이동 |
+| Nudge | 미세 이동 |
 | Object (physical object, Object Capture) | 물체 |
 | Object Editor | 오브젝트 편집기 |
 | Object Mode / Area Mode (Object Capture) | 오브젝트 모드 / 영역 모드 |
@@ -417,7 +420,7 @@ Animation “Key” is always 키 프레임 (Apple writes it with a space); a ph
 | Parent / Child (hierarchy) | 상위 항목 / 하위 항목 |
 | Part | 파트 |
 | Parts | 파트 |
-| Paste Items Over / Inside | 위에 항목 붙여넣기 / 안에 항목 붙여넣기 |
+| Paste Items Over / Inside | 항목 위에 붙여넣기 / 항목 안에 붙여넣기 |
 | Paste Keys at Playhead | 재생헤드에 키 프레임 붙여넣기 |
 | Paste Palette | 팔레트 붙여넣기 |
 | Paste | 붙여넣기 |
@@ -456,7 +459,7 @@ Animation “Key” is always 키 프레임 (Apple writes it with a space); a ph
 | Previous | 이전 |
 | Primary Key | 기준 키 프레임 |
 | Primary key | 기준 키 프레임 |
-| Primary | 주 |
+| Primary / Primary & Secondary (Presenter helpers) | 기본 / 기본 및 보조 |
 | Privacy Policy | 개인정보 처리방침 |
 | Process | 처리 |
 | Processing | 처리 중… |
@@ -526,7 +529,8 @@ Animation “Key” is always 키 프레임 (Apple writes it with a space); a ph
 | Save | 저장 |
 | Saved | 저장됨 |
 | Saving | 저장 중… |
-| Scale | 크기 |
+| Scale (property, channel; never 크기, which is Size) | 배율 |
+| Scale (tool, verb) | 크기 조절 |
 | Scene composition | 장면 구성 |
 | Scene Editor | 장면 편집기 |
 | Scene name | 장면 이름 |
@@ -566,7 +570,7 @@ Animation “Key” is always 키 프레임 (Apple writes it with a space); a ph
 | Size | 크기 |
 | Skip | 건너뛰기 |
 | Smooth SN / Faceted MC | 부드러운 SN / 각진 MC |
-| Smooth | 부드럽게 |
+| Smooth (setting value) | 부드러움 |
 | Snap to Frames | 프레임에 스냅 |
 | Sort by | 정렬 기준 |
 | Spacing | 간격 |
@@ -597,7 +601,7 @@ Animation “Key” is always 키 프레임 (Apple writes it with a space); a ph
 | Timeline | 타임라인 |
 | Tint / Grain (renderer settings) | 틴트 / 그레인 |
 | Tip (IK chain end) | 끝점 |
-| Toggle X (menu item) | X 토글 |
+| Toggle X (menu item) | X 켜기/끄기 (a show/hide item: X 보기/가리기); never 토글 |
 | Tool names (Move Tool, Rotate Tool …) | 이동 도구, 회전 도구, 미러 도구, 생성 도구 |
 | Tool | 도구 |
 | Toolbars | 도구 막대 |

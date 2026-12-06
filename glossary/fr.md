@@ -2,7 +2,7 @@
 
 Use Apple's French system terms for standard commands ([Apple Mac keyboard shortcuts](https://support.apple.com/fr-fr/102650)) and the Final Cut Pro / Keynote terms for animation. Keep object names, user content, file extensions, product names, format names and keyboard shortcut glyphs intact. Register, punctuation and button grammar are in `Localization/style/fr.md` (vous, infinitive commands, « » with U+00A0 inside, U+00A0 before : ; ! ?, … with no space before it, ’ apostrophe).
 
-Animation “Key/Keyframe” is always “image clé” (plural “images clés”) and “Frame” is “image”. Rendering “Outline” is the visible contour (Contour); the object tree uses “Hiérarchie”. Camera faces on the view cube (Front, Back, Left, Right, Top, Bottom) are Avant, Arrière, Gauche, Droite, Haut, Bas; navigation “Back” is Retour. “Asset” is a reusable model in the Asset Manager: ressource (Gestionnaire de ressources); a scene “Object” is “objet”, a model “Part” is “pièce”, a list “Item” is “élément”. Animation “Record/Recording” records motion: enregistrer / enregistrement; the Presenter screen recorder is “enregistrement de l’écran”. Boolean combine modes follow Keynote: Combiner - Unir / Croiser / Soustraire / Exclure. “Replicate” is a service name and stays Replicate. Error titles of the form “X Not Moved/Changed/Pasted” read “Impossible de déplacer/modifier/coller X”.
+Animation “Key/Keyframe” is always “image clé” (plural “images clés”) and “Frame” is “image”. Rendering “Outline” is the visible contour (Contour); the object tree uses “Hiérarchie”. Camera faces on the view cube (Front, Back, Left, Right, Top, Bottom) are Avant, Arrière, Gauche, Droite, Haut, Bas; navigation “Back” is Retour. “Asset” is a reusable model in the Asset Manager: ressource (Gestionnaire de ressources); a scene “Object” is “objet”, a model “Part” is “pièce”, a list “Item” is “élément”. Animation “Record/Recording” records motion: the noun is “enregistrement”, but a bare “Record” command is never “Enregistrer”, which is Apple’s Save; write “Enregistrer le mouvement”, or “Capturer” where space is short (the Presenter Record menu and button). The animation editor’s “Perform” mode is “Capture”. The Presenter screen recorder is “enregistrement de l’écran”. Shuffle (colour randomiser) is “Ordre aléatoire”, so it never shares a root with “Mélange” (Mix). Number signs are written “nº” followed by a no-break space (“Matériau nº 1”), never “n°” or “#”. Setting values agree with their heading (“Aides … - Désactivées”), except the appearance names, which follow macOS’s Appearance pane: “Apparence - Clair” / “Sombre”. Boolean combine modes follow Keynote: Combiner - Unir / Croiser / Soustraire / Exclure. “Replicate” is a service name and stays Replicate. Error titles of the form “X Not Moved/Changed/Pasted” read “Impossible de déplacer/modifier/coller X”.
 
 ## Terminology
 
@@ -134,7 +134,7 @@ Animation “Key/Keyframe” is always “image clé” (plural “images clés�
 | Descending | Décroissant |
 | Deselect All | Tout désélectionner |
 | Disable | Désactiver |
-| Disabled | Désactivé |
+| Disabled | Désactivé (agrees with its noun: Désactivée / Désactivés / Désactivées) |
 | Discard | Supprimer |
 | Discard Recording | Supprimer l’enregistrement |
 | Distribution (linear mode) | Répartition |
@@ -261,8 +261,8 @@ Animation “Key/Keyframe” is always “image clé” (plural “images clés�
 | Import/Export | Importation/exportation |
 | Increase %@ | Augmenter %@ |
 | Infinity (stretch factor) | Infini |
-| Info | Informations |
-| Info - On / Off / Learn | Informations - Activées / Désactivées / Apprendre |
+| Info | Infos |
+| Info - On / Off / Learn | Infos - Activées / Désactivées / Apprendre |
 | Interpolation | Interpolation |
 | Inverse Kinematics | Cinématique inverse |
 | Item | Élément |
@@ -284,7 +284,7 @@ Animation “Key/Keyframe” is always “image clé” (plural “images clés�
 | Left (camera face) | Gauche |
 | Level | Niveau |
 | Library | Bibliothèque |
-| Light | Clair |
+| Light (appearance) | Clair (Apple’s Appearance pane; Dark: Sombre) |
 | Lighting | Éclairage |
 | Limb | Membre |
 | Load | Charger |
@@ -339,7 +339,7 @@ Animation “Key/Keyframe” is always “image clé” (plural “images clés�
 | Object Mode (Object Capture) | Mode Objet |
 | Object Properties | Propriétés de l’objet |
 | Objects | Objets |
-| Off | Désactivé |
+| Off | Désactivé (agrees with its heading: “Aides visibles” → Désactivées) |
 | Offset | Décalage |
 | OK | OK |
 | Ok | OK |
@@ -362,6 +362,7 @@ Animation “Key/Keyframe” is always “image clé” (plural “images clés�
 | Palette Editor | Éditeur de palette |
 | Pan (camera) | Déplacer |
 | Pan timeline earlier / later | Faire défiler la timeline vers le début / la fin |
+| Pan/Rotate (gesture row) | Déplacement/Rotation |
 | Parent-local | Local au parent |
 | Part | Pièce |
 | Parts | Pièces |
@@ -371,7 +372,7 @@ Animation “Key/Keyframe” is always “image clé” (plural “images clés�
 | Pause | Pause |
 | Pause (with an object) | Mettre … en pause |
 | Pause animation | Mettre l’animation en pause |
-| Perform (animation mode) | Enregistrer |
+| Perform (animation mode) | Capture |
 | Perform ready | Prêt à enregistrer |
 | Performance (live motion recording) | Enregistrement |
 | Permissions Required | Autorisations requises |
@@ -422,7 +423,8 @@ Animation “Key/Keyframe” is always “image clé” (plural “images clés�
 | Recent Projects | Projets récents |
 | Recent projects | Projets récents |
 | Recently Deleted | Suppressions récentes |
-| Record (animation motion) | Enregistrer |
+| Record (animation motion) | Enregistrer le mouvement (never bare “Enregistrer”, which is Save) |
+| Record (Presenter menu and button) | Capturer |
 | Record Motion | Enregistrer le mouvement |
 | Recorder Control | Commandes d’enregistrement |
 | Recording (animation motion) | Enregistrement |
@@ -498,7 +500,7 @@ Animation “Key/Keyframe” is always “image clé” (plural “images clés�
 | Show Guide Plane | Afficher le plan guide |
 | Show in Finder | Afficher dans le Finder |
 | Show Properties | Afficher les propriétés |
-| Shuffle / Shuffled (colors) | Mélanger / Couleurs mélangées |
+| Shuffle / Shuffled (colors) | Ordre aléatoire / Ordre aléatoire appliqué |
 | Side Guides - Always On / Auto Hide | Guides latéraux - Toujours affichés / Masquage automatique |
 | Single (stroke mode) | Unique |
 | Size | Taille |
@@ -562,7 +564,7 @@ Animation “Key/Keyframe” is always “image clé” (plural “images clés�
 | Vertices | Sommets |
 | View (menu bar) | Présentation |
 | View (named view or mode) | Vue |
-| View Cube | Cube de vue |
+| View Cube / Control Cube | Cube de vue |
 | Vignette | Vignette |
 | Visibility | Visibilité |
 | Visible | Visible |

@@ -2,13 +2,14 @@
 
 Use Apple's Spanish (Spain) system terms for standard commands ([Apple Mac keyboard shortcuts](https://support.apple.com/es-es/102650)) and the Final Cut Pro / Keynote terms for animation. Keep object names, user content, file extensions, product names, format names and keyboard shortcut glyphs intact. Register, punctuation and button grammar are in `Localization/style/es.md` (tú, infinitive commands without articles, “…” quotes, ¿…? ¡…!, … with no space before it).
 
-Animation “Key/Keyframe” is always “fotograma clave” (plural “fotogramas clave”), “Frame” is “fotograma” and the playhead is “cursor de reproducción”. Rendering “Outline” is the visible contour (Contorno); the object tree uses “Jerarquía”. Camera faces on the view cube (Front, Back, Left, Right, Top, Bottom) are Frontal, Posterior, Izquierda, Derecha, Superior, Inferior (they agree with “vista”); navigation “Back” is Atrás. “Asset” is a reusable model in the Asset Manager: recurso (Gestor de recursos); a scene “Object” is “objeto”, a model “Part” is “pieza”, a list “Item” is “elemento”. Animation “Record/Recording” records motion: grabar / grabación, one recorded “Take” is a “toma”; the Presenter screen recorder is “grabación de pantalla”. Boolean combine modes follow Keynote: Combinar - Unir / Intersecar / Restar / Excluir. “Replicate” is a service name and stays Replicate. Error titles of the form “X Not Moved/Changed/Pasted” read “No se ha(n) movido/cambiado/pegado X”.
+Animation “Key/Keyframe” is always “fotograma clave” (plural “fotogramas clave”), “Frame” is “fotograma” and the playhead is “cursor de reproducción”. Rendering “Outline” is the visible contour (Contorno); the object tree uses “Jerarquía”. Camera faces on the view cube (Front, Back, Left, Right, Top, Bottom) are Frontal, Posterior, Izquierda, Derecha, Superior, Inferior (they agree with “vista”); navigation “Back” is Atrás. “Asset” is a reusable model in the Asset Manager: recurso (Gestor de recursos); a scene “Object” is “objeto”, a model “Part” is “pieza”, a list “Item” is “elemento”. Animation “Record/Recording” records motion: grabar / grabación, one recorded “Take” is a “toma”; the Presenter screen recorder is “grabación de pantalla”. Boolean combine modes follow Keynote's es-ES wording (TSDrawables: Unir, Cruzar, Sustraer, Excluir): Combinar - Unir / Cruzar / Sustraer / Excluir. “Replicate” is a service name and stays Replicate. Error titles of the form “X Not Moved/Changed/Pasted” read “No se ha(n) movido/cambiado/pegado X”.
 
 ## Terminology
 
 | English | Spanish |
 |---|---|
 | 360 Spin / 360 Spin CCW | Giro de 360° / Giro de 360° antihorario |
+| 3D Content (document type, InfoPlist `3dContent`) | Contenido 3D |
 | About | Acerca de |
 | Accessibility | Accesibilidad |
 | Acknowledgements | Agradecimientos |
@@ -94,7 +95,7 @@ Animation “Key/Keyframe” is always “fotograma clave” (plural “fotogram
 | Chunk (file or voxel data block) | Bloque |
 | Clear | Borrar |
 | Clear All Recents | Borrar todos los recientes |
-| Clear Menu (Open Recent) | Borrar menú |
+| Clear Menu (Open Recent) | Vaciar menú (AppKit es-ES) |
 | Clear Preview Range | Quitar intervalo de vista previa |
 | Clear Selection | Anular selección |
 | Clip | Clip |
@@ -110,7 +111,7 @@ Animation “Key/Keyframe” is always “fotograma clave” (plural “fotogram
 | Color Palette | Paleta de colores |
 | Colors | Colores |
 | Combine - Difference | Combinar - Excluir |
-| Combine - Union / Intersect / Subtract / Exclude | Combinar - Unir / Intersecar / Restar / Excluir |
+| Combine - Union / Intersect / Subtract / Exclude | Combinar - Unir / Cruzar / Sustraer / Excluir (Keynote es-ES) |
 | Command | Comando |
 | Commands | Comandos |
 | Commit Action / Action Committed | Confirmar acción / Acción confirmada |
@@ -364,8 +365,8 @@ Animation “Key/Keyframe” is always “fotograma clave” (plural “fotogram
 | Octree | Octree |
 | Off | Desactivado |
 | Offset | Desplazamiento |
-| OK | OK |
-| Ok | OK |
+| OK | Aceptar (Apple es-ES; “OK” only for Done, see the style guide) |
+| Ok | Aceptar |
 | On | Activado |
 | Open | Abrir |
 | Open in Finder | Abrir en el Finder |
@@ -395,7 +396,7 @@ Animation “Key/Keyframe” is always “fotograma clave” (plural “fotogram
 | Paste Keys at Playhead | Pegar fotogramas clave en el cursor (menu length; prose keeps “cursor de reproducción”) |
 | Start / End Range at Playhead | Iniciar / Terminar intervalo en el cursor |
 | Paste Palette | Pegar paleta |
-| Pause | Pausa |
+| Pause | Pausa (button and menu label, in every catalog) |
 | Pause animation | Pausar animación |
 | Perform (animation mode, next to Keys) | Grabar |
 | Perform ready | Listo para grabar |
@@ -459,7 +460,7 @@ Animation “Key/Keyframe” is always “fotograma clave” (plural “fotogram
 | Redo | Rehacer |
 | Refresh | Actualizar |
 | Remove | Quitar |
-| Remove Selected / Remove %@ (deletes scene items) | Eliminar selección / Eliminar %@ |
+| Remove Selected / Remove %@ (deletes scene items) / Remove (panel trash button) | Eliminar selección / Eliminar %@ / Eliminar (all three delete: trash icon or erase-selected shortcut) |
 | Remove Download | Eliminar descarga |
 | Remove from Recents | Quitar de recientes |
 | Rename | Renombrar |
@@ -534,7 +535,8 @@ Animation “Key/Keyframe” is always “fotograma clave” (plural “fotogram
 | Show in Finder | Mostrar en el Finder |
 | Show Properties | Mostrar propiedades |
 | Show X (switch row) | Mostrar X |
-| Shuffle | Mezclar |
+| Shuffle (palette colour tool) | Orden aleatorio (never “Mezclar”: it collides with “Mezcla”, the Mix label beside it) |
+| Shuffled (palette colour tool status) | Orden aleatorio aplicado |
 | Size | Tamaño |
 | Skip | Omitir |
 | Smooth | Suave |
@@ -552,6 +554,7 @@ Animation “Key/Keyframe” is always “fotograma clave” (plural “fotogram
 | Starting / Succeeded (prediction status) | Iniciando / Completado |
 | Status | Estado |
 | Stencil | Plantilla |
+| Template (new-scene template) | plantilla (Apple es-ES: Pages “Mis plantillas”); it shares the word with Stencil, which is accepted because the contexts never meet |
 | Step (interpolation) | Escalonada |
 | Stop | Detener |
 | Stop and Save Recording | Detener y guardar grabación |
@@ -619,9 +622,9 @@ Animation “Key/Keyframe” is always “fotograma clave” (plural “fotogram
 | Work Area | Área de trabajo |
 | Yellow | Amarillo |
 | Zip Archive | Archivo ZIP |
-| Zoom In | Ampliar |
-| Zoom Out | Reducir |
-| Zoom In / Out Timeline | Ampliar / Reducir línea de tiempo (tooltips: “Acerca/Aleja la vista …”) |
+| Zoom In | Acercar (Apple es-ES; the timeline zoom keeps Ampliar) |
+| Zoom Out | Alejar (Apple es-ES; the timeline zoom keeps Reducir) |
+| Zoom In / Out Timeline, Zoom in / out timeline | Ampliar / Reducir línea de tiempo, in every timeline zoom command (tooltips: “Acerca/Aleja la vista …”) |
 | Camera - Zoom In / Zoom Out, stencil camera Zoom In / Out | Cámara - Acercar / Cámara - Alejar; Acercar / Alejar (the camera moves; Apple's dominant Acercar/Alejar) |
 | Camera - Pan Left / Right / Up / Down | Cámara - Desplazar hacia la izquierda / hacia la derecha / hacia arriba / hacia abajo |
 | Camera - Rotate Left / Right / Up / Down | Cámara - Girar a la izquierda / a la derecha / hacia arriba / hacia abajo |

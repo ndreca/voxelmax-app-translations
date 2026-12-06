@@ -23,6 +23,8 @@ Voxel Max speaks Romanian the way Apple's own iOS, iPadOS and macOS system apps 
 
 ## Punctuation
 - Quotes: Romanian „…” (U+201E, U+201D) around names and placeholders: „%@”. Nested quotes: «…».
+- Control, menu, setting and location names quoted inside running text are always in „…”, so two imperatives never sit side by side: "Atingeți „Finalizați”", "Folosiți „Salvați o copie…”", "Accesați „Șterse recent”", "glisorul „Netezime”". Keep the control name in its exact UI form; never inflect it ("urma redarea animației", not "urma Redarea").
+- The number sign "#" before an index is written "nr.": "Material nr. %@", "Cameră nr. %@". Keep "#" only for hex colour codes.
 - Ellipsis: always the single character "…" (U+2026) attached to the word, no space: "Configurări…", "Se încarcă…". If the English ends with "…", the Romanian ends with "…". Menu items that open a dialog keep the "…".
 - Diacritics: comma-below ș ț Ș Ț (U+0219, U+021B, U+0218, U+021A) only, never the cedilla forms ş ţ. Always write ă, â, î with diacritics.
 - Dashes, "·", "→", "×" and "–" in ranges are kept as in the English.

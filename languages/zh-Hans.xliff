@@ -286,7 +286,7 @@
       </trans-unit>
       <trans-unit id="%@ files from older VoxEdit versions are not supported. Open and save the project in a current VoxEdit first." xml:space="preserve">
         <source>%@ files from older VoxEdit versions are not supported. Open and save the project in a current VoxEdit first.</source>
-        <target state="translated">不支持旧版 VoxEdit 中的 %@ 文件。请先在最新版 VoxEdit 中打开并保存该项目。</target>
+        <target state="translated">不支持旧版 VoxEdit 中的 %@ 文件。请先在最新版 VoxEdit 中打开并存储该项目。</target>
       </trans-unit>
       <trans-unit id="%@ frame %@ already has a key" xml:space="preserve">
         <source>%@ frame %@ already has a key</source>
@@ -309,6 +309,21 @@
         <source>%@ resource %@ needs packaged data before playback.</source>
         <target state="translated">%@资源“%@”需要先打包数据才能播放。</target>
       </trans-unit>
+      <trans-unit id="%@ s" xml:space="preserve">
+        <source>%@ s</source>
+        <target state="translated">%@ 秒</target>
+        <note>Keyframe subtitle: the key's time in seconds, with the short unit for seconds</note>
+      </trans-unit>
+      <trans-unit id="%@ s · %lld frames · %@ fps|==|plural.other" xml:space="preserve">
+        <source>%@ s · %lld frames · %@ fps</source>
+        <target state="translated">%@ 秒 · %lld 帧 · %@ fps</target>
+        <note>Exporter summary: the movie length in seconds, its frame count and its average frame rate</note>
+      </trans-unit>
+      <trans-unit id="%@ seconds · %lld tracks|==|plural.other" xml:space="preserve">
+        <source>%@ seconds · %lld tracks</source>
+        <target state="translated">%@ 秒 · %lld 个轨道</target>
+        <note>Animation Settings note: the animation's length in seconds and how many tracks it has</note>
+      </trans-unit>
       <trans-unit id="%@ value" xml:space="preserve">
         <source>%@ value</source>
         <target state="translated">%@的值</target>
@@ -317,6 +332,11 @@
       <trans-unit id="%@ · %@" xml:space="preserve">
         <source>%@ · %@</source>
         <target state="translated">%@ · %@</target>
+      </trans-unit>
+      <trans-unit id="%@ · %@ seconds · %lld tracks|==|plural.other" xml:space="preserve">
+        <source>%@ · %@ seconds · %lld tracks</source>
+        <target state="translated">%@ · %@ 秒 · %lld 个轨道</target>
+        <note>Rename Animation subtitle: the animation's name, its length in seconds and how many tracks it has</note>
       </trans-unit>
       <trans-unit id="%@ · %@ · Current F%@" xml:space="preserve">
         <source>%@ · %@ · Current F%@</source>
@@ -327,8 +347,8 @@
         <target state="translated">%1$@ · %2$@ · 范围 0–%3$lld · %4$@ fps</target>
       </trans-unit>
       <trans-unit id="%@ · %lld keys · Primary %@ · Spacing preserved · Range 0–%lld" xml:space="preserve">
-        <source>%@ · %lld keys · Primary %@ · Spacing preserved · Range 0–%lld</source>
-        <target state="translated">%1$@ · %2$lld 个关键帧 · 主关键帧 %3$@ · 保留间距 · 范围 0–%4$lld</target>
+        <source>%1$@ · %#@keys@ · Primary %3$@ · Spacing preserved · Range 0–%4$lld</source>
+        <target state="translated">%1$@ · %#@keys@ · 主关键帧 %3$@ · 保留间距 · 范围 0–%4$lld</target>
       </trans-unit>
       <trans-unit id="%@ · Current F%lld · %@ fps. Frames after %lld extend the animation." xml:space="preserve">
         <source>%@ · Current F%lld · %@ fps. Frames after %lld extend the animation.</source>
@@ -380,7 +400,7 @@
         <source>%@%@ · IK</source>
         <target state="translated">%@%@ · IK</target>
       </trans-unit>
-      <trans-unit id="%@%lld animations" xml:space="preserve">
+      <trans-unit id="%@%lld animations|==|plural.other" xml:space="preserve">
         <source>%@%lld animations</source>
         <target state="translated">%@%lld 个动画</target>
       </trans-unit>
@@ -461,7 +481,7 @@
       </trans-unit>
       <trans-unit id="%gs" xml:space="preserve">
         <source>%gs</source>
-        <target state="translated">%g秒</target>
+        <target state="translated">%g 秒</target>
         <note>Timeline ruler label: seconds with a fraction and the short unit for seconds</note>
       </trans-unit>
       <trans-unit id="%ld frames" xml:space="preserve">
@@ -500,7 +520,7 @@
         <source>%lld keys selected</source>
         <target state="translated">已选择 %lld 个关键帧</target>
       </trans-unit>
-      <trans-unit id="%lld keys · First key stays at frame %@" xml:space="preserve">
+      <trans-unit id="%lld keys · First key stays at frame %@|==|plural.other" xml:space="preserve">
         <source>%lld keys · First key stays at frame %@</source>
         <target state="translated">%lld 个关键帧 · 首个关键帧保持在第 %@ 帧</target>
       </trans-unit>
@@ -518,12 +538,12 @@
       </trans-unit>
       <trans-unit id="%lldf" xml:space="preserve">
         <source>%lldf</source>
-        <target state="translated">%lld帧</target>
+        <target state="translated">%lld 帧</target>
         <note>Timeline ruler label: a frame number with the short unit for frames</note>
       </trans-unit>
       <trans-unit id="%llds" xml:space="preserve">
         <source>%llds</source>
-        <target state="translated">%lld秒</target>
+        <target state="translated">%lld 秒</target>
         <note>Timeline ruler label: whole seconds with the short unit for seconds</note>
       </trans-unit>
       <trans-unit id=", animation %@" xml:space="preserve">
@@ -554,6 +574,11 @@
         <source>512</source>
         <target state="translated">512</target>
       </trans-unit>
+      <trans-unit id="8Bit Font" xml:space="preserve">
+        <source>8Bit Font</source>
+        <target state="translated">8Bit 字体</target>
+        <note>Stencil library section: letters in an 8-bit typeface</note>
+      </trans-unit>
       <trans-unit id="A %@ key has no valid UUID." xml:space="preserve">
         <source>A %@ key has no valid UUID.</source>
         <target state="translated">某个 %@ 关键帧没有有效的 UUID。</target>
@@ -561,6 +586,11 @@
       <trans-unit id="A composed glTF node pose is not a TRS transform" xml:space="preserve">
         <source>A composed glTF node pose is not a TRS transform</source>
         <target state="translated">组合后的 glTF 节点姿势不是 TRS 变换</target>
+      </trans-unit>
+      <trans-unit id="A file this project needs is missing." xml:space="preserve">
+        <source>A file this project needs is missing.</source>
+        <target state="translated">缺少此项目所需的文件。</target>
+        <note>Error message shown when a file that the open project depends on can’t be found</note>
       </trans-unit>
       <trans-unit id="A glTF core node cannot mix matrix and TRS" xml:space="preserve">
         <source>A glTF core node cannot mix matrix and TRS</source>
@@ -581,6 +611,11 @@
       <trans-unit id="A nonempty native export cannot omit its physical root hierarchy" xml:space="preserve">
         <source>A nonempty native export cannot omit its physical root hierarchy</source>
         <target state="translated">非空的原生导出不能省略其物理根层级结构</target>
+      </trans-unit>
+      <trans-unit id="A part of Voxel Max needed to play this animation is missing. Reinstall Voxel Max and try again." xml:space="preserve">
+        <source>A part of Voxel Max needed to play this animation is missing. Reinstall Voxel Max and try again.</source>
+        <target state="translated">缺少播放此动画所需的 Voxel Max 组件。请重新安装 Voxel Max 后重试。</target>
+        <note>Import error dialog: a bundled animation runtime file is missing from the app</note>
       </trans-unit>
       <trans-unit id="A present glTF core transform cannot be null" xml:space="preserve">
         <source>A present glTF core transform cannot be null</source>
@@ -713,6 +748,11 @@
         <source>Add a starting pose for %@.</source>
         <target state="translated">为“%@”添加起始姿势。</target>
       </trans-unit>
+      <trans-unit id="Add an image to generate a model from." xml:space="preserve">
+        <source>Add an image to generate a model from.</source>
+        <target state="translated">请添加用于生成模型的图像。</target>
+        <note>Shortcuts error: the generate model action ran without an input image</note>
+      </trans-unit>
       <trans-unit id="Add to Selection" xml:space="preserve">
         <source>Add to Selection</source>
         <target state="translated">添加到所选内容</target>
@@ -823,6 +863,11 @@
       <trans-unit id="An unkeyed matrix node has a competing transform writer" xml:space="preserve">
         <source>An unkeyed matrix node has a competing transform writer</source>
         <target state="translated">未设关键帧的矩阵节点存在竞争的变换写入方</target>
+      </trans-unit>
+      <trans-unit id="Animals" xml:space="preserve">
+        <source>Animals</source>
+        <target state="translated">动物</target>
+        <note>Stencil library section</note>
       </trans-unit>
       <trans-unit id="Animate" xml:space="preserve">
         <source>Animate</source>
@@ -1063,6 +1108,11 @@
         <source>Assimp could not write the export</source>
         <target state="translated">Assimp 无法写入导出文件</target>
       </trans-unit>
+      <trans-unit id="Authored %@ s · keys extend playback to %@ s" xml:space="preserve">
+        <source>Authored %@ s · keys extend playback to %@ s</source>
+        <target state="translated">设定时长 %@ 秒 · 关键帧将播放延长至 %@ 秒</target>
+        <note>Animation Settings note: the authored length in seconds, and the longer length that keys beyond it make the animation play</note>
+      </trans-unit>
       <trans-unit id="Authored Duration (seconds)" xml:space="preserve">
         <source>Authored Duration (seconds)</source>
         <target state="translated">设定时长（秒）</target>
@@ -1121,6 +1171,11 @@
         <target state="translated">尺寸在 3 英寸到 6 英尺之间</target>
         <note>First set of tips for the Supported Objects page in the object Capture Help screen.</note>
       </trans-unit>
+      <trans-unit id="Birds" xml:space="preserve">
+        <source>Birds</source>
+        <target state="translated">鸟类</target>
+        <note>Stencil library section</note>
+      </trans-unit>
       <trans-unit id="Black" xml:space="preserve">
         <source>Black</source>
         <target state="translated">黑色</target>
@@ -1169,6 +1224,11 @@
         <source>Building</source>
         <target state="translated">建筑</target>
         <note>Art kit brush name</note>
+      </trans-unit>
+      <trans-unit id="Buildings" xml:space="preserve">
+        <source>Buildings</source>
+        <target state="translated">建筑</target>
+        <note>Stencil library section</note>
       </trans-unit>
       <trans-unit id="BundledName.Aerial" xml:space="preserve">
         <source>Aerial</source>
@@ -6749,6 +6809,16 @@
         <source>Bézier</source>
         <target state="translated">贝塞尔</target>
       </trans-unit>
+      <trans-unit id="CCW" xml:space="preserve">
+        <source>CCW</source>
+        <target state="translated">逆时针</target>
+        <note>Exporter turntable direction, short for counterclockwise</note>
+      </trans-unit>
+      <trans-unit id="CW" xml:space="preserve">
+        <source>CW</source>
+        <target state="translated">顺时针</target>
+        <note>Exporter turntable direction, short for clockwise</note>
+      </trans-unit>
       <trans-unit id="Calculating… (Estimated time, Object Capture)" xml:space="preserve">
         <source>Calculating…</source>
         <target state="translated">正在计算…</target>
@@ -7110,6 +7180,11 @@ Select it in the scene or the Asset Manager.</source>
         <source>Clear Text</source>
         <target state="translated">清除文本</target>
       </trans-unit>
+      <trans-unit id="Clear value" xml:space="preserve">
+        <source>Clear value</source>
+        <target state="translated">清除值</target>
+        <note>VoiceOver label of the numeric keypad key that clears the field</note>
+      </trans-unit>
       <trans-unit id="Clip Keys" xml:space="preserve">
         <source>Clip Keys</source>
         <target state="translated">片段关键帧</target>
@@ -7307,7 +7382,7 @@ Select it in the scene or the Asset Manager.</source>
         <target state="translated">拷贝</target>
         <note>Option to copy to pasteboard</note>
       </trans-unit>
-      <trans-unit id="Copy %lld Keys" xml:space="preserve">
+      <trans-unit id="Copy %lld Keys|==|plural.other" xml:space="preserve">
         <source>Copy %lld Keys</source>
         <target state="translated">拷贝 %lld 个关键帧</target>
       </trans-unit>
@@ -7342,6 +7417,16 @@ Select it in the scene or the Asset Manager.</source>
       <trans-unit id="Could not preserve the OBJ mesh groups" xml:space="preserve">
         <source>Could not preserve the OBJ mesh groups</source>
         <target state="translated">无法保留 OBJ 网格分组</target>
+      </trans-unit>
+      <trans-unit id="Couldn’t open the ZIP file: %@" xml:space="preserve">
+        <source>Couldn’t open the ZIP file: %@</source>
+        <target state="translated">无法打开 ZIP 文件：%@</target>
+        <note>Sprite slices viewer: the ZIP archive could not be opened; the system’s reason follows</note>
+      </trans-unit>
+      <trans-unit id="Couldn’t read the image: %@" xml:space="preserve">
+        <source>Couldn’t read the image: %@</source>
+        <target state="translated">无法读取图像：%@</target>
+        <note>Sprite slices viewer: an image in the archive could not be read; the system’s reason follows</note>
       </trans-unit>
       <trans-unit id="Counterclockwise" xml:space="preserve">
         <source>Counterclockwise</source>
@@ -7551,6 +7636,11 @@ Select it in the scene or the Asset Manager.</source>
         <source>Delete selected scenes</source>
         <target state="translated">删除所选场景</target>
         <note>A button that deletes the selected scenes.</note>
+      </trans-unit>
+      <trans-unit id="Delete “%@”? %@ seconds · %lld tracks. You can undo this change.|==|plural.other" xml:space="preserve">
+        <source>Delete “%@”? %@ seconds · %lld tracks. You can undo this change.</source>
+        <target state="translated">要删除“%@”吗？%@ 秒 · %lld 个轨道。此更改可以撤销。</target>
+        <note>Delete Animation confirmation: the animation's name, its length in seconds and how many tracks it has</note>
       </trans-unit>
       <trans-unit id="Deleting scene…" xml:space="preserve">
         <source>Deleting scene…</source>
@@ -7769,7 +7859,7 @@ Select it in the scene or the Asset Manager.</source>
       </trans-unit>
       <trans-unit id="Each project becomes a separate Voxel Max scene. Folder imports save beside their source files; archives use your default scene folder." xml:space="preserve">
         <source>Each project becomes a separate Voxel Max scene. Folder imports save beside their source files; archives use your default scene folder.</source>
-        <target state="translated">每个项目都会成为单独的 Voxel Max 场景。从文件夹导入的场景保存在源文件旁边；从归档导入的场景使用您的默认场景文件夹。</target>
+        <target state="translated">每个项目都会成为单独的 Voxel Max 场景。从文件夹导入的场景存储在源文件旁边；从归档导入的场景使用您的默认场景文件夹。</target>
         <note>Footer text for the Voxel Edit project picker, indicating how the selected projects will be imported.</note>
       </trans-unit>
       <trans-unit id="Earlier 1 Frame" xml:space="preserve">
@@ -8264,6 +8354,11 @@ Select it in the scene or the Asset Manager.</source>
         <source>Follow clip</source>
         <target state="translated">跟随片段</target>
       </trans-unit>
+      <trans-unit id="Food" xml:space="preserve">
+        <source>Food</source>
+        <target state="translated">食物</target>
+        <note>Stencil library section</note>
+      </trans-unit>
       <trans-unit id="For best quality, three segments are recommended. (Review, Object Capture, 1st Segment)" xml:space="preserve">
         <source>For best quality, three segments are recommended.</source>
         <target state="translated">为获得最佳质量，建议捕捉三个分段。</target>
@@ -8308,6 +8403,16 @@ final model may have missing areas.</source>
       <trans-unit id="Frame %@" xml:space="preserve">
         <source>Frame %@</source>
         <target state="translated">第 %@ 帧</target>
+      </trans-unit>
+      <trans-unit id="Frame %@ (off-grid)" xml:space="preserve">
+        <source>Frame %@ (off-grid)</source>
+        <target state="translated">第 %@ 帧（不在整帧上）</target>
+        <note>Keyframe subtitle: a frame position between whole frames</note>
+      </trans-unit>
+      <trans-unit id="Frame %@ of %lld, %@ seconds, off grid" xml:space="preserve">
+        <source>Frame %@ of %lld, %@ seconds, off grid</source>
+        <target state="translated">第 %@ 帧，共 %lld 帧，%@ 秒，不在整帧上</target>
+        <note>VoiceOver value of the time counter when the playhead is between whole frames</note>
       </trans-unit>
       <trans-unit id="Frame %lld already has a key" xml:space="preserve">
         <source>Frame %lld already has a key</source>
@@ -8495,6 +8600,11 @@ final model may have missing areas.</source>
         <source>Heavy Bag</source>
         <target state="translated">拳击沙袋</target>
       </trans-unit>
+      <trans-unit id="Heightmaps" xml:space="preserve">
+        <source>Heightmaps</source>
+        <target state="translated">高度图</target>
+        <note>Stencil library section: height map images</note>
+      </trans-unit>
       <trans-unit id="Held" xml:space="preserve">
         <source>Held</source>
         <target state="translated">保持</target>
@@ -8539,6 +8649,11 @@ final model may have missing areas.</source>
       <trans-unit id="Hide Properties" xml:space="preserve">
         <source>Hide Properties</source>
         <target state="translated">隐藏属性</target>
+      </trans-unit>
+      <trans-unit id="Hide keyboard" xml:space="preserve">
+        <source>Hide keyboard</source>
+        <target state="translated">隐藏键盘</target>
+        <note>VoiceOver label of the key that hides the numeric keypad</note>
       </trans-unit>
       <trans-unit id="Hierarchy %lld points, properties %lld points" xml:space="preserve">
         <source>Hierarchy %lld points, properties %lld points</source>
@@ -8973,6 +9088,11 @@ final model may have missing areas.</source>
         <source>KHR_node_visibility.visible must be a boolean</source>
         <target state="translated">KHR_node_visibility.visible 必须是布尔值</target>
       </trans-unit>
+      <trans-unit id="Karma Font" xml:space="preserve">
+        <source>Karma Font</source>
+        <target state="translated">Karma 字体</target>
+        <note>Stencil library section: letters in the Karma typeface</note>
+      </trans-unit>
       <trans-unit id="Keep Direction" xml:space="preserve">
         <source>Keep Direction</source>
         <target state="translated">保持方向</target>
@@ -9275,6 +9395,11 @@ Create an animation, then set poses over time.</source>
         <source>Marker %@, frame %@</source>
         <target state="translated">标记 %@，第 %@ 帧</target>
       </trans-unit>
+      <trans-unit id="Marker %lld" xml:space="preserve">
+        <source>Marker %lld</source>
+        <target state="translated">标记 %lld</target>
+        <note>Default name of a new timeline marker, numbered</note>
+      </trans-unit>
       <trans-unit id="Marker name" xml:space="preserve">
         <source>Marker name</source>
         <target state="translated">标记名称</target>
@@ -9330,6 +9455,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="Meshing Mode" xml:space="preserve">
         <source>Meshing Mode</source>
         <target state="translated">网格生成模式</target>
+      </trans-unit>
+      <trans-unit id="Military" xml:space="preserve">
+        <source>Military</source>
+        <target state="translated">军事</target>
+        <note>Stencil library section</note>
       </trans-unit>
       <trans-unit id="Min" xml:space="preserve">
         <source>Min</source>
@@ -9539,6 +9669,11 @@ Create an animation, then set poses over time.</source>
         <source>Multiple or unbound runtime execution scenarios cannot be combined implicitly</source>
         <target state="translated">多个或未绑定的运行时执行情境无法隐式合并</target>
       </trans-unit>
+      <trans-unit id="My Stencils" xml:space="preserve">
+        <source>My Stencils</source>
+        <target state="translated">我的模板</target>
+        <note>Stencil library section: stencils the user saved</note>
+      </trans-unit>
       <trans-unit id="Name" xml:space="preserve">
         <source>Name</source>
         <target state="translated">名称</target>
@@ -9656,6 +9791,11 @@ Create an animation, then set poses over time.</source>
         <source>Next Marker</source>
         <target state="translated">下一个标记</target>
       </trans-unit>
+      <trans-unit id="Next field" xml:space="preserve">
+        <source>Next field</source>
+        <target state="translated">下一个字段</target>
+        <note>VoiceOver label of the numeric keypad key that moves to the next field</note>
+      </trans-unit>
       <trans-unit id="Next key" xml:space="preserve">
         <source>Next key</source>
         <target state="translated">下一个关键帧</target>
@@ -9691,6 +9831,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="No earlier key" xml:space="preserve">
         <source>No earlier key</source>
         <target state="translated">没有更早的关键帧</target>
+      </trans-unit>
+      <trans-unit id="No images found in this ZIP file." xml:space="preserve">
+        <source>No images found in this ZIP file.</source>
+        <target state="translated">此 ZIP 文件中未找到图像。</target>
+        <note>Sprite slices viewer: the ZIP archive has no images</note>
       </trans-unit>
       <trans-unit id="No keys at the playhead to copy" xml:space="preserve">
         <source>No keys at the playhead to copy</source>
@@ -9860,7 +10005,7 @@ Create an animation, then set poses over time.</source>
         <source>On</source>
         <target state="translated">打开</target>
       </trans-unit>
-      <trans-unit id="On, %lld selected" xml:space="preserve">
+      <trans-unit id="On, %lld selected|==|plural.other" xml:space="preserve">
         <source>On, %lld selected</source>
         <target state="translated">打开，已选择 %lld 项</target>
       </trans-unit>
@@ -9910,6 +10055,11 @@ Create an animation, then set poses over time.</source>
         <source>Open Scene in Mode</source>
         <target state="translated">以指定模式打开场景</target>
         <note>Title of the intent to open a scene in a specific mode.</note>
+      </trans-unit>
+      <trans-unit id="Open Voxel Max and try again." xml:space="preserve">
+        <source>Open Voxel Max and try again.</source>
+        <target state="translated">请打开 Voxel Max 后重试。</target>
+        <note>Shortcuts error: the action ran before a Voxel Max window was ready</note>
       </trans-unit>
       <trans-unit id="Open a project or create a new scene. Your recent projects will appear here." xml:space="preserve">
         <source>Open a project or create a new scene. Your recent projects will appear here.</source>
@@ -10041,6 +10191,26 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="PICK" xml:space="preserve">
         <source>PICK</source>
         <target state="translated">选取</target>
+      </trans-unit>
+      <trans-unit id="Paint medieval keeps, timber houses, and gatehouses" xml:space="preserve">
+        <source>Paint medieval keeps, timber houses, and gatehouses</source>
+        <target state="translated">绘制中世纪主堡、木构房屋和门楼</target>
+        <note>Tooltip of the Medieval art kit brush</note>
+      </trans-unit>
+      <trans-unit id="Paint modular containers, stairs, catwalks, and supports" xml:space="preserve">
+        <source>Paint modular containers, stairs, catwalks, and supports</source>
+        <target state="translated">绘制模块化集装箱、楼梯、走道和支架</target>
+        <note>Tooltip of the Industrial art kit brush</note>
+      </trans-unit>
+      <trans-unit id="Paint picturesque modular buildings" xml:space="preserve">
+        <source>Paint picturesque modular buildings</source>
+        <target state="translated">绘制别致的模块化建筑</target>
+        <note>Tooltip of the Building art kit brush</note>
+      </trans-unit>
+      <trans-unit id="Paint with the %@ art kit" xml:space="preserve">
+        <source>Paint with the %@ art kit</source>
+        <target state="translated">使用%@艺术套件绘制</target>
+        <note>Tooltip of an art kit brush: the kit's name</note>
       </trans-unit>
       <trans-unit id="Palette Page" xml:space="preserve">
         <source>Palette Page</source>
@@ -10196,7 +10366,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Performance saved" xml:space="preserve">
         <source>Performance saved</source>
-        <target state="translated">已保存表演</target>
+        <target state="translated">已存储表演</target>
       </trans-unit>
       <trans-unit id="Permissions Required" xml:space="preserve">
         <source>Permissions Required</source>
@@ -10242,6 +10412,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="Placed" xml:space="preserve">
         <source>Placed</source>
         <target state="translated">放置</target>
+      </trans-unit>
+      <trans-unit id="Plants" xml:space="preserve">
+        <source>Plants</source>
+        <target state="translated">植物</target>
+        <note>Stencil library section</note>
       </trans-unit>
       <trans-unit id="Play %lld Times|==|plural.other" xml:space="preserve">
         <source>Play %lld Times</source>
@@ -11007,11 +11182,11 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="SAVE" xml:space="preserve">
         <source>SAVE</source>
-        <target state="translated">保存</target>
+        <target state="translated">存储</target>
       </trans-unit>
       <trans-unit id="SAVING TAKE" xml:space="preserve">
         <source>SAVING TAKE</source>
-        <target state="translated">正在保存录制片段</target>
+        <target state="translated">正在存储录制片段</target>
       </trans-unit>
       <trans-unit id="SCN" xml:space="preserve">
         <source>SCN</source>
@@ -11054,45 +11229,45 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Save As..." xml:space="preserve">
         <source>Save As…</source>
-        <target state="translated">保存为…</target>
+        <target state="translated">存储为…</target>
         <note>Option to save to disk</note>
       </trans-unit>
       <trans-unit id="Save Draft (Object Capture, Review)" xml:space="preserve">
         <source>Save Draft</source>
-        <target state="translated">保存草稿</target>
+        <target state="translated">存储草稿</target>
         <note>Title for button to finish the session and run reconstruction later.</note>
       </trans-unit>
       <trans-unit id="Save Preset" xml:space="preserve">
         <source>Save Preset</source>
-        <target state="translated">保存预置</target>
+        <target state="translated">存储预置</target>
       </trans-unit>
       <trans-unit id="Save refused: the open document moved to an unavailable location" xml:space="preserve">
         <source>Save refused: the open document moved to an unavailable location</source>
-        <target state="translated">无法保存：打开的文稿已移到不可用的位置</target>
+        <target state="translated">无法存储：打开的文稿已移到不可用的位置</target>
       </trans-unit>
       <trans-unit id="SaveErrorMessage" xml:space="preserve">
         <source>An attempt to save the document failed</source>
-        <target state="translated">无法保存文稿</target>
+        <target state="translated">无法存储文稿</target>
       </trans-unit>
       <trans-unit id="SaveErrorTitle" xml:space="preserve">
         <source>Save Error</source>
-        <target state="translated">保存错误</target>
+        <target state="translated">存储错误</target>
       </trans-unit>
       <trans-unit id="Saves this take as one undoable edit" xml:space="preserve">
         <source>Saves this take as one undoable edit</source>
-        <target state="translated">将这次录制保存为一次可撤销的编辑</target>
+        <target state="translated">将这次录制存储为一次可撤销的编辑</target>
       </trans-unit>
       <trans-unit id="Saving Recording" xml:space="preserve">
         <source>Saving Recording</source>
-        <target state="translated">正在保存录制</target>
+        <target state="translated">正在存储录制</target>
       </trans-unit>
       <trans-unit id="Saving performance" xml:space="preserve">
         <source>Saving performance</source>
-        <target state="translated">正在保存表演</target>
+        <target state="translated">正在存储表演</target>
       </trans-unit>
       <trans-unit id="Saving the last take" xml:space="preserve">
         <source>Saving the last take</source>
-        <target state="translated">正在保存最后一次录制</target>
+        <target state="translated">正在存储最后一次录制</target>
       </trans-unit>
       <trans-unit id="Scale" xml:space="preserve">
         <source>Scale</source>
@@ -11174,7 +11349,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Scenes are saved here." xml:space="preserve">
         <source>Scenes are saved here.</source>
-        <target state="translated">场景会保存在这里。</target>
+        <target state="translated">场景会存储在这里。</target>
         <note>A help sheet for the folder where scenes are saved.</note>
       </trans-unit>
       <trans-unit id="Seamless loop for all animated parts" xml:space="preserve">
@@ -11491,7 +11666,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Simulated save failure (Settings › Troubleshooting)" xml:space="preserve">
         <source>Simulated save failure (Settings › Troubleshooting)</source>
-        <target state="translated">模拟保存失败（设置 › 故障排除）</target>
+        <target state="translated">模拟存储失败（设置 › 故障排除）</target>
       </trans-unit>
       <trans-unit id="Simulator UI preview · no ray tracing" xml:space="preserve">
         <source>Simulator UI preview · no ray tracing</source>
@@ -11642,6 +11817,11 @@ Create an animation, then set poses over time.</source>
         <source>Step</source>
         <target state="translated">阶跃</target>
       </trans-unit>
+      <trans-unit id="Step %@" xml:space="preserve">
+        <source>Step %@</source>
+        <target state="translated">步长 %@</target>
+        <note>Numeric field button: the amount each nudge changes the value</note>
+      </trans-unit>
       <trans-unit id="Steps" xml:space="preserve">
         <source>Steps</source>
         <target state="translated">步数</target>
@@ -11652,7 +11832,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Stop and Save Recording" xml:space="preserve">
         <source>Stop and Save Recording</source>
-        <target state="translated">停止并保存录制</target>
+        <target state="translated">停止并存储录制</target>
       </trans-unit>
       <trans-unit id="Subtitle" xml:space="preserve">
         <source>Subtitle</source>
@@ -11765,6 +11945,11 @@ Create an animation, then set poses over time.</source>
         <source>The Qubicle file has too many matrices (%u; maximum %@).</source>
         <target state="translated">Qubicle 文件包含过多矩阵（%u 个，上限为 %@）。</target>
       </trans-unit>
+      <trans-unit id="The VoxEdit animation doesn’t match its rig." xml:space="preserve">
+        <source>The VoxEdit animation doesn’t match its rig.</source>
+        <target state="translated">VoxEdit 动画与其绑定不匹配。</target>
+        <note>Import error dialog: a VoxEdit animation file was made for a different rig</note>
+      </trans-unit>
       <trans-unit id="The VoxEdit file ends unexpectedly." xml:space="preserve">
         <source>The VoxEdit file ends unexpectedly.</source>
         <target state="translated">VoxEdit 文件意外结束。</target>
@@ -11773,6 +11958,11 @@ Create an animation, then set poses over time.</source>
         <source>The VoxEdit file is damaged (%@).</source>
         <target state="translated">VoxEdit 文件已损坏（%@）。</target>
       </trans-unit>
+      <trans-unit id="The action couldn’t be completed." xml:space="preserve">
+        <source>The action couldn’t be completed.</source>
+        <target state="translated">无法完成操作。</target>
+        <note>Generic error message shown when an action fails for an internal reason</note>
+      </trans-unit>
       <trans-unit id="The actual glTF scene does not match its authored-native coordinate root" xml:space="preserve">
         <source>The actual glTF scene does not match its authored-native coordinate root</source>
         <target state="translated">glTF 实际场景与其已创作的原生坐标根不匹配</target>
@@ -11780,6 +11970,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="The animation already ends on its first pose" xml:space="preserve">
         <source>The animation already ends on its first pose</source>
         <target state="translated">此动画已以第一个姿势结束</target>
+      </trans-unit>
+      <trans-unit id="The animation data in this glTF file is damaged or incomplete." xml:space="preserve">
+        <source>The animation data in this glTF file is damaged or incomplete.</source>
+        <target state="translated">此 glTF 文件中的动画数据已损坏或不完整。</target>
+        <note>Import error dialog: the animation data inside a glTF file failed validation</note>
       </trans-unit>
       <trans-unit id="The animation duration exceeds the movie timing range." xml:space="preserve">
         <source>The animation duration exceeds the movie timing range.</source>
@@ -11827,7 +12022,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="The current document has unsaved changes that could not be saved. It was kept open." xml:space="preserve">
         <source>The current document has unsaved changes that could not be saved. It was kept open.</source>
-        <target state="translated">当前文稿有未能保存的更改，因此仍保持打开。</target>
+        <target state="translated">当前文稿有未能存储的更改，因此仍保持打开。</target>
       </trans-unit>
       <trans-unit id="The dimensions of Qubicle matrix %@ overflow the supported output-object count." xml:space="preserve">
         <source>The dimensions of Qubicle matrix %@ overflow the supported output-object count.</source>
@@ -11848,8 +12043,13 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="The edit was saved, but its animation preview could not be restored.&#10;%@" xml:space="preserve">
         <source>The edit was saved, but its animation preview could not be restored.
 %@</source>
-        <target state="translated">编辑已保存，但无法恢复其动画预览。
+        <target state="translated">编辑已存储，但无法恢复其动画预览。
 %@</target>
+      </trans-unit>
+      <trans-unit id="The editable animation in this glTF file doesn’t match its playback data." xml:space="preserve">
+        <source>The editable animation in this glTF file doesn’t match its playback data.</source>
+        <target state="translated">此 glTF 文件中的可编辑动画与其播放数据不一致。</target>
+        <note>Import error dialog: a glTF file’s editable animation and its playable animation disagree</note>
       </trans-unit>
       <trans-unit id="The explicitly selected glTF animation clip no longer exists" xml:space="preserve">
         <source>The explicitly selected glTF animation clip no longer exists</source>
@@ -12050,6 +12250,26 @@ Create an animation, then set poses over time.</source>
         <source>This Pose</source>
         <target state="translated">此姿势</target>
       </trans-unit>
+      <trans-unit id="This VoxEdit file is damaged or incomplete." xml:space="preserve">
+        <source>This VoxEdit file is damaged or incomplete.</source>
+        <target state="translated">此 VoxEdit 文件已损坏或不完整。</target>
+        <note>Import error dialog: a VoxEdit file has invalid or unreadable data</note>
+      </trans-unit>
+      <trans-unit id="This VoxEdit project is too large or complex to import." xml:space="preserve">
+        <source>This VoxEdit project is too large or complex to import.</source>
+        <target state="translated">此 VoxEdit 项目过大或过于复杂，无法导入。</target>
+        <note>Import error dialog: a VoxEdit project exceeds the size, file count, node or key limits</note>
+      </trans-unit>
+      <trans-unit id="This animation can’t be exported exactly as it plays in Voxel Max." xml:space="preserve">
+        <source>This animation can’t be exported exactly as it plays in Voxel Max.</source>
+        <target state="translated">无法完全按照此动画在 Voxel Max 中的播放效果将其导出。</target>
+        <note>Export error dialog: the exported glTF animation would not match the animation in the app</note>
+      </trans-unit>
+      <trans-unit id="This animation contains data Voxel Max can’t export." xml:space="preserve">
+        <source>This animation contains data Voxel Max can’t export.</source>
+        <target state="translated">此动画包含 Voxel Max 无法导出的数据。</target>
+        <note>Export error dialog: the animation’s editable data can’t be converted for export</note>
+      </trans-unit>
       <trans-unit id="This animation's motion path could not be evaluated with the available preview inputs." xml:space="preserve">
         <source>This animation's motion path could not be evaluated with the available preview inputs.</source>
         <target state="translated">无法使用现有的预览输入计算此动画的运动路径。</target>
@@ -12057,6 +12277,16 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="This document's animations were made in a newer version of Voxel Max. They are kept as they are; update to play or edit them." xml:space="preserve">
         <source>This document's animations were made in a newer version of Voxel Max. They are kept as they are; update to play or edit them.</source>
         <target state="translated">此文稿的动画由较新版本的 Voxel Max 创建，已原样保留。更新 App 后即可播放或编辑。</target>
+      </trans-unit>
+      <trans-unit id="This glTF file is damaged or incomplete." xml:space="preserve">
+        <source>This glTF file is damaged or incomplete.</source>
+        <target state="translated">此 glTF 文件已损坏或不完整。</target>
+        <note>Error dialog: a glTF file’s node, skin or animation tables are malformed</note>
+      </trans-unit>
+      <trans-unit id="This glTF file’s animation controls objects in a way Voxel Max doesn’t support." xml:space="preserve">
+        <source>This glTF file’s animation controls objects in a way Voxel Max doesn’t support.</source>
+        <target state="translated">此 glTF 文件的动画以 Voxel Max 不支持的方式控制对象。</target>
+        <note>Error dialog: a glTF animation writes object properties Voxel Max can’t track</note>
       </trans-unit>
       <trans-unit id="This glTF scene requires an animation execution capability that this importer does not implement: %@." xml:space="preserve">
         <source>This glTF scene requires an animation execution capability that this importer does not implement: %@.</source>
@@ -12151,6 +12381,11 @@ Create an animation, then set poses over time.</source>
         <source>To create a model on device you need a minimum of %1$d images and a maximum of %2$d images.</source>
         <target state="translated">若要在设备上创建模型，至少需要 %1$d 张图像，最多 %2$d 张图像。</target>
         <note>Text to explain the photo limits in object capture.</note>
+      </trans-unit>
+      <trans-unit id="Toggle sign" xml:space="preserve">
+        <source>Toggle sign</source>
+        <target state="translated">切换正负号</target>
+        <note>VoiceOver label of the numeric keypad key that switches between positive and negative</note>
       </trans-unit>
       <trans-unit id="Too many materials" xml:space="preserve">
         <source>Too many materials</source>
@@ -12256,7 +12491,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Turn on IK at %@, the top of this limb" xml:space="preserve">
         <source>Turn on IK at %@, the top of this limb</source>
-        <target state="translated">在此肢体的顶端“%@”上打开 IK</target>
+        <target state="translated">在此肢体的根部“%@”上打开 IK</target>
       </trans-unit>
       <trans-unit id="Turns on at %@" xml:space="preserve">
         <source>Turns on at %@</source>
@@ -12265,6 +12500,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="Turntable" xml:space="preserve">
         <source>Turntable</source>
         <target state="translated">转盘</target>
+      </trans-unit>
+      <trans-unit id="Turntable: %@" xml:space="preserve">
+        <source>Turntable: %@</source>
+        <target state="translated">转盘：%@</target>
+        <note>Exporter turntable button: the spin direction, or Off</note>
       </trans-unit>
       <trans-unit id="Turtle Island" xml:space="preserve">
         <source>Turtle Island</source>
@@ -12374,11 +12614,11 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Unable to save palette changes" xml:space="preserve">
         <source>Unable to save palette changes</source>
-        <target state="translated">无法保存调色板更改</target>
+        <target state="translated">无法存储调色板更改</target>
       </trans-unit>
       <trans-unit id="Unable to save palette changes before opening the editor" xml:space="preserve">
         <source>Unable to save palette changes before opening the editor</source>
-        <target state="translated">无法在打开编辑器前保存调色板更改</target>
+        <target state="translated">无法在打开编辑器前存储调色板更改</target>
       </trans-unit>
       <trans-unit id="Unavailable" xml:space="preserve">
         <source>Unavailable</source>
@@ -12488,6 +12728,11 @@ Create an animation, then set poses over time.</source>
         <target state="translated">使用 iCloud 云盘 / Voxel Max</target>
         <note>The title of a button that lets the user choose to use iCloud Drive for storing scenes.</note>
       </trans-unit>
+      <trans-unit id="VCR Font" xml:space="preserve">
+        <source>VCR Font</source>
+        <target state="translated">VCR 字体</target>
+        <note>Stencil library section: letters in the VCR typeface</note>
+      </trans-unit>
       <trans-unit id="Value" xml:space="preserve">
         <source>Value</source>
         <target state="translated">值</target>
@@ -12553,6 +12798,41 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="Voxel Max Scene render style." xml:space="preserve">
         <source>Voxel Max Scene render style.</source>
         <target state="translated">Voxel Max 场景渲染样式。</target>
+      </trans-unit>
+      <trans-unit id="Voxel Max can’t open this type of file." xml:space="preserve">
+        <source>Voxel Max can’t open this type of file.</source>
+        <target state="translated">Voxel Max 无法打开此类型的文件。</target>
+        <note>Import error dialog: the chosen file’s format isn’t one Voxel Max can import</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t access this file." xml:space="preserve">
+        <source>Voxel Max couldn’t access this file.</source>
+        <target state="translated">Voxel Max 无法访问此文件。</target>
+        <note>Shortcuts error: a convert action received a file it can’t open</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t create the scene." xml:space="preserve">
+        <source>Voxel Max couldn’t create the scene.</source>
+        <target state="translated">Voxel Max 无法创建场景。</target>
+        <note>Shortcuts error: the Create Voxel Max Scene action failed to make or open the new scene</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t process this animation." xml:space="preserve">
+        <source>Voxel Max couldn’t process this animation.</source>
+        <target state="translated">Voxel Max 无法处理此动画。</target>
+        <note>Error message shown when the animation engine rejects an animation during playback, import or export</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t read the dropped item." xml:space="preserve">
+        <source>Voxel Max couldn’t read the dropped item.</source>
+        <target state="translated">Voxel Max 无法读取拖放的项目。</target>
+        <note>Import error dialog: a dragged or pasted item couldn’t be loaded as a file</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t read the objects in this glTF file." xml:space="preserve">
+        <source>Voxel Max couldn’t read the objects in this glTF file.</source>
+        <target state="translated">Voxel Max 无法读取此 glTF 文件中的对象。</target>
+        <note>Import error dialog: the object geometry in a glTF file can’t be read</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t run the animation in this glTF file." xml:space="preserve">
+        <source>Voxel Max couldn’t run the animation in this glTF file.</source>
+        <target state="translated">Voxel Max 无法运行此 glTF 文件中的动画。</target>
+        <note>Import error dialog: the animation program inside a glTF file failed to start or run</note>
       </trans-unit>
       <trans-unit id="Voxel Max needs access to the VoxEdit project folder." xml:space="preserve">
         <source>Voxel Max needs access to the VoxEdit project folder.</source>
@@ -12746,6 +13026,11 @@ detail without flipping, or Flip Object Anyway.</source>
         <source>color format</source>
         <target state="translated">颜色格式</target>
         <note>Qubicle file header field</note>
+      </trans-unit>
+      <trans-unit id="copy" xml:space="preserve">
+        <source>copy</source>
+        <target state="translated">副本</target>
+        <note>Word added after a document's name when it is duplicated, as in “Castle copy” and “Castle copy 2”</note>
       </trans-unit>
       <trans-unit id="degrees" xml:space="preserve">
         <source>degrees</source>
@@ -13097,6 +13382,11 @@ detail without flipping, or Flip Object Anyway.</source>
         <target state="translated">Z 轴方向</target>
         <note>Qubicle file header field</note>
       </trans-unit>
+      <trans-unit id="“%@” isn’t in the ZIP file." xml:space="preserve">
+        <source>“%@” isn’t in the ZIP file.</source>
+        <target state="translated">ZIP 文件中没有“%@”。</target>
+        <note>Sprite slices viewer: an image the sheet lists is missing from the archive</note>
+      </trans-unit>
       <trans-unit id="↻ %@–%@f" xml:space="preserve">
         <source>↻ %@–%@f</source>
         <target state="translated">↻ %@–%@f</target>
@@ -13236,7 +13526,7 @@ detail without flipping, or Flip Object Anyway.</source>
       </trans-unit>
       <trans-unit id="eVk-Kf-E1z.normalTitle" xml:space="preserve">
         <source>Save</source>
-        <target state="translated">保存</target>
+        <target state="translated">存储</target>
         <note>Class = "UIButton"; normalTitle = "Save"; ObjectID = "eVk-Kf-E1z";</note>
       </trans-unit>
       <trans-unit id="f9S-zf-CXt.title" xml:space="preserve">
@@ -13658,7 +13948,7 @@ detail without flipping, or Flip Object Anyway.</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.CancelRecording" xml:space="preserve">
         <source>Discard the current motion take.</source>
-        <target state="translated">放弃当前这次录制。</target>
+        <target state="translated">放弃当前这次动作录制。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.Close" xml:space="preserve">
         <source>Close the animation editor.</source>
@@ -13750,7 +14040,7 @@ detail without flipping, or Flip Object Anyway.</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.MoveToFrame" xml:space="preserve">
         <source>Move Selected Keys to Frame</source>
-        <target state="translated">将所选关键帧移到帧</target>
+        <target state="translated">将所选关键帧移至指定帧</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.Retime" xml:space="preserve">
         <source>Change Timing of Selected Keys</source>
@@ -13778,7 +14068,7 @@ detail without flipping, or Flip Object Anyway.</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.Duplicate" xml:space="preserve">
         <source>Duplicate After Selection</source>
-        <target state="translated">在所选内容后复制</target>
+        <target state="translated">复制到所选内容之后</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.Delete" xml:space="preserve">
         <source>Delete Selected Keys</source>
@@ -13834,21 +14124,21 @@ Navigate to Recently Deleted to recover it.</source>
         <source>“%1$@” couldn’t be saved where it is stored.
 Your latest changes were saved to “%2$@” in %3$@.
 Keep editing, or close and continue from the recovered copy.</source>
-        <target state="translated">无法在原位置保存“%1$@”。
-最新更改已保存到 %3$@ 中的“%2$@”。
+        <target state="translated">无法在原位置存储“%1$@”。
+最新更改已存储到 %3$@ 中的“%2$@”。
 您可以继续编辑，或关闭后使用恢复的副本继续。</target>
       </trans-unit>
       <trans-unit id="Alert.Document.SaveFailed.NoCopyMessage" xml:space="preserve">
         <source>“%@” couldn’t be saved where it is stored, and no recovery copy could be written.
 Keep editing, or close anyway and lose the unsaved changes.</source>
-        <target state="translated">无法在原位置保存“%@”，也无法写入恢复副本。
-您可以继续编辑，或仍然关闭并丢弃未保存的更改。</target>
+        <target state="translated">无法在原位置存储“%@”，也无法写入恢复副本。
+您可以继续编辑，或仍然关闭并丢弃未存储的更改。</target>
       </trans-unit>
       <trans-unit id="Alert.Document.SaveFailed.OutdatedMessage" xml:space="preserve">
         <source>“%1$@” couldn’t be saved where it is stored.
 “%2$@” in %3$@ does not include your latest edits. Keep this document open until those edits are saved.</source>
-        <target state="translated">无法在原位置保存“%1$@”。
-%3$@ 中的“%2$@”不包含最新更改。请保持此文稿打开，直到更改保存完成。</target>
+        <target state="translated">无法在原位置存储“%1$@”。
+%3$@ 中的“%2$@”不包含最新更改。请保持此文稿打开，直到更改存储完成。</target>
       </trans-unit>
       <trans-unit id="Alert.Document.SaveFailed.PartialExport" xml:space="preserve">
         <source>The exported copy is missing document data and may not open. This document has been kept open.</source>
@@ -13861,7 +14151,7 @@ Keep editing, or close anyway and lose the unsaved changes.</source>
       <trans-unit id="Alert.Document.SaveFailed.PartialMessage" xml:space="preserve">
         <source>“%1$@” couldn’t be saved where it is stored.
 A partial copy was written to “%2$@” in %3$@. It is missing document data and may not open. Closing now may permanently lose the unrecovered data.</source>
-        <target state="translated">无法在原位置保存“%1$@”。
+        <target state="translated">无法在原位置存储“%1$@”。
 部分恢复副本已写入 %3$@ 中的“%2$@”。该副本缺少文稿数据，可能无法打开。现在关闭可能会永久丢失未恢复的数据。</target>
       </trans-unit>
       <trans-unit id="Alert.Document.SaveFailed.PartialSuffix" xml:space="preserve">
@@ -13872,19 +14162,19 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="Alert.Document.SaveFailed.RecoveryHint" xml:space="preserve">
         <source>Your latest changes were saved to “%1$@” in %2$@.</source>
-        <target state="translated">最新更改已保存到 %2$@ 中的“%1$@”。</target>
+        <target state="translated">最新更改已存储到 %2$@ 中的“%1$@”。</target>
       </trans-unit>
       <trans-unit id="Alert.Document.SaveFailed.RecoveryHint.None" xml:space="preserve">
         <source>No recovery copy could be written. Use Save a Copy… to keep your latest changes somewhere else.</source>
-        <target state="translated">无法写入恢复副本。请使用“保存副本…”将最新更改存到其他位置。</target>
+        <target state="translated">无法写入恢复副本。请使用“存储副本…”将最新更改存到其他位置。</target>
       </trans-unit>
       <trans-unit id="Alert.Document.SaveFailed.SaveCopy" xml:space="preserve">
         <source>Save a Copy…</source>
-        <target state="translated">保存副本…</target>
+        <target state="translated">存储副本…</target>
       </trans-unit>
       <trans-unit id="Alert.Document.SaveFailed.Title" xml:space="preserve">
         <source>Couldn’t Save Document</source>
-        <target state="translated">无法保存文稿</target>
+        <target state="translated">无法存储文稿</target>
       </trans-unit>
       <trans-unit id="Alert.EditObject.ConvertMesh.Convert" xml:space="preserve">
         <source>Convert</source>
@@ -13896,7 +14186,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="Alert.EditObject.ConvertMesh.Title" xml:space="preserve">
         <source>Convert Mesh to Voxels?</source>
-        <target state="translated">将网格转换为体素？</target>
+        <target state="translated">要将网格转换为体素吗？</target>
       </trans-unit>
       <trans-unit id="Alert.Ok" xml:space="preserve">
         <source>Ok</source>
@@ -13904,7 +14194,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="Alert.Save" xml:space="preserve">
         <source>Save</source>
-        <target state="translated">保存</target>
+        <target state="translated">存储</target>
       </trans-unit>
       <trans-unit id="Alert.Title.Error" xml:space="preserve">
         <source>Error</source>
@@ -16496,7 +16786,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Asset.Properties.Save" xml:space="preserve">
         <source>Save</source>
-        <target state="translated">保存</target>
+        <target state="translated">存储</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Asset.Properties.Scale" xml:space="preserve">
         <source>Scale</source>
@@ -16612,7 +16902,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.AutoSaving" xml:space="preserve">
         <source>AUTO SAVE IN %@</source>
-        <target state="translated">自动保存倒计时：%@</target>
+        <target state="translated">自动存储倒计时：%@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Brush.Bounding.Box" xml:space="preserve">
         <source>Bounding Box - %@</source>
@@ -16852,7 +17142,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Button.Scene.Paste.SceneItems" xml:space="preserve">
         <source>Paste Items Over</source>
-        <target state="translated">粘贴项目</target>
+        <target state="translated">覆盖粘贴项目</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Button.Scene.Paste.SceneItems.Inside" xml:space="preserve">
         <source>Paste Items Inside</source>
@@ -17876,7 +18166,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Recorder.Error.NoFrames" xml:space="preserve">
         <source>The recording was too short to save.</source>
-        <target state="translated">录制时间太短，无法保存。</target>
+        <target state="translated">录制时间太短，无法存储。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Recorder.Error.Unavailable" xml:space="preserve">
         <source>Screen recording is not available on this device.</source>
@@ -17912,7 +18202,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Recorder.Preview.PhotosDenied" xml:space="preserve">
         <source>Photos access is not allowed. Enable it in Settings to save recordings.</source>
-        <target state="translated">不允许访问“照片”。请在“设置”中允许访问，以保存录制内容。</target>
+        <target state="translated">不允许访问“照片”。请在“设置”中允许访问，以存储录制内容。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Recorder.Preview.Play" xml:space="preserve">
         <source>Play</source>
@@ -17920,19 +18210,19 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Recorder.Preview.Save" xml:space="preserve">
         <source>Save to Photos</source>
-        <target state="translated">保存到“照片”</target>
+        <target state="translated">存储到“照片”</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Recorder.Preview.Saved" xml:space="preserve">
         <source>Saved to Photos</source>
-        <target state="translated">已保存到“照片”</target>
+        <target state="translated">已存储到“照片”</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Recorder.Preview.SavedFile" xml:space="preserve">
         <source>Saved</source>
-        <target state="translated">已保存</target>
+        <target state="translated">已存储</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Recorder.Preview.SaveFile" xml:space="preserve">
         <source>Save</source>
-        <target state="translated">保存</target>
+        <target state="translated">存储</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Recorder.Preview.Share" xml:space="preserve">
         <source>Share</source>
@@ -17964,7 +18254,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Saving" xml:space="preserve">
         <source>SAVING…</source>
-        <target state="translated">正在保存…</target>
+        <target state="translated">正在存储…</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Scene.Add.Selected" xml:space="preserve">
         <source>Add Selected</source>
@@ -18160,19 +18450,19 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Scene.Save" xml:space="preserve">
         <source>Save</source>
-        <target state="translated">保存</target>
+        <target state="translated">存储</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Scene.Save.Palette" xml:space="preserve">
         <source>Save Palette</source>
-        <target state="translated">保存调色板</target>
+        <target state="translated">存储调色板</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Scene.Save.RendererCamera" xml:space="preserve">
         <source>Save Camera</source>
-        <target state="translated">保存相机</target>
+        <target state="translated">存储相机</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Scene.Save.RendererSettings" xml:space="preserve">
         <source>Save Settings</source>
-        <target state="translated">保存设置</target>
+        <target state="translated">存储设置</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Scene.Select.Area" xml:space="preserve">
         <source>Select Area</source>
@@ -18732,7 +19022,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.AutoSaving" xml:space="preserve">
         <source>&lt;bold&gt;AUTO SAVE&lt;/bold&gt; IN &lt;bold&gt;%@&lt;/bold&gt;s…</source>
-        <target state="translated">&lt;bold&gt;%@&lt;/bold&gt; 秒后&lt;bold&gt;自动保存&lt;/bold&gt;…</target>
+        <target state="translated">&lt;bold&gt;%@&lt;/bold&gt; 秒后&lt;bold&gt;自动存储&lt;/bold&gt;…</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Brush.Bounding.Box" xml:space="preserve">
         <source />
@@ -19102,11 +19392,11 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Mirror.All" xml:space="preserve">
         <source>💡Mirroring any editing action against all axes.</source>
-        <target state="translated">💡沿所有轴镜像编辑操作。</target>
+        <target state="translated">💡沿所有轴镜像每一项编辑操作。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Mirror.All.Active" xml:space="preserve">
         <source>💡Mirroring any editing action against all axes.</source>
-        <target state="translated">💡沿所有轴镜像编辑操作。</target>
+        <target state="translated">💡沿所有轴镜像每一项编辑操作。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Mirror.All.Inactive" xml:space="preserve">
         <source />
@@ -19114,11 +19404,11 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Mirror.X" xml:space="preserve">
         <source>💡Mirroring any editing action against X axis.</source>
-        <target state="translated">💡沿 X 轴镜像编辑操作。</target>
+        <target state="translated">💡沿 X 轴镜像所有编辑操作。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Mirror.X.Active" xml:space="preserve">
         <source>💡Mirroring any editing action against X axis.</source>
-        <target state="translated">💡沿 X 轴镜像编辑操作。</target>
+        <target state="translated">💡沿 X 轴镜像所有编辑操作。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Mirror.X.Inactive" xml:space="preserve">
         <source />
@@ -19126,11 +19416,11 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Mirror.Y" xml:space="preserve">
         <source>💡Mirroring any editing action against Y axis.</source>
-        <target state="translated">💡沿 Y 轴镜像编辑操作。</target>
+        <target state="translated">💡沿 Y 轴镜像所有编辑操作。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Mirror.Y.Active" xml:space="preserve">
         <source>💡Mirroring any editing action against Y axis.</source>
-        <target state="translated">💡沿 Y 轴镜像编辑操作。</target>
+        <target state="translated">💡沿 Y 轴镜像所有编辑操作。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Mirror.Y.Inactive" xml:space="preserve">
         <source />
@@ -19138,11 +19428,11 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Mirror.Z" xml:space="preserve">
         <source>💡Mirroring any editing action against Z axis.</source>
-        <target state="translated">💡沿 Z 轴镜像编辑操作。</target>
+        <target state="translated">💡沿 Z 轴镜像所有编辑操作。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Mirror.Z.Active" xml:space="preserve">
         <source>💡Mirroring any editing action against Z axis.</source>
-        <target state="translated">💡沿 Z 轴镜像编辑操作。</target>
+        <target state="translated">💡沿 Z 轴镜像所有编辑操作。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Mirror.Z.Inactive" xml:space="preserve">
         <source />
@@ -19530,7 +19820,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Saving" xml:space="preserve">
         <source>&lt;bold&gt;SAVING&lt;/bold&gt;…</source>
-        <target state="translated">&lt;bold&gt;正在保存&lt;/bold&gt;…</target>
+        <target state="translated">&lt;bold&gt;正在存储&lt;/bold&gt;…</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Scene.Cancel" xml:space="preserve">
         <source />
@@ -20938,11 +21228,11 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="SIMULATE_SAVE_FAILURE" xml:space="preserve">
         <source>Simulate Save Failure</source>
-        <target state="translated">模拟保存失败</target>
+        <target state="translated">模拟存储失败</target>
       </trans-unit>
       <trans-unit id="SIMULATE_SAVE_FAILURE.tooltip" xml:space="preserve">
         <source>Every save fails after the package is written, so retries, the recovery copy and Close Anyway can be exercised. Turn off to let the next autosave succeed.</source>
-        <target state="translated">每次写入项目包后都会模拟保存失败，以便测试重试、恢复副本和“仍然关闭”。停用此选项可恢复自动保存。</target>
+        <target state="translated">每次写入项目包后都会模拟存储失败，以便测试重试、恢复副本和“仍然关闭”。停用此选项可恢复自动存储。</target>
       </trans-unit>
       <trans-unit id="TOOLTIPS_MODE" xml:space="preserve">
         <source>Tooltips</source>
@@ -20978,7 +21268,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="HISTORY_PERSISTENCE.tooltip" xml:space="preserve">
         <source>When disabled, undo and edit history stays available only for the current session and is not saved into scene files</source>
-        <target state="translated">停用后，撤销和编辑历史记录仅在本次会话中可用，不会保存到场景文件中</target>
+        <target state="translated">停用后，撤销和编辑历史记录仅在本次会话中可用，不会存储到场景文件中</target>
       </trans-unit>
       <trans-unit id="SIDE_HELPERS" xml:space="preserve">
         <source>Side Guides Always On</source>

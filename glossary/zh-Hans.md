@@ -2,7 +2,7 @@
 
 Use Apple's Simplified Chinese system terms for standard commands ([Apple Mac keyboard shortcuts](https://support.apple.com/zh-cn/102650)) and the Apple Motion / Final Cut Pro terms for animation. Keep object names, user content, file extensions, product names, format names and keyboard shortcut glyphs intact. Register, punctuation, spacing and button grammar are in `Localization/style/zh-Hans.md`.
 
-Apple's pairs: Copy 拷贝 / Duplicate 复制; Save 保存 (never 保存); Undo 撤销 / Redo 重做; Share 共享; Choose 选取 / Select 选择; Remove 移除 / Delete 删除; Document 文稿; Finder 访达.
+Apple's pairs: Copy 拷贝 / Duplicate 复制; Save 存储 (never 保存; Apple zh-cn: Command-S 存储, 存储为…, 未存储的更改); Undo 撤销 / Redo 重做; Share 共享; Choose 选取 / Select 选择; Remove 移除 / Delete 删除; Document 文稿; Finder 访达.
 
 “Key” means an animation key (关键帧); a physical keyboard key is 键 (Return 键). Rendering “Outline” is the visible contour (轮廓); the object tree is the 大纲. Camera faces (Front, Back, Left, Right, Top, Bottom on the camera control cube) use the short ViewCube labels 前, 后, 左, 右, 上, 下; navigation “Back” is 返回. Animation “Record/Recording” records motion (录制, Apple Motion: 录制动作, a take is 这次录制); the Presenter screen recorder is also 录制 (屏幕录制). “Perform/Performance” in the animation editor is live motion capture: 表演. Boolean combine modes follow Keynote: Union 联合, Intersect 交叉, Subtract 减去, Exclude/Difference 排除 (symmetric difference). “Replicate” is a service name and stays Replicate. Error titles of the form “X Not Changed/Moved/Pasted” read `无法更改 X`. Object Capture screens use 捕捉, 物体 and 分段 (segment). Gestures follow Apple: 轻点, 拖移, 轻扫, 连按两下, 点按 (click).
 
@@ -174,6 +174,7 @@ Apple's pairs: Copy 拷贝 / Duplicate 复制; Save 保存 (never 保存); Undo 
 | Drag | 拖移 |
 | Duplicate | 复制 |
 | Duplicate Animation | 复制动画 |
+| Duplicate After Selection | 复制到所选内容之后 |
 | Duration | 持续时间 |
 | Ease In / Ease Out / Ease In & Out | 缓入 / 缓出 / 缓入缓出 |
 | Easing Curve | 缓动曲线 |
@@ -284,6 +285,7 @@ Apple's pairs: Copy 拷贝 / Duplicate 复制; Save 保存 (never 保存); Undo 
 | Hold Last Frame | 保持最后一帧 |
 | Hue / Saturation / Brightness / Alpha | 色相 / 饱和度 / 亮度 / Alpha |
 | IK root | IK 根 |
+| Top of a limb (where the IK chain starts) | 根部 (never 顶端, which reads as the tip) |
 | Image | 图像 |
 | Image Playground | 图乐园 |
 | Image PNG / Animation GIF / Slices PNG (share formats) | PNG 图像 / GIF 动画 / PNG 切片 |
@@ -298,6 +300,7 @@ Apple's pairs: Copy 拷贝 / Duplicate 复制; Save 保存 (never 保存); Undo 
 | Interpolation | 插值 |
 | Inverse Kinematics | 反向动力学 |
 | Invert Selection (voxels) | 反转选区 |
+| Inverts the selection (scene items) | 反转所选内容 |
 | Item | 项目 |
 | Items | 项目 |
 | Joint | 关节 |
@@ -351,7 +354,7 @@ Apple's pairs: Copy 拷贝 / Duplicate 复制; Save 保存 (never 保存); Undo 
 | Motion Path | 运动路径 |
 | Motion Preview | 运动预览 |
 | Move | 移动 |
-| Move Selected Keys to Frame | 将所选关键帧移到帧 |
+| Move Selected Keys to Frame | 将所选关键帧移至指定帧 |
 | Name | 名称 |
 | New | 新建 |
 | New Animation | 新建动画 |
@@ -408,6 +411,7 @@ Apple's pairs: Copy 拷贝 / Duplicate 复制; Save 保存 (never 保存); Undo 
 | Parts | 部件 |
 | Paste | 粘贴 |
 | Paste Items Inside (into selected groups) | 粘贴项目到组内 |
+| Paste Items Over (replacing the selection) | 覆盖粘贴项目 |
 | Paste Keys at Playhead | 在播放头处粘贴关键帧 |
 | Paste Palette | 粘贴调色板 |
 | Pause | 暂停 |
@@ -502,14 +506,16 @@ Apple's pairs: Copy 拷贝 / Duplicate 复制; Save 保存 (never 保存); Undo 
 | Rotate | 旋转 |
 | Rotation | 旋转 |
 | Runtime | 运行时 |
-| Save | 保存 |
-| Save A Copy | 保存副本 |
-| Save a Copy… | 保存副本… |
-| Save As... | 保存为… |
-| Save Preset | 保存预置 |
-| Save to Photos | 保存到“照片” |
-| Saved | 已保存 |
-| Saving Recording | 正在保存录制 |
+| Save | 存储 |
+| Save A Copy | 存储副本 |
+| Save a Copy… | 存储副本… |
+| Save As... | 存储为… |
+| Save Preset | 存储预置 |
+| Save to Photos | 存储到“照片” |
+| Saved | 已存储 |
+| Saving | 正在存储 |
+| Saving Recording | 正在存储录制 |
+| Unsaved changes | 未存储的更改 |
 | Scale | 缩放 |
 | Scene | 场景 |
 | Scene composition | 场景编排 |
@@ -559,7 +565,7 @@ Apple's pairs: Copy 拷贝 / Duplicate 复制; Save 保存 (never 保存); Undo 
 | Steps (inference) | 步数 |
 | Stereolithography STL | 立体光刻 STL |
 | Stop | 停止 |
-| Stop and Save Recording | 停止并保存录制 |
+| Stop and Save Recording | 停止并存储录制 |
 | Stop Recording | 停止录制 |
 | Stretch | 拉伸 |
 | Swing / Twist (joint limit) | 摆动 / 扭转 |

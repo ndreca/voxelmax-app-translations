@@ -4,7 +4,7 @@ Use the platform terms below for standard commands and the Apple Motion terms fo
 
 Register, punctuation and button grammar are in `Localization/style/de.md` (du, infinitive commands, „…“ quotes, a space before …).
 
-Rendering “Outline” refers to the visible contour. The object tree uses “Hierarchy”. Animation “Key” is always “Keyframe”. Camera faces (Front, Back, Left, Right, Top, Bottom) are Vorne, Hinten, Links, Rechts, Oben, Unten; navigation “Back” is Zurück. “Asset” is a reusable model in the Asset-Manager and stays “Asset”; a scene “Object” is “Objekt”, a list “Item” is “Element”. Animation motion capture is “Aufnahme”; the Presenter screen recorder is “Bildschirmaufnahme”. Boolean combine modes follow Keynote (Verbinden, Schnittmenge, Subtrahieren, Ausschließen).
+Rendering “Outline” refers to the visible contour. The object tree uses “Hierarchy”. Animation “Key” is always “Keyframe”. Camera faces (Front, Back, Left, Right, Top, Bottom) are Vorne, Hinten, Links, Rechts, Oben, Unten; navigation “Back” is Zurück. “Asset” is a reusable model in the Asset-Manager and stays “Asset”; a scene “Object” is “Objekt”, a list “Item” is “Element”. Animation motion capture is “Aufnahme”; the Presenter screen recorder is “Bildschirmaufnahme”. Boolean combine modes follow Keynote (Verbinden, Überschneiden, Subtrahieren, Ausschließen). Apple's macOS menu wording wins over older glossary rows: Open Recent is „Benutzte Dokumente“, Clear Menu is „Einträge löschen“, Deselect All is „Auswahl aufheben“. The colour tool's Shuffle is „Zufällig anordnen“, so it never shares a root with the Mix modes (Mischung).
 
 ## Terminology
 
@@ -88,7 +88,7 @@ Rendering “Outline” refers to the visible contour. The object tree uses “H
 | Choose target | Ziel auswählen |
 | Clear | Leeren |
 | Clear All Recents | Verlauf leeren |
-| Clear Menu (Open Recent) | Menü löschen |
+| Clear Menu (Open Recent) | Einträge löschen |
 | Clear Preview Range | Vorschaubereich aufheben |
 | Clear Selection | Auswahl aufheben |
 | Clip | Clip |
@@ -105,7 +105,7 @@ Rendering “Outline” refers to the visible contour. The object tree uses “H
 | Color Editor | Farbeditor |
 | Colors | Farben |
 | Combine - Difference | Kombinieren - Ausschließen |
-| Combine - Union / Intersect / Subtract / Exclude | Kombinieren - Verbinden / Schnittmenge / Subtrahieren / Ausschließen |
+| Combine - Union / Intersect / Subtract / Exclude | Kombinieren - Verbinden / Überschneiden / Subtrahieren / Ausschließen |
 | Command | Befehl |
 | Commands | Befehle |
 | Commit Action / Action Committed | Aktion übernehmen / Aktion übernommen |
@@ -139,7 +139,7 @@ Rendering “Outline” refers to the visible contour. The object tree uses “H
 | Delete Scenes? | Szenen löschen? |
 | Delete Scene… | Szene löschen … |
 | Descending | Absteigend |
-| Deselect All | Alle abwählen |
+| Deselect All | Auswahl aufheben |
 | Detach | Abtrennen |
 | Detected / Not Detected | Erkannt / Nicht erkannt |
 | Disable | Deaktivieren |
@@ -194,6 +194,7 @@ Rendering “Outline” refers to the visible contour. The object tree uses “H
 | Execute Command | Befehl ausführen |
 | Expand | Ausklappen |
 | Expand All | Alle ausklappen |
+| Expand All Targets | Alle Ziele ausklappen |
 | Expanded | Ausgeklappt |
 | Export | Exportieren |
 | Export Format | Exportformat |
@@ -345,9 +346,9 @@ Rendering “Outline” refers to the visible contour. The object tree uses “H
 | Open in Finder | Im Finder öffnen |
 | Open Project | Projekt öffnen |
 | Open project | Projekt öffnen |
-| Open Recent | Zuletzt benutzt |
+| Open Recent | Benutzte Dokumente |
 | Open Recent Document | Letztes Dokument öffnen |
-| Open Recent... | Zuletzt benutzt … |
+| Open Recent… | Benutzte Dokumente … |
 | Opening project… | Projekt wird geöffnet … |
 | Options | Optionen |
 | Order | Reihenfolge |
@@ -375,7 +376,7 @@ Rendering “Outline” refers to the visible contour. The object tree uses “H
 | Pick Color (eyedropper) | Farbe aufnehmen |
 | Pivot | Drehpunkt |
 | Pivot & Offset | Drehpunkt/Versatz (card title; the slash keeps it on one line) |
-| Deselect All (Asset Manager button, VXSimpleAction.Asset.DeselectAll) | Alle abwählen (the panel's bottom bar fits about as much as "Tout sélectionner"; menus keep the full form) |
+| Deselect All (Asset Manager button, VXSimpleAction.Asset.DeselectAll) | Auswahl aufheben (same as the menus; Apple's term) |
 | Pixel Isometric | Pixel-Isometrie |
 | PixelArt | Pixel-Art |
 | Play | Abspielen |
@@ -489,7 +490,8 @@ Rendering “Outline” refers to the visible contour. The object tree uses “H
 | Show in Finder | Im Finder zeigen |
 | Show Properties | Eigenschaften einblenden |
 | Show X (switch row) | X anzeigen |
-| Shuffle | Mischen |
+| Shuffle (colour tool) | Zufällig anordnen |
+| Shuffled (colour tool status) | Zufällig angeordnet |
 | Size | Größe |
 | Skip | Überspringen |
 | Smooth | Glatt |
@@ -523,6 +525,7 @@ Rendering “Outline” refers to the visible contour. The object tree uses “H
 | Tooltip | Tooltip |
 | Tooltips | Tooltips |
 | Top (camera face) | Oben |
+| Touch (input column header) | Touchscreen |
 | Touch Actions | Berührungsaktionen |
 | Track | Spur |
 | Tracks | Spuren |

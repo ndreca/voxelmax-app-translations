@@ -59,7 +59,7 @@
       </trans-unit>
       <trans-unit id="Execute command in ${applicationName}|==|phrase.2" xml:space="preserve">
         <source>Run command in ${applicationName}</source>
-        <target state="translated">${applicationName}でコマンドを動かす</target>
+        <target state="translated">${applicationName}でコマンドを実行する</target>
         <note>Siri phrase: one of several alternative ways to say this command. The variants in your language need not match the English ones line by line; leave a variant empty if your language needs fewer. Keep ${applicationName} and ${target} as they are.</note>
       </trans-unit>
       <trans-unit id="Execute command in ${applicationName}|==|phrase.3" xml:space="preserve">
@@ -74,7 +74,7 @@
       </trans-unit>
       <trans-unit id="Execute command in ${applicationName}|==|phrase.5" xml:space="preserve">
         <source>Run ${target} in ${applicationName}</source>
-        <target state="translated">${applicationName}で${target}を動かす</target>
+        <target state="translated">${applicationName}で${target}を実行する</target>
         <note>Siri phrase: one of several alternative ways to say this command. The variants in your language need not match the English ones line by line; leave a variant empty if your language needs fewer. Keep ${applicationName} and ${target} as they are.</note>
       </trans-unit>
       <trans-unit id="Execute command in ${applicationName}|==|phrase.6" xml:space="preserve">
@@ -290,7 +290,7 @@
       </trans-unit>
       <trans-unit id="%@ frame %@ already has a key" xml:space="preserve">
         <source>%@ frame %@ already has a key</source>
-        <target state="translated">%1$@のフレーム%2$@にはすでにキーがあります</target>
+        <target state="translated">%1$@のフレーム%2$@にはすでにキーフレームがあります</target>
       </trans-unit>
       <trans-unit id="%@ free" xml:space="preserve">
         <source>%@ free</source>
@@ -309,6 +309,21 @@
         <source>%@ resource %@ needs packaged data before playback.</source>
         <target state="translated">%@リソース「%@」を再生するには、パッケージ化されたデータが必要です。</target>
       </trans-unit>
+      <trans-unit id="%@ s" xml:space="preserve">
+        <source>%@ s</source>
+        <target state="translated">%@秒</target>
+        <note>Keyframe subtitle: the key's time in seconds, with the short unit for seconds</note>
+      </trans-unit>
+      <trans-unit id="%@ s · %lld frames · %@ fps|==|plural.other" xml:space="preserve">
+        <source>%@ s · %lld frames · %@ fps</source>
+        <target state="translated">%@秒 · %lldフレーム · %@ fps</target>
+        <note>Exporter summary: the movie length in seconds, its frame count and its average frame rate</note>
+      </trans-unit>
+      <trans-unit id="%@ seconds · %lld tracks|==|plural.other" xml:space="preserve">
+        <source>%@ seconds · %lld tracks</source>
+        <target state="translated">%@秒 · %lld個のトラック</target>
+        <note>Animation Settings note: the animation's length in seconds and how many tracks it has</note>
+      </trans-unit>
       <trans-unit id="%@ value" xml:space="preserve">
         <source>%@ value</source>
         <target state="translated">%@の値</target>
@@ -317,6 +332,11 @@
       <trans-unit id="%@ · %@" xml:space="preserve">
         <source>%@ · %@</source>
         <target state="translated">%@ · %@</target>
+      </trans-unit>
+      <trans-unit id="%@ · %@ seconds · %lld tracks|==|plural.other" xml:space="preserve">
+        <source>%@ · %@ seconds · %lld tracks</source>
+        <target state="translated">%@ · %@秒 · %lld個のトラック</target>
+        <note>Rename Animation subtitle: the animation's name, its length in seconds and how many tracks it has</note>
       </trans-unit>
       <trans-unit id="%@ · %@ · Current F%@" xml:space="preserve">
         <source>%@ · %@ · Current F%@</source>
@@ -327,8 +347,8 @@
         <target state="translated">%1$@ · %2$@ · 範囲0–%3$lld · %4$@ fps</target>
       </trans-unit>
       <trans-unit id="%@ · %lld keys · Primary %@ · Spacing preserved · Range 0–%lld" xml:space="preserve">
-        <source>%@ · %lld keys · Primary %@ · Spacing preserved · Range 0–%lld</source>
-        <target state="translated">%1$@ · %2$lld個のキー · プライマリ%3$@ · 間隔を維持 · 範囲0–%4$lld</target>
+        <source>%1$@ · %#@keys@ · Primary %3$@ · Spacing preserved · Range 0–%4$lld</source>
+        <target state="translated">%1$@ · %#@keys@ · プライマリ%3$@ · 間隔を維持 · 範囲0–%4$lld</target>
       </trans-unit>
       <trans-unit id="%@ · Current F%lld · %@ fps. Frames after %lld extend the animation." xml:space="preserve">
         <source>%@ · Current F%lld · %@ fps. Frames after %lld extend the animation.</source>
@@ -370,7 +390,7 @@
       </trans-unit>
       <trans-unit id="%@ · No keys yet" xml:space="preserve">
         <source>%@ · No keys yet</source>
-        <target state="translated">%@ · キーはまだありません</target>
+        <target state="translated">%@ · キーフレームはまだありません</target>
       </trans-unit>
       <trans-unit id="%@ · Unavailable" xml:space="preserve">
         <source>%@ · Unavailable</source>
@@ -380,7 +400,7 @@
         <source>%@%@ · IK</source>
         <target state="translated">%@%@ · IK</target>
       </trans-unit>
-      <trans-unit id="%@%lld animations" xml:space="preserve">
+      <trans-unit id="%@%lld animations|==|plural.other" xml:space="preserve">
         <source>%@%lld animations</source>
         <target state="translated">%1$@%2$lld個のアニメーション</target>
       </trans-unit>
@@ -470,7 +490,7 @@
       </trans-unit>
       <trans-unit id="%lld Keys · Primary|==|plural.other" xml:space="preserve">
         <source>%lld Keys · Primary</source>
-        <target state="translated">%lld個のキー · プライマリ</target>
+        <target state="translated">%lld個のキーフレーム · プライマリ</target>
       </trans-unit>
       <trans-unit id="%lld animated objects|==|plural.other" xml:space="preserve">
         <source>%lld animated objects</source>
@@ -494,15 +514,15 @@
       </trans-unit>
       <trans-unit id="%lld keys|==|plural.other" xml:space="preserve">
         <source>%lld keys</source>
-        <target state="translated">%lld個のキー</target>
+        <target state="translated">%lld個のキーフレーム</target>
       </trans-unit>
       <trans-unit id="%lld keys selected|==|plural.other" xml:space="preserve">
         <source>%lld keys selected</source>
-        <target state="translated">%lld個のキーを選択中</target>
+        <target state="translated">%lld個のキーフレームを選択中</target>
       </trans-unit>
-      <trans-unit id="%lld keys · First key stays at frame %@" xml:space="preserve">
+      <trans-unit id="%lld keys · First key stays at frame %@|==|plural.other" xml:space="preserve">
         <source>%lld keys · First key stays at frame %@</source>
-        <target state="translated">%1$lld個のキー · 最初のキーはフレーム%2$@のまま</target>
+        <target state="translated">%1$lld個のキーフレーム · 最初のキーフレームはフレーム%2$@のまま</target>
       </trans-unit>
       <trans-unit id="%lld object|==|plural.other" xml:space="preserve">
         <source>%lld object</source>
@@ -536,7 +556,7 @@
       </trans-unit>
       <trans-unit id=", no keys yet" xml:space="preserve">
         <source>, no keys yet</source>
-        <target state="translated">、キーはまだありません</target>
+        <target state="translated">、キーフレームはまだありません</target>
       </trans-unit>
       <trans-unit id="256" xml:space="preserve">
         <source>256</source>
@@ -554,13 +574,23 @@
         <source>512</source>
         <target state="translated">512</target>
       </trans-unit>
+      <trans-unit id="8Bit Font" xml:space="preserve">
+        <source>8Bit Font</source>
+        <target state="translated">8Bitフォント</target>
+        <note>Stencil library section: letters in an 8-bit typeface</note>
+      </trans-unit>
       <trans-unit id="A %@ key has no valid UUID." xml:space="preserve">
         <source>A %@ key has no valid UUID.</source>
-        <target state="translated">%@キーに有効なUUIDがありません。</target>
+        <target state="translated">%@キーフレームに有効なUUIDがありません。</target>
       </trans-unit>
       <trans-unit id="A composed glTF node pose is not a TRS transform" xml:space="preserve">
         <source>A composed glTF node pose is not a TRS transform</source>
         <target state="translated">合成されたglTFノードのポーズがTRSトランスフォームではありません</target>
+      </trans-unit>
+      <trans-unit id="A file this project needs is missing." xml:space="preserve">
+        <source>A file this project needs is missing.</source>
+        <target state="translated">このプロジェクトに必要なファイルが見つかりません。</target>
+        <note>Error message shown when a file that the open project depends on can’t be found</note>
       </trans-unit>
       <trans-unit id="A glTF core node cannot mix matrix and TRS" xml:space="preserve">
         <source>A glTF core node cannot mix matrix and TRS</source>
@@ -581,6 +611,11 @@
       <trans-unit id="A nonempty native export cannot omit its physical root hierarchy" xml:space="preserve">
         <source>A nonempty native export cannot omit its physical root hierarchy</source>
         <target state="translated">空でないネイティブ書き出しでは、物理ルートの階層を省略できません</target>
+      </trans-unit>
+      <trans-unit id="A part of Voxel Max needed to play this animation is missing. Reinstall Voxel Max and try again." xml:space="preserve">
+        <source>A part of Voxel Max needed to play this animation is missing. Reinstall Voxel Max and try again.</source>
+        <target state="translated">このアニメーションの再生に必要なVoxel Maxの構成要素が見つかりません。Voxel Maxを再インストールしてから、もう一度お試しください。</target>
+        <note>Import error dialog: a bundled animation runtime file is missing from the app</note>
       </trans-unit>
       <trans-unit id="A present glTF core transform cannot be null" xml:space="preserve">
         <source>A present glTF core transform cannot be null</source>
@@ -643,7 +678,7 @@
       </trans-unit>
       <trans-unit id="Activate to make this the primary key" xml:space="preserve">
         <source>Activate to make this the primary key</source>
-        <target state="translated">実行するとこのキーをプライマリキーにします</target>
+        <target state="translated">実行するとこのキーフレームをプライマリキーフレームにします</target>
       </trans-unit>
       <trans-unit id="Activate to remove from selection" xml:space="preserve">
         <source>Activate to remove from selection</source>
@@ -655,7 +690,7 @@
       </trans-unit>
       <trans-unit id="Activate to select this key" xml:space="preserve">
         <source>Activate to select this key</source>
-        <target state="translated">実行するとこのキーを選択します</target>
+        <target state="translated">実行するとこのキーフレームを選択します</target>
       </trans-unit>
       <trans-unit id="Active Target" xml:space="preserve">
         <source>Active Target</source>
@@ -663,19 +698,19 @@
       </trans-unit>
       <trans-unit id="Add %@ Key" xml:space="preserve">
         <source>Add %@ Key</source>
-        <target state="translated">%@のキーを追加</target>
+        <target state="translated">%@のキーフレームを追加</target>
       </trans-unit>
       <trans-unit id="Add %@ Key · F%@" xml:space="preserve">
         <source>Add %@ Key · F%@</source>
-        <target state="translated">%1$@のキーを追加 · フレーム%2$@</target>
+        <target state="translated">%1$@のキーフレームを追加 · フレーム%2$@</target>
       </trans-unit>
       <trans-unit id="Add %@ key at frame %@" xml:space="preserve">
         <source>Add %@ key at frame %@</source>
-        <target state="translated">フレーム%2$@に%1$@のキーを追加</target>
+        <target state="translated">フレーム%2$@に%1$@のキーフレームを追加</target>
       </trans-unit>
       <trans-unit id="Add %@ key for %@ at frame %@" xml:space="preserve">
         <source>Add %@ key for %@ at frame %@</source>
-        <target state="translated">フレーム%3$@の%2$@に%1$@のキーを追加</target>
+        <target state="translated">フレーム%3$@の%2$@に%1$@のキーフレームを追加</target>
       </trans-unit>
       <trans-unit id="Add Channel to Selected Node…" xml:space="preserve">
         <source>Add Channel to Selected Node…</source>
@@ -683,15 +718,15 @@
       </trans-unit>
       <trans-unit id="Add First Key" xml:space="preserve">
         <source>Add First Key</source>
-        <target state="translated">最初のキーを追加</target>
+        <target state="translated">最初のキーフレームを追加</target>
       </trans-unit>
       <trans-unit id="Add Key" xml:space="preserve">
         <source>Add Key</source>
-        <target state="translated">キーを追加</target>
+        <target state="translated">キーフレームを追加</target>
       </trans-unit>
       <trans-unit id="Add Key at Playhead" xml:space="preserve">
         <source>Add Key at Playhead</source>
-        <target state="translated">再生ヘッドの位置にキーを追加</target>
+        <target state="translated">再生ヘッドの位置にキーフレームを追加</target>
       </trans-unit>
       <trans-unit id="Add Marker" xml:space="preserve">
         <source>Add Marker</source>
@@ -707,11 +742,16 @@
       </trans-unit>
       <trans-unit id="Add Position, Rotation or Scale keys" xml:space="preserve">
         <source>Add Position, Rotation or Scale keys</source>
-        <target state="translated">位置、回転、スケールのキーを追加</target>
+        <target state="translated">位置、回転、スケールのキーフレームを追加</target>
       </trans-unit>
       <trans-unit id="Add a starting pose for %@." xml:space="preserve">
         <source>Add a starting pose for %@.</source>
-        <target state="translated">%@の開始ポーズを追加します。</target>
+        <target state="translated">%@の開始ポーズを追加してください。</target>
+      </trans-unit>
+      <trans-unit id="Add an image to generate a model from." xml:space="preserve">
+        <source>Add an image to generate a model from.</source>
+        <target state="translated">モデルの生成に使用する画像を追加してください。</target>
+        <note>Shortcuts error: the generate model action ran without an input image</note>
       </trans-unit>
       <trans-unit id="Add to Selection" xml:space="preserve">
         <source>Add to Selection</source>
@@ -719,7 +759,7 @@
       </trans-unit>
       <trans-unit id="Added %lld keys so %@ follows %@|==|plural.other" xml:space="preserve">
         <source>Added %lld keys so %@ follows %@</source>
-        <target state="translated">%2$@が%3$@に追従するよう、%1$lld個のキーを追加しました</target>
+        <target state="translated">%2$@が%3$@に追従するよう、%1$lld個のキーフレームを追加しました</target>
       </trans-unit>
       <trans-unit id="Added to selection" xml:space="preserve">
         <source>Added to selection</source>
@@ -818,11 +858,16 @@
       </trans-unit>
       <trans-unit id="An unkeyed matrix node has a competing pointer writer" xml:space="preserve">
         <source>An unkeyed matrix node has a competing pointer writer</source>
-        <target state="translated">キーのない行列ノードに、競合するポインタの書き込み元があります</target>
+        <target state="translated">キーフレームのない行列ノードに、競合するポインタの書き込み元があります</target>
       </trans-unit>
       <trans-unit id="An unkeyed matrix node has a competing transform writer" xml:space="preserve">
         <source>An unkeyed matrix node has a competing transform writer</source>
-        <target state="translated">キーのない行列ノードに、競合するトランスフォームの書き込み元があります</target>
+        <target state="translated">キーフレームのない行列ノードに、競合するトランスフォームの書き込み元があります</target>
+      </trans-unit>
+      <trans-unit id="Animals" xml:space="preserve">
+        <source>Animals</source>
+        <target state="translated">動物</target>
+        <note>Stencil library section</note>
       </trans-unit>
       <trans-unit id="Animate" xml:space="preserve">
         <source>Animate</source>
@@ -1063,6 +1108,11 @@
         <source>Assimp could not write the export</source>
         <target state="translated">Assimpで書き出しファイルを書き込めませんでした</target>
       </trans-unit>
+      <trans-unit id="Authored %@ s · keys extend playback to %@ s" xml:space="preserve">
+        <source>Authored %@ s · keys extend playback to %@ s</source>
+        <target state="translated">設定した継続時間%@秒 · キーフレームにより再生は%@秒まで延長</target>
+        <note>Animation Settings note: the authored length in seconds, and the longer length that keys beyond it make the animation play</note>
+      </trans-unit>
       <trans-unit id="Authored Duration (seconds)" xml:space="preserve">
         <source>Authored Duration (seconds)</source>
         <target state="translated">設定した継続時間（秒）</target>
@@ -1121,6 +1171,11 @@
         <target state="translated">サイズが3インチ〜6フィート</target>
         <note>First set of tips for the Supported Objects page in the object Capture Help screen.</note>
       </trans-unit>
+      <trans-unit id="Birds" xml:space="preserve">
+        <source>Birds</source>
+        <target state="translated">鳥</target>
+        <note>Stencil library section</note>
+      </trans-unit>
       <trans-unit id="Black" xml:space="preserve">
         <source>Black</source>
         <target state="translated">ブラック</target>
@@ -1169,6 +1224,11 @@
         <source>Building</source>
         <target state="translated">建物</target>
         <note>Art kit brush name</note>
+      </trans-unit>
+      <trans-unit id="Buildings" xml:space="preserve">
+        <source>Buildings</source>
+        <target state="translated">建物</target>
+        <note>Stencil library section</note>
       </trans-unit>
       <trans-unit id="BundledName.Aerial" xml:space="preserve">
         <source>Aerial</source>
@@ -6749,6 +6809,16 @@
         <source>Bézier</source>
         <target state="translated">ベジェ</target>
       </trans-unit>
+      <trans-unit id="CCW" xml:space="preserve">
+        <source>CCW</source>
+        <target state="translated">反時計回り</target>
+        <note>Exporter turntable direction, short for counterclockwise</note>
+      </trans-unit>
+      <trans-unit id="CW" xml:space="preserve">
+        <source>CW</source>
+        <target state="translated">時計回り</target>
+        <note>Exporter turntable direction, short for clockwise</note>
+      </trans-unit>
       <trans-unit id="Calculating… (Estimated time, Object Capture)" xml:space="preserve">
         <source>Calculating…</source>
         <target state="translated">計算中…</target>
@@ -6760,7 +6830,7 @@
       </trans-unit>
       <trans-unit id="Can't flip your object? (Object Capture, Review)" xml:space="preserve">
         <source>Can't flip your object?</source>
-        <target state="translated">オブジェクトを裏返せませんか？</target>
+        <target state="translated">被写体を裏返せませんか？</target>
         <note>Title for button on the object capture screen that lets users indicate that their object cannot be flipped.</note>
       </trans-unit>
       <trans-unit id="Can't initialize speech recognizer" xml:space="preserve">
@@ -6847,27 +6917,27 @@
       </trans-unit>
       <trans-unit id="Capture entire objects and separate them from their surroundings. (Help, Object Capture)" xml:space="preserve">
         <source>Capture entire objects and separate them from their surroundings.</source>
-        <target state="translated">オブジェクト全体をキャプチャし、周囲から分離します。</target>
+        <target state="translated">被写体全体をキャプチャし、周囲から分離します。</target>
         <note>Object mode tips for the Capture Types page in the object Capture Help screen.</note>
       </trans-unit>
       <trans-unit id="Capture more of your object for higher quality (Help, Object Capture)" xml:space="preserve">
         <source>Capture more of your object for higher quality.</source>
-        <target state="translated">オブジェクトをより多くの角度からキャプチャすると、品質が高くなります。</target>
+        <target state="translated">被写体をより多くの角度からキャプチャすると、品質が高くなります。</target>
         <note>First set of Capture Tips for the How to Capture page in the object Capture Help screen.</note>
       </trans-unit>
       <trans-unit id="Capture objects and their surroundings. (Help, Object Capture)" xml:space="preserve">
         <source>Capture objects and their surroundings.</source>
-        <target state="translated">オブジェクトとその周囲をキャプチャします。</target>
+        <target state="translated">被写体とその周囲をキャプチャします。</target>
         <note>Area Mode tips for the Capture Types page in the object Capture Help screen.</note>
       </trans-unit>
       <trans-unit id="Capture your object again from a higher angle. (Review, Object Capture)" xml:space="preserve">
         <source>Capture your object again from a higher angle.</source>
-        <target state="translated">もっと高い角度から、もう一度オブジェクトをキャプチャしてください。</target>
+        <target state="translated">もっと高い角度から、もう一度被写体をキャプチャしてください。</target>
         <note>Feedback title for when user should capture again from a higher angle given flipping isn't recommended.</note>
       </trans-unit>
       <trans-unit id="Capture your object again from a lower angle. (Review, Object Capture)" xml:space="preserve">
         <source>Capture your object again from a lower angle.</source>
-        <target state="translated">もっと低い角度から、もう一度オブジェクトをキャプチャしてください。</target>
+        <target state="translated">もっと低い角度から、もう一度被写体をキャプチャしてください。</target>
         <note>Feedback for when the person needs to retake images from a lower angle when flipping isn't recommended.</note>
       </trans-unit>
       <trans-unit id="Captures (Object Capture)" xml:space="preserve">
@@ -6894,7 +6964,7 @@
       </trans-unit>
       <trans-unit id="Change %@ Key" xml:space="preserve">
         <source>Change %@ Key</source>
-        <target state="translated">%@のキーを変更</target>
+        <target state="translated">%@のキーフレームを変更</target>
       </trans-unit>
       <trans-unit id="Change Animation" xml:space="preserve">
         <source>Change Animation</source>
@@ -6910,7 +6980,7 @@
       </trans-unit>
       <trans-unit id="Change Key" xml:space="preserve">
         <source>Change Key</source>
-        <target state="translated">キーを変更</target>
+        <target state="translated">キーフレームを変更</target>
       </trans-unit>
       <trans-unit id="Change Marker" xml:space="preserve">
         <source>Change Marker</source>
@@ -6935,15 +7005,15 @@
       </trans-unit>
       <trans-unit id="Change key" xml:space="preserve">
         <source>Change key</source>
-        <target state="translated">キーを変更</target>
+        <target state="translated">キーフレームを変更</target>
       </trans-unit>
       <trans-unit id="Change selected key" xml:space="preserve">
         <source>Change selected key</source>
-        <target state="translated">選択したキーを変更</target>
+        <target state="translated">選択したキーフレームを変更</target>
       </trans-unit>
       <trans-unit id="Changes update all linked keys" xml:space="preserve">
         <source>Changes update all linked keys</source>
-        <target state="translated">変更はリンクされたすべてのキーに反映されます</target>
+        <target state="translated">変更はリンクされたすべてのキーフレームに反映されます</target>
       </trans-unit>
       <trans-unit id="Channel" xml:space="preserve">
         <source>Channel</source>
@@ -6979,7 +7049,7 @@
       </trans-unit>
       <trans-unit id="Choose a different positive duration with room for every key and no overlaps" xml:space="preserve">
         <source>Choose a different positive duration with room for every key and no overlaps</source>
-        <target state="translated">すべてのキーが重ならずに収まる、別の正の継続時間を指定してください</target>
+        <target state="translated">すべてのキーフレームが重ならずに収まる、別の正の継続時間を指定してください</target>
       </trans-unit>
       <trans-unit id="Choose a finite animation output frame rate greater than zero and a valid duration." xml:space="preserve">
         <source>Choose a finite animation output frame rate greater than zero and a valid duration.</source>
@@ -7020,7 +7090,7 @@
       </trans-unit>
       <trans-unit id="Choose an object and create its first animation." xml:space="preserve">
         <source>Choose an object and create its first animation.</source>
-        <target state="translated">オブジェクトを選択して、最初のアニメーションを作成します。</target>
+        <target state="translated">オブジェクトを選択して、最初のアニメーションを作成してください。</target>
       </trans-unit>
       <trans-unit id="Choose an object to animate.&#10;Select it in the scene or the Asset Manager." xml:space="preserve">
         <source>Choose an object to animate.
@@ -7064,7 +7134,7 @@ Select it in the scene or the Asset Manager.</source>
       </trans-unit>
       <trans-unit id="Choose which capture type suits your object. (Help, Object Capture)" xml:space="preserve">
         <source>Choose which capture type suits your object.</source>
-        <target state="translated">オブジェクトに合ったキャプチャの種類を選択してください。</target>
+        <target state="translated">被写体に合ったキャプチャの種類を選択してください。</target>
         <note>Caption for the Capture Types page on the object Capture Help screen.</note>
       </trans-unit>
       <trans-unit id="Choose “%@”" xml:space="preserve">
@@ -7110,9 +7180,14 @@ Select it in the scene or the Asset Manager.</source>
         <source>Clear Text</source>
         <target state="translated">テキストを消去</target>
       </trans-unit>
+      <trans-unit id="Clear value" xml:space="preserve">
+        <source>Clear value</source>
+        <target state="translated">値を消去</target>
+        <note>VoiceOver label of the numeric keypad key that clears the field</note>
+      </trans-unit>
       <trans-unit id="Clip Keys" xml:space="preserve">
         <source>Clip Keys</source>
-        <target state="translated">クリップのキー</target>
+        <target state="translated">クリップのキーフレーム</target>
       </trans-unit>
       <trans-unit id="Clockwise" xml:space="preserve">
         <source>Clockwise</source>
@@ -7292,32 +7367,32 @@ Select it in the scene or the Asset Manager.</source>
       </trans-unit>
       <trans-unit id="Copied %lld keys|==|plural.other" xml:space="preserve">
         <source>Copied %lld keys</source>
-        <target state="translated">%lld個のキーをコピーしました</target>
+        <target state="translated">%lld個のキーフレームをコピーしました</target>
       </trans-unit>
       <trans-unit id="Copied a pose of %lld keys|==|plural.other" xml:space="preserve">
         <source>Copied a pose of %lld keys</source>
-        <target state="translated">%lld個のキーを含むポーズをコピーしました</target>
+        <target state="translated">%lld個のキーフレームを含むポーズをコピーしました</target>
       </trans-unit>
       <trans-unit id="Copied keys belong to a different animation" xml:space="preserve">
         <source>Copied keys belong to a different animation</source>
-        <target state="translated">コピーしたキーは別のアニメーションのものです</target>
+        <target state="translated">コピーしたキーフレームは別のアニメーションのものです</target>
       </trans-unit>
       <trans-unit id="Copy" xml:space="preserve">
         <source>Copy</source>
         <target state="translated">コピー</target>
         <note>Option to copy to pasteboard</note>
       </trans-unit>
-      <trans-unit id="Copy %lld Keys" xml:space="preserve">
+      <trans-unit id="Copy %lld Keys|==|plural.other" xml:space="preserve">
         <source>Copy %lld Keys</source>
-        <target state="translated">%lld個のキーをコピー</target>
+        <target state="translated">%lld個のキーフレームをコピー</target>
       </trans-unit>
       <trans-unit id="Copy %lld keys|==|plural.other" xml:space="preserve">
         <source>Copy %lld keys</source>
-        <target state="translated">%lld個のキーをコピー</target>
+        <target state="translated">%lld個のキーフレームをコピー</target>
       </trans-unit>
       <trans-unit id="Copy Key" xml:space="preserve">
         <source>Copy Key</source>
-        <target state="translated">キーをコピー</target>
+        <target state="translated">キーフレームをコピー</target>
       </trans-unit>
       <trans-unit id="Copy Pose" xml:space="preserve">
         <source>Copy Pose</source>
@@ -7342,6 +7417,16 @@ Select it in the scene or the Asset Manager.</source>
       <trans-unit id="Could not preserve the OBJ mesh groups" xml:space="preserve">
         <source>Could not preserve the OBJ mesh groups</source>
         <target state="translated">OBJのメッシュグループを保持できませんでした</target>
+      </trans-unit>
+      <trans-unit id="Couldn’t open the ZIP file: %@" xml:space="preserve">
+        <source>Couldn’t open the ZIP file: %@</source>
+        <target state="translated">ZIPファイルを開けませんでした：%@</target>
+        <note>Sprite slices viewer: the ZIP archive could not be opened; the system’s reason follows</note>
+      </trans-unit>
+      <trans-unit id="Couldn’t read the image: %@" xml:space="preserve">
+        <source>Couldn’t read the image: %@</source>
+        <target state="translated">画像を読み込めませんでした：%@</target>
+        <note>Sprite slices viewer: an image in the archive could not be read; the system’s reason follows</note>
       </trans-unit>
       <trans-unit id="Counterclockwise" xml:space="preserve">
         <source>Counterclockwise</source>
@@ -7489,7 +7574,7 @@ Select it in the scene or the Asset Manager.</source>
       </trans-unit>
       <trans-unit id="Decrease Brush Size" xml:space="preserve">
         <source>Decrease Brush Size</source>
-        <target state="translated">ブラシサイズを小さくする</target>
+        <target state="translated">ブラシサイズを縮小</target>
       </trans-unit>
       <trans-unit id="Delete" xml:space="preserve">
         <source>Delete</source>
@@ -7498,11 +7583,11 @@ Select it in the scene or the Asset Manager.</source>
       </trans-unit>
       <trans-unit id="Delete %lld Keys|==|plural.other" xml:space="preserve">
         <source>Delete %lld Keys</source>
-        <target state="translated">%lld個のキーを削除</target>
+        <target state="translated">%lld個のキーフレームを削除</target>
       </trans-unit>
       <trans-unit id="Delete %lld keys|==|plural.other" xml:space="preserve">
         <source>Delete %lld keys</source>
-        <target state="translated">%lld個のキーを削除</target>
+        <target state="translated">%lld個のキーフレームを削除</target>
       </trans-unit>
       <trans-unit id="Delete Animation" xml:space="preserve">
         <source>Delete Animation</source>
@@ -7514,11 +7599,11 @@ Select it in the scene or the Asset Manager.</source>
       </trans-unit>
       <trans-unit id="Delete Key" xml:space="preserve">
         <source>Delete Key</source>
-        <target state="translated">キーを削除</target>
+        <target state="translated">キーフレームを削除</target>
       </trans-unit>
       <trans-unit id="Delete Keys" xml:space="preserve">
         <source>Delete Keys</source>
-        <target state="translated">キーを削除</target>
+        <target state="translated">キーフレームを削除</target>
       </trans-unit>
       <trans-unit id="Delete Marker" xml:space="preserve">
         <source>Delete Marker</source>
@@ -7541,16 +7626,21 @@ Select it in the scene or the Asset Manager.</source>
       </trans-unit>
       <trans-unit id="Delete key" xml:space="preserve">
         <source>Delete key</source>
-        <target state="translated">キーを削除</target>
+        <target state="translated">キーフレームを削除</target>
       </trans-unit>
       <trans-unit id="Delete selected key" xml:space="preserve">
         <source>Delete selected key</source>
-        <target state="translated">選択したキーを削除</target>
+        <target state="translated">選択したキーフレームを削除</target>
       </trans-unit>
       <trans-unit id="Delete selected scenes" xml:space="preserve">
         <source>Delete selected scenes</source>
         <target state="translated">選択したシーンを削除</target>
         <note>A button that deletes the selected scenes.</note>
+      </trans-unit>
+      <trans-unit id="Delete “%@”? %@ seconds · %lld tracks. You can undo this change.|==|plural.other" xml:space="preserve">
+        <source>Delete “%@”? %@ seconds · %lld tracks. You can undo this change.</source>
+        <target state="translated">「%@」を削除しますか？%@秒 · %lld個のトラック。この変更は取り消すことができます。</target>
+        <note>Delete Animation confirmation: the animation's name, its length in seconds and how many tracks it has</note>
       </trans-unit>
       <trans-unit id="Deleting scene…" xml:space="preserve">
         <source>Deleting scene…</source>
@@ -7564,7 +7654,7 @@ Select it in the scene or the Asset Manager.</source>
       </trans-unit>
       <trans-unit id="Deselect All" xml:space="preserve">
         <source>Deselect All</source>
-        <target state="translated">すべてを選択解除</target>
+        <target state="translated">すべての選択を解除</target>
         <note>Title of a button that deselects all selected projects.</note>
       </trans-unit>
       <trans-unit id="Deselect Results" xml:space="preserve">
@@ -7655,7 +7745,7 @@ Select it in the scene or the Asset Manager.</source>
       </trans-unit>
       <trans-unit id="Drag &amp; drop the %@ symbol on any toolbar element to see how it works." xml:space="preserve">
         <source>Drag &amp; drop the %@ symbol on any toolbar element to see how it works.</source>
-        <target state="translated">%@ 記号をツールバーの項目にドラッグ＆ドロップすると、その使い方を確認できます。</target>
+        <target state="translated">%@記号をツールバーの項目にドラッグ＆ドロップすると、その使い方を確認できます。</target>
         <note>Intro help slide; %@ is where the Info symbol appears</note>
       </trans-unit>
       <trans-unit id="Drag &amp; drop the Info symbol on any toolbar element to see how it works." xml:space="preserve">
@@ -7702,7 +7792,7 @@ Select it in the scene or the Asset Manager.</source>
       </trans-unit>
       <trans-unit id="Drag vertically or double-click to reset" xml:space="preserve">
         <source>Drag vertically or double-click to reset</source>
-        <target state="translated">縦にドラッグするか、ダブルクリックしてリセットします。</target>
+        <target state="translated">縦にドラッグするか、ダブルクリックしてリセットします</target>
       </trans-unit>
       <trans-unit id="Drag vertically or swipe up and down to resize" xml:space="preserve">
         <source>Drag vertically or swipe up and down to resize</source>
@@ -7730,7 +7820,7 @@ Select it in the scene or the Asset Manager.</source>
       </trans-unit>
       <trans-unit id="Duplicate Keys" xml:space="preserve">
         <source>Duplicate Keys</source>
-        <target state="translated">キーを複製</target>
+        <target state="translated">キーフレームを複製</target>
       </trans-unit>
       <trans-unit id="Duplicate editable glTF source identifiers" xml:space="preserve">
         <source>Duplicate editable glTF source identifiers</source>
@@ -7829,7 +7919,7 @@ Select it in the scene or the Asset Manager.</source>
       </trans-unit>
       <trans-unit id="Edit Keys" xml:space="preserve">
         <source>Edit Keys</source>
-        <target state="translated">キーを編集</target>
+        <target state="translated">キーフレームを編集</target>
       </trans-unit>
       <trans-unit id="Edit Preset…" xml:space="preserve">
         <source>Edit Preset…</source>
@@ -7890,7 +7980,7 @@ Select it in the scene or the Asset Manager.</source>
       </trans-unit>
       <trans-unit id="Effect key has no finite time; original payload is retained." xml:space="preserve">
         <source>Effect key has no finite time; original payload is retained.</source>
-        <target state="translated">エフェクトキーに有限の時間がありません。元のデータは保持されます。</target>
+        <target state="translated">エフェクトキーフレームに有限の時間がありません。元のデータは保持されます。</target>
       </trans-unit>
       <trans-unit id="Element %@ uses unsupported type %@." xml:space="preserve">
         <source>Element %@ uses unsupported type %@.</source>
@@ -8003,7 +8093,7 @@ Select it in the scene or the Asset Manager.</source>
       </trans-unit>
       <trans-unit id="Error: %@" xml:space="preserve">
         <source>Error: %@</source>
-        <target state="translated">エラー: %@</target>
+        <target state="translated">エラー：%@</target>
         <note>Foundry generation details: the error a failed generation reported</note>
       </trans-unit>
       <trans-unit id="ErrorImportDescription" xml:space="preserve">
@@ -8181,7 +8271,7 @@ Select it in the scene or the Asset Manager.</source>
       </trans-unit>
       <trans-unit id="Fill the camera feed with your object (Help, Object Capture)" xml:space="preserve">
         <source>Fill the camera feed with your object.</source>
-        <target state="translated">カメラの映像いっぱいにオブジェクトを写してください。</target>
+        <target state="translated">カメラの映像いっぱいに被写体を写してください。</target>
         <note>First set of Capture Tips for the How to Capture page in the object Capture Help screen.</note>
       </trans-unit>
       <trans-unit id="Filter Tracks" xml:space="preserve">
@@ -8221,22 +8311,22 @@ Select it in the scene or the Asset Manager.</source>
       </trans-unit>
       <trans-unit id="Flip object anyway (Object Capture, Review)" xml:space="preserve">
         <source>Flip object anyway</source>
-        <target state="translated">それでもオブジェクトを裏返す</target>
+        <target state="translated">それでも被写体を裏返す</target>
         <note>Title for button on the object capture screen that lets users indicate they want to flip their object.</note>
       </trans-unit>
       <trans-unit id="Flip object on its side and capture again. (Review, Object Capture)" xml:space="preserve">
         <source>Flip object on its side and capture again.</source>
-        <target state="translated">オブジェクトを横に倒して、もう一度キャプチャしてください。</target>
+        <target state="translated">被写体を横に倒して、もう一度キャプチャしてください。</target>
         <note>Feedback title for when user should flip the object and capture again.</note>
       </trans-unit>
       <trans-unit id="Flip the object on the opposite side and capture again. (Review, Object Capture)" xml:space="preserve">
         <source>Flip the object on the opposite side and capture again</source>
-        <target state="translated">オブジェクトを反対側に裏返して、もう一度キャプチャしてください</target>
+        <target state="translated">被写体を反対側に裏返して、もう一度キャプチャしてください</target>
         <note>Feedback for when the person hasn't flipped object on the opposite side.</note>
       </trans-unit>
       <trans-unit id="Flipping this object is not recommended. (Review, Object Capture)" xml:space="preserve">
         <source>Flipping this object isn't recommended.</source>
-        <target state="translated">このオブジェクトを裏返すことはおすすめしません。</target>
+        <target state="translated">この被写体を裏返すことはおすすめしません。</target>
         <note>Feedback that this object is likely to fail if flipped.</note>
       </trans-unit>
       <trans-unit id="Focus Active Target" xml:space="preserve">
@@ -8264,6 +8354,11 @@ Select it in the scene or the Asset Manager.</source>
         <source>Follow clip</source>
         <target state="translated">クリップに従う</target>
       </trans-unit>
+      <trans-unit id="Food" xml:space="preserve">
+        <source>Food</source>
+        <target state="translated">食べ物</target>
+        <note>Stencil library section</note>
+      </trans-unit>
       <trans-unit id="For best quality, three segments are recommended. (Review, Object Capture, 1st Segment)" xml:space="preserve">
         <source>For best quality, three segments are recommended.</source>
         <target state="translated">最高の品質を得るには、3つのセグメントをおすすめします。</target>
@@ -8276,7 +8371,7 @@ Select it in the scene or the Asset Manager.</source>
       </trans-unit>
       <trans-unit id="For best quality, three segments are recommended. If you're done, tap Finish to complete your object. (Review, Object Capture)" xml:space="preserve">
         <source>For best quality, three segments are recommended. If you're done, tap Finish to complete your object.</source>
-        <target state="translated">最高の品質を得るには、3つのセグメントをおすすめします。終わったら「完了」をタップしてオブジェクトを完成させてください。</target>
+        <target state="translated">最高の品質を得るには、3つのセグメントをおすすめします。終わったら「完了」をタップしてモデルを完成させてください。</target>
         <note>Feedback for when user still has work to do to complete the final segment.</note>
       </trans-unit>
       <trans-unit id="For best quality, three segments are recommended. Tap Skip if you can't make it all the way around but your final&#10;model may have missing areas. (Review, Object Capture, 1st Segment)" xml:space="preserve">
@@ -8289,7 +8384,7 @@ final model may have missing areas.</source>
       <trans-unit id="For best quality, three segments are recommended. Tap Skip if you can't make it all the way around the object; your final&#10;model may have missing areas. (Review, Object Capture, 2nd Segment)" xml:space="preserve">
         <source>For best quality, three segments are recommended. Tap Skip if you can't make it all the way around the object; your
 final model may have missing areas.</source>
-        <target state="translated">最高の品質を得るには、3つのセグメントをおすすめします。オブジェクトの周りを一周できない場合は「スキップ」をタップしてください。ただし、
+        <target state="translated">最高の品質を得るには、3つのセグメントをおすすめします。被写体の周りを一周できない場合は「スキップ」をタップしてください。ただし、
 最終的なモデルに欠けている部分が出る可能性があります。</target>
         <note>Feedback for when the person hasn't finished capturing the second segment.</note>
       </trans-unit>
@@ -8309,9 +8404,19 @@ final model may have missing areas.</source>
         <source>Frame %@</source>
         <target state="translated">フレーム%@</target>
       </trans-unit>
+      <trans-unit id="Frame %@ (off-grid)" xml:space="preserve">
+        <source>Frame %@ (off-grid)</source>
+        <target state="translated">フレーム%@（グリッド外）</target>
+        <note>Keyframe subtitle: a frame position between whole frames</note>
+      </trans-unit>
+      <trans-unit id="Frame %@ of %lld, %@ seconds, off grid" xml:space="preserve">
+        <source>Frame %@ of %lld, %@ seconds, off grid</source>
+        <target state="translated">フレーム%1$@ / %2$lld、%3$@秒、グリッド外</target>
+        <note>VoiceOver value of the time counter when the playhead is between whole frames</note>
+      </trans-unit>
       <trans-unit id="Frame %lld already has a key" xml:space="preserve">
         <source>Frame %lld already has a key</source>
-        <target state="translated">フレーム%lldにはすでにキーがあります</target>
+        <target state="translated">フレーム%lldにはすでにキーフレームがあります</target>
       </trans-unit>
       <trans-unit id="Frame %lld of %lld" xml:space="preserve">
         <source>Frame %lld of %lld</source>
@@ -8495,6 +8600,11 @@ final model may have missing areas.</source>
         <source>Heavy Bag</source>
         <target state="translated">サンドバッグ</target>
       </trans-unit>
+      <trans-unit id="Heightmaps" xml:space="preserve">
+        <source>Heightmaps</source>
+        <target state="translated">ハイトマップ</target>
+        <note>Stencil library section: height map images</note>
+      </trans-unit>
       <trans-unit id="Held" xml:space="preserve">
         <source>Held</source>
         <target state="translated">保持</target>
@@ -8539,6 +8649,11 @@ final model may have missing areas.</source>
       <trans-unit id="Hide Properties" xml:space="preserve">
         <source>Hide Properties</source>
         <target state="translated">プロパティを非表示</target>
+      </trans-unit>
+      <trans-unit id="Hide keyboard" xml:space="preserve">
+        <source>Hide keyboard</source>
+        <target state="translated">キーボードを非表示</target>
+        <note>VoiceOver label of the key that hides the numeric keypad</note>
       </trans-unit>
       <trans-unit id="Hierarchy %lld points, properties %lld points" xml:space="preserve">
         <source>Hierarchy %lld points, properties %lld points</source>
@@ -8600,7 +8715,7 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="Ideal Object Characteristics (Help, Object Capture)" xml:space="preserve">
         <source>Ideal Object Characteristics</source>
-        <target state="translated">理想的なオブジェクトの特徴</target>
+        <target state="translated">理想的な被写体の特徴</target>
         <note>Title for the first set of tips on the Supported Objects page in the object Capture Help screen.</note>
       </trans-unit>
       <trans-unit id="Image" xml:space="preserve">
@@ -8685,7 +8800,7 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="Increase Brush Size" xml:space="preserve">
         <source>Increase Brush Size</source>
-        <target state="translated">ブラシサイズを大きくする</target>
+        <target state="translated">ブラシサイズを拡大</target>
       </trans-unit>
       <trans-unit id="Index data too short for %@ triangles" xml:space="preserve">
         <source>Index data too short for %@ triangles</source>
@@ -8730,7 +8845,7 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="Interpolation (All Keys)" xml:space="preserve">
         <source>Interpolation (All Keys)</source>
-        <target state="translated">補間（すべてのキー）</target>
+        <target state="translated">補間（すべてのキーフレーム）</target>
       </trans-unit>
       <trans-unit id="Interpolation Not Changed" xml:space="preserve">
         <source>Interpolation Not Changed</source>
@@ -8763,7 +8878,7 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="Invalid Key" xml:space="preserve">
         <source>Invalid Key</source>
-        <target state="translated">無効なキー</target>
+        <target state="translated">無効なキーフレーム</target>
       </trans-unit>
       <trans-unit id="Invalid Properties" xml:space="preserve">
         <source>Invalid Properties</source>
@@ -8973,6 +9088,11 @@ final model may have missing areas.</source>
         <source>KHR_node_visibility.visible must be a boolean</source>
         <target state="translated">KHR_node_visibility.visibleはブール値である必要があります</target>
       </trans-unit>
+      <trans-unit id="Karma Font" xml:space="preserve">
+        <source>Karma Font</source>
+        <target state="translated">Karmaフォント</target>
+        <note>Stencil library section: letters in the Karma typeface</note>
+      </trans-unit>
       <trans-unit id="Keep Direction" xml:space="preserve">
         <source>Keep Direction</source>
         <target state="translated">向きを維持</target>
@@ -9003,7 +9123,7 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="Keep moving around your object. (Review, Object Capture)" xml:space="preserve">
         <source>Keep moving around your object.</source>
-        <target state="translated">オブジェクトの周りを移動し続けてください。</target>
+        <target state="translated">被写体の周りを移動し続けてください。</target>
         <note>Feedback title for when user has less than the minimum images required.</note>
       </trans-unit>
       <trans-unit id="Keeps the current pose so you can edit it at this frame" xml:space="preserve">
@@ -9012,87 +9132,87 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="Key" xml:space="preserve">
         <source>Key</source>
-        <target state="translated">キー</target>
+        <target state="translated">キーフレーム</target>
       </trans-unit>
       <trans-unit id="Key %@ at frame %@" xml:space="preserve">
         <source>Key %@ at frame %@</source>
-        <target state="translated">フレーム%2$@に%1$@のキーを設定</target>
+        <target state="translated">フレーム%2$@に%1$@のキーフレームを設定</target>
       </trans-unit>
       <trans-unit id="Key %@ contains a MoLang expression." xml:space="preserve">
         <source>Key %@ contains a MoLang expression.</source>
-        <target state="translated">キー「%@」にMoLang式が含まれています。</target>
+        <target state="translated">キーフレーム「%@」にMoLang式が含まれています。</target>
       </trans-unit>
       <trans-unit id="Key %@ contains an invalid value." xml:space="preserve">
         <source>Key %@ contains an invalid value.</source>
-        <target state="translated">キー「%@」に無効な値が含まれています。</target>
+        <target state="translated">キーフレーム「%@」に無効な値が含まれています。</target>
       </trans-unit>
       <trans-unit id="Key %@ has %@ data points; pre/post playback uses its first and last." xml:space="preserve">
         <source>Key %@ has %@ data points; pre/post playback uses its first and last.</source>
-        <target state="translated">キー「%@」にはデータポイントが%@個あります。前後の再生には最初と最後のデータポイントを使用します。</target>
+        <target state="translated">キーフレーム「%@」にはデータポイントが%@個あります。前後の再生には最初と最後のデータポイントを使用します。</target>
       </trans-unit>
       <trans-unit id="Key %@ has no data point." xml:space="preserve">
         <source>Key %@ has no data point.</source>
-        <target state="translated">キー「%@」にデータポイントがありません。</target>
+        <target state="translated">キーフレーム「%@」にデータポイントがありません。</target>
       </trans-unit>
       <trans-unit id="Key %@ has no finite time." xml:space="preserve">
         <source>Key %@ has no finite time.</source>
-        <target state="translated">キー「%@」に有限の時間がありません。</target>
+        <target state="translated">キーフレーム「%@」に有限の時間がありません。</target>
       </trans-unit>
       <trans-unit id="Key Not Moved" xml:space="preserve">
         <source>Key Not Moved</source>
-        <target state="translated">キーを移動できませんでした</target>
+        <target state="translated">キーフレームを移動できませんでした</target>
       </trans-unit>
       <trans-unit id="Key Not Updated" xml:space="preserve">
         <source>Key Not Updated</source>
-        <target state="translated">キーを更新できませんでした</target>
+        <target state="translated">キーフレームを更新できませんでした</target>
       </trans-unit>
       <trans-unit id="Key Selected" xml:space="preserve">
         <source>Key Selected</source>
-        <target state="translated">選択項目にキーを設定</target>
+        <target state="translated">選択項目にキーフレームを設定</target>
       </trans-unit>
       <trans-unit id="Key Selected Parts" xml:space="preserve">
         <source>Key Selected Parts</source>
-        <target state="translated">選択したパーツにキーを設定</target>
+        <target state="translated">選択したパーツにキーフレームを設定</target>
       </trans-unit>
       <trans-unit id="Key actions" xml:space="preserve">
         <source>Key actions</source>
-        <target state="translated">キーの操作</target>
+        <target state="translated">キーフレームの操作</target>
       </trans-unit>
       <trans-unit id="Keyed" xml:space="preserve">
         <source>Keyed</source>
-        <target state="translated">キーあり</target>
+        <target state="translated">キーフレームあり</target>
       </trans-unit>
       <trans-unit id="Keys" xml:space="preserve">
         <source>Keys</source>
-        <target state="translated">キー</target>
+        <target state="translated">キーフレーム</target>
       </trans-unit>
       <trans-unit id="Keys Not Duplicated" xml:space="preserve">
         <source>Keys Not Duplicated</source>
-        <target state="translated">キーを複製できませんでした</target>
+        <target state="translated">キーフレームを複製できませんでした</target>
       </trans-unit>
       <trans-unit id="Keys Not Moved" xml:space="preserve">
         <source>Keys Not Moved</source>
-        <target state="translated">キーを移動できませんでした</target>
+        <target state="translated">キーフレームを移動できませんでした</target>
       </trans-unit>
       <trans-unit id="Keys Not Nudged" xml:space="preserve">
         <source>Keys Not Nudged</source>
-        <target state="translated">キーをずらせませんでした</target>
+        <target state="translated">キーフレームをずらせませんでした</target>
       </trans-unit>
       <trans-unit id="Keys Not Pasted" xml:space="preserve">
         <source>Keys Not Pasted</source>
-        <target state="translated">キーをペーストできませんでした</target>
+        <target state="translated">キーフレームをペーストできませんでした</target>
       </trans-unit>
       <trans-unit id="Keys at the playhead, all parts" xml:space="preserve">
         <source>Keys at the playhead, all parts</source>
-        <target state="translated">再生ヘッドの位置のキー（すべてのパーツ）</target>
+        <target state="translated">再生ヘッドの位置のキーフレーム（すべてのパーツ）</target>
       </trans-unit>
       <trans-unit id="Keys at the playhead, selected parts and below" xml:space="preserve">
         <source>Keys at the playhead, selected parts and below</source>
-        <target state="translated">再生ヘッドの位置のキー（選択したパーツとその下の階層）</target>
+        <target state="translated">再生ヘッドの位置のキーフレーム（選択したパーツとその下の階層）</target>
       </trans-unit>
       <trans-unit id="Keys mode" xml:space="preserve">
         <source>Keys mode</source>
-        <target state="translated">キーモード</target>
+        <target state="translated">キーフレームモード</target>
       </trans-unit>
       <trans-unit id="Last Opened" xml:space="preserve">
         <source>Last Opened</source>
@@ -9192,7 +9312,7 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="Loop selected keys" xml:space="preserve">
         <source>Loop selected keys</source>
-        <target state="translated">選択したキーをループ</target>
+        <target state="translated">選択したキーフレームをループ</target>
       </trans-unit>
       <trans-unit id="Loops frames %@ through %@" xml:space="preserve">
         <source>Loops frames %@ through %@</source>
@@ -9204,12 +9324,12 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="MEM. USED: %@" xml:space="preserve">
         <source>MEM. USED: %@</source>
-        <target state="translated">使用メモリ: %@</target>
+        <target state="translated">使用メモリ：%@</target>
         <note>View Cube menu header: memory the app uses</note>
       </trans-unit>
       <trans-unit id="MEM. USED: %@&#09;FREE: %@" xml:space="preserve">
         <source>MEM. USED: %@	FREE: %@</source>
-        <target state="translated">使用メモリ: %1$@	空き: %2$@</target>
+        <target state="translated">使用メモリ：%1$@	空き：%2$@</target>
         <note>View Cube menu header: memory the app uses and memory still free</note>
       </trans-unit>
       <trans-unit id="MOVE" xml:space="preserve">
@@ -9235,12 +9355,12 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="Make sure that areas you captured previously can still be seen. (Review, Object Capture)" xml:space="preserve">
         <source>Make sure that areas you captured previously can still be seen. Avoid flipping your object if it will change shape.</source>
-        <target state="translated">前にキャプチャした部分が引き続き見えることを確認してください。形が変わってしまう場合は、オブジェクトを裏返さないでください。</target>
+        <target state="translated">前にキャプチャした部分が引き続き見えることを確認してください。形が変わってしまう場合は、被写体を裏返さないでください。</target>
         <note>Feedback for when the person hasn't flipped object on the opposite side.</note>
       </trans-unit>
       <trans-unit id="Make sure that the areas you captured previously can still be seen. (Review, Object Capture)" xml:space="preserve">
         <source>Make sure that the areas you captured previously can still be seen. Avoid flipping your object if it changes shape.</source>
-        <target state="translated">前にキャプチャした部分が引き続き見えることを確認してください。形が変わる場合は、オブジェクトを裏返さないでください。</target>
+        <target state="translated">前にキャプチャした部分が引き続き見えることを確認してください。形が変わる場合は、被写体を裏返さないでください。</target>
         <note>Feedback for when user should flip the object and capture again</note>
       </trans-unit>
       <trans-unit id="Make sure you have even, bright lighting and a stable environment for scanning. (Help, Object Capture)" xml:space="preserve">
@@ -9274,6 +9394,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="Marker %@, frame %@" xml:space="preserve">
         <source>Marker %@, frame %@</source>
         <target state="translated">マーカー%1$@、フレーム%2$@</target>
+      </trans-unit>
+      <trans-unit id="Marker %lld" xml:space="preserve">
+        <source>Marker %lld</source>
+        <target state="translated">マーカー%lld</target>
+        <note>Default name of a new timeline marker, numbered</note>
       </trans-unit>
       <trans-unit id="Marker name" xml:space="preserve">
         <source>Marker name</source>
@@ -9330,6 +9455,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="Meshing Mode" xml:space="preserve">
         <source>Meshing Mode</source>
         <target state="translated">メッシュ生成モード</target>
+      </trans-unit>
+      <trans-unit id="Military" xml:space="preserve">
+        <source>Military</source>
+        <target state="translated">軍事</target>
+        <note>Stencil library section</note>
       </trans-unit>
       <trans-unit id="Min" xml:space="preserve">
         <source>Min</source>
@@ -9399,23 +9529,23 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Move %lld Keys to Frame|==|plural.other" xml:space="preserve">
         <source>Move %lld Keys to Frame</source>
-        <target state="translated">%lld個のキーを指定フレームに移動</target>
+        <target state="translated">%lld個のキーフレームを指定フレームに移動</target>
       </trans-unit>
       <trans-unit id="Move %lld Keys to Frame…|==|plural.other" xml:space="preserve">
         <source>Move %lld Keys to Frame…</source>
-        <target state="translated">%lld個のキーを指定フレームに移動…</target>
+        <target state="translated">%lld個のキーフレームを指定フレームに移動…</target>
       </trans-unit>
       <trans-unit id="Move %lld keys one frame earlier|==|plural.other" xml:space="preserve">
         <source>Move %lld keys one frame earlier</source>
-        <target state="translated">%lld個のキーを1フレーム前へ移動</target>
+        <target state="translated">%lld個のキーフレームを1フレーム前へ移動</target>
       </trans-unit>
       <trans-unit id="Move %lld keys one frame later|==|plural.other" xml:space="preserve">
         <source>Move %lld keys one frame later</source>
-        <target state="translated">%lld個のキーを1フレーム後へ移動</target>
+        <target state="translated">%lld個のキーフレームを1フレーム後へ移動</target>
       </trans-unit>
       <trans-unit id="Move %lld keys to frame|==|plural.other" xml:space="preserve">
         <source>Move %lld keys to frame</source>
-        <target state="translated">%lld個のキーを指定フレームに移動</target>
+        <target state="translated">%lld個のキーフレームを指定フレームに移動</target>
       </trans-unit>
       <trans-unit id="Move Bend" xml:space="preserve">
         <source>Move Bend</source>
@@ -9433,15 +9563,15 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Move Key" xml:space="preserve">
         <source>Move Key</source>
-        <target state="translated">キーを移動</target>
+        <target state="translated">キーフレームを移動</target>
       </trans-unit>
       <trans-unit id="Move Key to Frame" xml:space="preserve">
         <source>Move Key to Frame</source>
-        <target state="translated">キーを指定フレームに移動</target>
+        <target state="translated">キーフレームを指定フレームに移動</target>
       </trans-unit>
       <trans-unit id="Move Keys" xml:space="preserve">
         <source>Move Keys</source>
-        <target state="translated">キーを移動</target>
+        <target state="translated">キーフレームを移動</target>
       </trans-unit>
       <trans-unit id="Move Marker" xml:space="preserve">
         <source>Move Marker</source>
@@ -9462,27 +9592,27 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Move above your object and make sure that the areas you captured previously can still be seen. (Review, Object Capture)" xml:space="preserve">
         <source>Move above your object and make sure that the areas you captured previously can still be seen.</source>
-        <target state="translated">オブジェクトの上方に移動し、前にキャプチャした部分が引き続き見えることを確認してください。</target>
+        <target state="translated">被写体の上方に移動し、前にキャプチャした部分が引き続き見えることを確認してください。</target>
         <note>Feedback for when the person should capture the images again from above, given that flipping the object isn't recommended.</note>
       </trans-unit>
       <trans-unit id="Move around to ensure that the whole object is inside the box. Drag handles to manually resize. (Object Capture, State)" xml:space="preserve">
         <source>Move around to ensure that the whole object is inside the box. Drag handles to manually resize.</source>
-        <target state="translated">周囲を移動して、オブジェクト全体がボックス内に収まっていることを確認してください。ハンドルをドラッグすると手動でサイズを変更できます。</target>
+        <target state="translated">周囲を移動して、被写体全体がボックス内に収まっていることを確認してください。ハンドルをドラッグすると手動でサイズを変更できます。</target>
         <note>Feedback message to resize the box to the object.</note>
       </trans-unit>
       <trans-unit id="Move close and center the dot on your object, then tap Continue. (Object Capture, State)" xml:space="preserve">
         <source>Move close and center the dot on your object, then tap Continue.</source>
-        <target state="translated">オブジェクトに近づいて点を中央に合わせ、「続ける」をタップしてください。</target>
+        <target state="translated">被写体に近づいて点を中央に合わせ、「続ける」をタップしてください。</target>
         <note>Feedback message to fill the camera feed with the object.</note>
       </trans-unit>
       <trans-unit id="Move down to be level with the base of your object and capture again. (Review, Object Capture)" xml:space="preserve">
         <source>Move down to be level with the base of your object and capture again.</source>
-        <target state="translated">オブジェクトの底面と同じ高さまで下がって、もう一度キャプチャしてください。</target>
+        <target state="translated">被写体の底面と同じ高さまで下がって、もう一度キャプチャしてください。</target>
         <note>Feedback for when person needs to retake images starting at the base of the object, when flipping isn't recommended.</note>
       </trans-unit>
       <trans-unit id="Move selected key to frame" xml:space="preserve">
         <source>Move selected key to frame</source>
-        <target state="translated">選択したキーを指定フレームに移動</target>
+        <target state="translated">選択したキーフレームを指定フレームに移動</target>
       </trans-unit>
       <trans-unit id="Move selection to frame" xml:space="preserve">
         <source>Move selection to frame</source>
@@ -9495,12 +9625,12 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Move slowly around your object to capture all sides. (Help, Object Capture)" xml:space="preserve">
         <source>Move slowly around your object to capture all sides.</source>
-        <target state="translated">オブジェクトの周りをゆっくり移動して、すべての側面をキャプチャしてください。</target>
+        <target state="translated">被写体の周りをゆっくり移動して、すべての側面をキャプチャしてください。</target>
         <note>Caption of the How to Capture page in the object Capture Help screen.</note>
       </trans-unit>
       <trans-unit id="Move slowly around your object. (Object Capture, Orbit, Tutorial)" xml:space="preserve">
         <source>Move slowly around your object.</source>
-        <target state="translated">オブジェクトの周りをゆっくりと移動してください。</target>
+        <target state="translated">被写体の周りをゆっくりと移動してください。</target>
         <note>Guided feedback message to move slowly around object to start capturing.</note>
       </trans-unit>
       <trans-unit id="Move the playhead before the last frame" xml:space="preserve">
@@ -9523,7 +9653,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Moved %lld keys|==|plural.other" xml:space="preserve">
         <source>Moved %lld keys</source>
-        <target state="translated">%lld個のキーを移動しました</target>
+        <target state="translated">%lld個のキーフレームを移動しました</target>
       </trans-unit>
       <trans-unit id="Moving scene…" xml:space="preserve">
         <source>Moving scene…</source>
@@ -9539,13 +9669,18 @@ Create an animation, then set poses over time.</source>
         <source>Multiple or unbound runtime execution scenarios cannot be combined implicitly</source>
         <target state="translated">複数の、または未バインドのランタイム実行シナリオは、暗黙的に結合できません</target>
       </trans-unit>
+      <trans-unit id="My Stencils" xml:space="preserve">
+        <source>My Stencils</source>
+        <target state="translated">マイステンシル</target>
+        <note>Stencil library section: stencils the user saved</note>
+      </trans-unit>
       <trans-unit id="Name" xml:space="preserve">
         <source>Name</source>
         <target state="translated">名前</target>
       </trans-unit>
       <trans-unit id="Name your animation, then add the first pose of your selected object." xml:space="preserve">
         <source>Name your animation, then add the first pose of your selected object.</source>
-        <target state="translated">アニメーションに名前を付け、選択したオブジェクトの最初のポーズを追加します。</target>
+        <target state="translated">アニメーションに名前を付け、選択したオブジェクトの最初のポーズを追加してください。</target>
       </trans-unit>
       <trans-unit id="Native editable glTF skin transport is not qualified" xml:space="preserve">
         <source>Native editable glTF skin transport is not qualified</source>
@@ -9650,15 +9785,20 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Next Key" xml:space="preserve">
         <source>Next Key</source>
-        <target state="translated">次のキー</target>
+        <target state="translated">次のキーフレーム</target>
       </trans-unit>
       <trans-unit id="Next Marker" xml:space="preserve">
         <source>Next Marker</source>
         <target state="translated">次のマーカー</target>
       </trans-unit>
+      <trans-unit id="Next field" xml:space="preserve">
+        <source>Next field</source>
+        <target state="translated">次のフィールド</target>
+        <note>VoiceOver label of the numeric keypad key that moves to the next field</note>
+      </trans-unit>
       <trans-unit id="Next key" xml:space="preserve">
         <source>Next key</source>
-        <target state="translated">次のキー</target>
+        <target state="translated">次のキーフレーム</target>
       </trans-unit>
       <trans-unit id="No Channel to Add" xml:space="preserve">
         <source>No Channel to Add</source>
@@ -9690,19 +9830,24 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="No earlier key" xml:space="preserve">
         <source>No earlier key</source>
-        <target state="translated">前のキーがありません</target>
+        <target state="translated">前のキーフレームがありません</target>
+      </trans-unit>
+      <trans-unit id="No images found in this ZIP file." xml:space="preserve">
+        <source>No images found in this ZIP file.</source>
+        <target state="translated">このZIPファイルに画像が見つかりません。</target>
+        <note>Sprite slices viewer: the ZIP archive has no images</note>
       </trans-unit>
       <trans-unit id="No keys at the playhead to copy" xml:space="preserve">
         <source>No keys at the playhead to copy</source>
-        <target state="translated">再生ヘッドの位置にコピーできるキーがありません</target>
+        <target state="translated">再生ヘッドの位置にコピーできるキーフレームがありません</target>
       </trans-unit>
       <trans-unit id="No keys yet" xml:space="preserve">
         <source>No keys yet</source>
-        <target state="translated">キーはまだありません</target>
+        <target state="translated">キーフレームはまだありません</target>
       </trans-unit>
       <trans-unit id="No later key" xml:space="preserve">
         <source>No later key</source>
-        <target state="translated">次のキーがありません</target>
+        <target state="translated">次のキーフレームがありません</target>
       </trans-unit>
       <trans-unit id="No matching projects" xml:space="preserve">
         <source>No matching projects</source>
@@ -9783,7 +9928,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Not keyed at this frame" xml:space="preserve">
         <source>Not keyed at this frame</source>
-        <target state="translated">このフレームにはキーがありません</target>
+        <target state="translated">このフレームにはキーフレームがありません</target>
       </trans-unit>
       <trans-unit id="Not permitted to record audio" xml:space="preserve">
         <source>Not permitted to record audio</source>
@@ -9860,13 +10005,13 @@ Create an animation, then set poses over time.</source>
         <source>On</source>
         <target state="translated">オン</target>
       </trans-unit>
-      <trans-unit id="On, %lld selected" xml:space="preserve">
+      <trans-unit id="On, %lld selected|==|plural.other" xml:space="preserve">
         <source>On, %lld selected</source>
         <target state="translated">オン、%lld個選択済み</target>
       </trans-unit>
       <trans-unit id="One or more destination frames are already occupied." xml:space="preserve">
         <source>One or more destination frames are already occupied.</source>
-        <target state="translated">移動先にすでにキーのあるフレームが含まれています。</target>
+        <target state="translated">移動先にすでにキーフレームのあるフレームが含まれています。</target>
       </trans-unit>
       <trans-unit id="Opaque or transparent background." xml:space="preserve">
         <source>Opaque or transparent background.</source>
@@ -9874,7 +10019,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Opaque, matte objects with varied surface textures scan best. (Help, Object Capture)" xml:space="preserve">
         <source>Opaque, matte objects with varied surface textures scan best.</source>
-        <target state="translated">不透明でマットな、表面の模様に変化があるオブジェクトが最もきれいにスキャンできます。</target>
+        <target state="translated">不透明でマットな、表面の模様に変化がある被写体が最もきれいにスキャンできます。</target>
         <note>Caption for the Supported Objects page on the object Capture Help screen.</note>
       </trans-unit>
       <trans-unit id="Open" xml:space="preserve">
@@ -9910,6 +10055,11 @@ Create an animation, then set poses over time.</source>
         <source>Open Scene in Mode</source>
         <target state="translated">モードを指定してシーンを開く</target>
         <note>Title of the intent to open a scene in a specific mode.</note>
+      </trans-unit>
+      <trans-unit id="Open Voxel Max and try again." xml:space="preserve">
+        <source>Open Voxel Max and try again.</source>
+        <target state="translated">Voxel Maxを開いてから、もう一度お試しください。</target>
+        <note>Shortcuts error: the action ran before a Voxel Max window was ready</note>
       </trans-unit>
       <trans-unit id="Open a project or create a new scene. Your recent projects will appear here." xml:space="preserve">
         <source>Open a project or create a new scene. Your recent projects will appear here.</source>
@@ -10042,6 +10192,26 @@ Create an animation, then set poses over time.</source>
         <source>PICK</source>
         <target state="translated">選択</target>
       </trans-unit>
+      <trans-unit id="Paint medieval keeps, timber houses, and gatehouses" xml:space="preserve">
+        <source>Paint medieval keeps, timber houses, and gatehouses</source>
+        <target state="translated">中世の主塔、木骨造りの家、門楼をペイントします</target>
+        <note>Tooltip of the Medieval art kit brush</note>
+      </trans-unit>
+      <trans-unit id="Paint modular containers, stairs, catwalks, and supports" xml:space="preserve">
+        <source>Paint modular containers, stairs, catwalks, and supports</source>
+        <target state="translated">モジュール式のコンテナ、階段、キャットウォーク、支柱をペイントします</target>
+        <note>Tooltip of the Industrial art kit brush</note>
+      </trans-unit>
+      <trans-unit id="Paint picturesque modular buildings" xml:space="preserve">
+        <source>Paint picturesque modular buildings</source>
+        <target state="translated">趣のあるモジュール式の建物をペイントします</target>
+        <note>Tooltip of the Building art kit brush</note>
+      </trans-unit>
+      <trans-unit id="Paint with the %@ art kit" xml:space="preserve">
+        <source>Paint with the %@ art kit</source>
+        <target state="translated">%@アートキットでペイントします</target>
+        <note>Tooltip of an art kit brush: the kit's name</note>
+      </trans-unit>
       <trans-unit id="Palette Page" xml:space="preserve">
         <source>Palette Page</source>
         <target state="translated">パレットページ</target>
@@ -10065,7 +10235,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Pan/Rotate" xml:space="preserve">
         <source>Pan/Rotate</source>
-        <target state="translated">パン/回転</target>
+        <target state="translated">パン／回転</target>
         <note>Intro gestures row: pan with two fingers, rotate with one</note>
       </trans-unit>
       <trans-unit id="Pan: drag with two fingers on the trackpad, drag with the middle mouse button, or Control-drag with the right mouse button." xml:space="preserve">
@@ -10106,7 +10276,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Paste Keys" xml:space="preserve">
         <source>Paste Keys</source>
-        <target state="translated">キーをペースト</target>
+        <target state="translated">キーフレームをペースト</target>
       </trans-unit>
       <trans-unit id="Paste Name" xml:space="preserve">
         <source>Paste Name</source>
@@ -10243,6 +10413,11 @@ Create an animation, then set poses over time.</source>
         <source>Placed</source>
         <target state="translated">配置</target>
       </trans-unit>
+      <trans-unit id="Plants" xml:space="preserve">
+        <source>Plants</source>
+        <target state="translated">植物</target>
+        <note>Stencil library section</note>
+      </trans-unit>
       <trans-unit id="Play %lld Times|==|plural.other" xml:space="preserve">
         <source>Play %lld Times</source>
         <target state="translated">%lld回再生</target>
@@ -10273,7 +10448,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Play the selected keys or the whole animation" xml:space="preserve">
         <source>Play the selected keys or the whole animation</source>
-        <target state="translated">選択したキーまたはアニメーション全体を再生</target>
+        <target state="translated">選択したキーフレームまたはアニメーション全体を再生</target>
       </trans-unit>
       <trans-unit id="Playback" xml:space="preserve">
         <source>Playback</source>
@@ -10467,7 +10642,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Previous Key" xml:space="preserve">
         <source>Previous Key</source>
-        <target state="translated">前のキー</target>
+        <target state="translated">前のキーフレーム</target>
       </trans-unit>
       <trans-unit id="Previous Marker" xml:space="preserve">
         <source>Previous Marker</source>
@@ -10475,11 +10650,11 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Previous key" xml:space="preserve">
         <source>Previous key</source>
-        <target state="translated">前のキー</target>
+        <target state="translated">前のキーフレーム</target>
       </trans-unit>
       <trans-unit id="Primary key" xml:space="preserve">
         <source>Primary key</source>
-        <target state="translated">プライマリキー</target>
+        <target state="translated">プライマリキーフレーム</target>
       </trans-unit>
       <trans-unit id="Process (Object Capture, Review)" xml:space="preserve">
         <source>Process</source>
@@ -10562,7 +10737,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Queued %@" xml:space="preserve">
         <source>Queued %@</source>
-        <target state="translated">待機: %@</target>
+        <target state="translated">待機：%@</target>
         <note>Foundry generation details: how long the generation waited in the queue</note>
       </trans-unit>
       <trans-unit id="Quit Voxel Max" xml:space="preserve">
@@ -10580,7 +10755,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Ran %@" xml:space="preserve">
         <source>Ran %@</source>
-        <target state="translated">実行時間: %@</target>
+        <target state="translated">実行時間：%@</target>
         <note>Foundry generation details: how long the generation ran</note>
       </trans-unit>
       <trans-unit id="Random seed for generation." xml:space="preserve">
@@ -10670,7 +10845,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Remove %@ key at frame %@" xml:space="preserve">
         <source>Remove %@ key at frame %@</source>
-        <target state="translated">フレーム%2$@の%1$@のキーを削除</target>
+        <target state="translated">フレーム%2$@の%1$@のキーフレームを削除</target>
       </trans-unit>
       <trans-unit id="Remove Animation Tracks" xml:space="preserve">
         <source>Remove Animation Tracks</source>
@@ -11223,7 +11398,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Select All Keys" xml:space="preserve">
         <source>Select All Keys</source>
-        <target state="translated">すべてのキーを選択</target>
+        <target state="translated">すべてのキーフレームを選択</target>
       </trans-unit>
       <trans-unit id="Select Child" xml:space="preserve">
         <source>Select Child</source>
@@ -11231,7 +11406,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Select Keys" xml:space="preserve">
         <source>Select Keys</source>
-        <target state="translated">キーを選択</target>
+        <target state="translated">キーフレームを選択</target>
       </trans-unit>
       <trans-unit id="Select Model" xml:space="preserve">
         <source>Select Model</source>
@@ -11276,7 +11451,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Select next key" xml:space="preserve">
         <source>Select next key</source>
-        <target state="translated">次のキーを選択</target>
+        <target state="translated">次のキーフレームを選択</target>
       </trans-unit>
       <trans-unit id="Select next marker" xml:space="preserve">
         <source>Select next marker</source>
@@ -11292,7 +11467,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Select previous key" xml:space="preserve">
         <source>Select previous key</source>
-        <target state="translated">前のキーを選択</target>
+        <target state="translated">前のキーフレームを選択</target>
       </trans-unit>
       <trans-unit id="Select previous marker" xml:space="preserve">
         <source>Select previous marker</source>
@@ -11325,11 +11500,11 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Selected %@ keys overlap at frame %@" xml:space="preserve">
         <source>Selected %@ keys overlap at frame %@</source>
-        <target state="translated">フレーム%2$@で、選択した%1$@のキーが重なっています</target>
+        <target state="translated">フレーム%2$@で、選択した%1$@のキーフレームが重なっています</target>
       </trans-unit>
       <trans-unit id="Selected %lld keys|==|plural.other" xml:space="preserve">
         <source>Selected %lld keys</source>
-        <target state="translated">%lld個のキーを選択しました</target>
+        <target state="translated">%lld個のキーフレームを選択しました</target>
       </trans-unit>
       <trans-unit id="Selected Branch" xml:space="preserve">
         <source>Selected Branch</source>
@@ -11355,7 +11530,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Selected keys overlap at frame %lld" xml:space="preserve">
         <source>Selected keys overlap at frame %lld</source>
-        <target state="translated">フレーム%lldで選択したキーが重なっています</target>
+        <target state="translated">フレーム%lldで選択したキーフレームが重なっています</target>
       </trans-unit>
       <trans-unit id="Selected node" xml:space="preserve">
         <source>Selected node</source>
@@ -11483,7 +11658,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Shows or hides this channel's values and makes it the one the stage handles and diamond act on" xml:space="preserve">
         <source>Shows or hides this channel's values and makes it the one the stage handles and diamond act on</source>
-        <target state="translated">このチャンネルの値を表示または非表示にし、ステージハンドルとひし形のキーボタンの操作対象にします</target>
+        <target state="translated">このチャンネルの値を表示または非表示にし、ステージハンドルとひし形のキーフレームボタンの操作対象にします</target>
       </trans-unit>
       <trans-unit id="Shows the parts list" xml:space="preserve">
         <source>Shows the parts list</source>
@@ -11642,6 +11817,11 @@ Create an animation, then set poses over time.</source>
         <source>Step</source>
         <target state="translated">ステップ</target>
       </trans-unit>
+      <trans-unit id="Step %@" xml:space="preserve">
+        <source>Step %@</source>
+        <target state="translated">ステップ%@</target>
+        <note>Numeric field button: the amount each nudge changes the value</note>
+      </trans-unit>
       <trans-unit id="Steps" xml:space="preserve">
         <source>Steps</source>
         <target state="translated">ステップ</target>
@@ -11669,7 +11849,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Supported Objects (Help, Object Capture)" xml:space="preserve">
         <source>Supported Objects</source>
-        <target state="translated">対応しているオブジェクト</target>
+        <target state="translated">対応している被写体</target>
         <note>Title for the Supported Objects page on the object Capture Help screen.</note>
       </trans-unit>
       <trans-unit id="Swing" xml:space="preserve">
@@ -11678,12 +11858,12 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Tap Finish to process your object. (Review, Object Capture)" xml:space="preserve">
         <source>Tap Finish to process your object.</source>
-        <target state="translated">「完了」をタップしてオブジェクトを処理してください。</target>
+        <target state="translated">「完了」をタップしてキャプチャを処理してください。</target>
         <note>Feedback for when the person has captured the final segment and can process the object model.</note>
       </trans-unit>
       <trans-unit id="Tap keys or frame labels to add or remove keys. Drag the frame ruler to select a range across all lanes. Play loops the selected range with all transforms." xml:space="preserve">
         <source>Tap keys or frame labels to add or remove keys. Drag the frame ruler to select a range across all lanes. Play loops the selected range with all transforms.</source>
-        <target state="translated">キーまたはフレームラベルをタップしてキーを追加または削除します。フレームルーラをドラッグすると、すべてのレーンにわたって範囲を選択できます。再生すると、選択した範囲をすべてのトランスフォームでループ再生します。</target>
+        <target state="translated">キーフレームまたはフレームラベルをタップしてキーフレームを追加または削除します。フレームルーラをドラッグすると、すべてのレーンにわたって範囲を選択できます。再生すると、選択した範囲をすべてのトランスフォームでループ再生します。</target>
       </trans-unit>
       <trans-unit id="Target" xml:space="preserve">
         <source>Target</source>
@@ -11731,7 +11911,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="That frame already contains a key in this channel." xml:space="preserve">
         <source>That frame already contains a key in this channel.</source>
-        <target state="translated">このチャンネルのそのフレームにはすでにキーがあります。</target>
+        <target state="translated">このチャンネルのそのフレームにはすでにキーフレームがあります。</target>
       </trans-unit>
       <trans-unit id="The Blockbench model contains duplicate animation identifiers." xml:space="preserve">
         <source>The Blockbench model contains duplicate animation identifiers.</source>
@@ -11765,6 +11945,11 @@ Create an animation, then set poses over time.</source>
         <source>The Qubicle file has too many matrices (%u; maximum %@).</source>
         <target state="translated">Qubicleファイルのマトリックス数が上限を超えています（%u、最大：%@）。</target>
       </trans-unit>
+      <trans-unit id="The VoxEdit animation doesn’t match its rig." xml:space="preserve">
+        <source>The VoxEdit animation doesn’t match its rig.</source>
+        <target state="translated">VoxEditアニメーションがリグと一致しません。</target>
+        <note>Import error dialog: a VoxEdit animation file was made for a different rig</note>
+      </trans-unit>
       <trans-unit id="The VoxEdit file ends unexpectedly." xml:space="preserve">
         <source>The VoxEdit file ends unexpectedly.</source>
         <target state="translated">VoxEditファイルが途中で終わっています。</target>
@@ -11773,6 +11958,11 @@ Create an animation, then set poses over time.</source>
         <source>The VoxEdit file is damaged (%@).</source>
         <target state="translated">VoxEditファイルが破損しています（%@）。</target>
       </trans-unit>
+      <trans-unit id="The action couldn’t be completed." xml:space="preserve">
+        <source>The action couldn’t be completed.</source>
+        <target state="translated">操作を完了できませんでした。</target>
+        <note>Generic error message shown when an action fails for an internal reason</note>
+      </trans-unit>
       <trans-unit id="The actual glTF scene does not match its authored-native coordinate root" xml:space="preserve">
         <source>The actual glTF scene does not match its authored-native coordinate root</source>
         <target state="translated">実際のglTFシーンが作成元のルート座標に一致しません</target>
@@ -11780,6 +11970,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="The animation already ends on its first pose" xml:space="preserve">
         <source>The animation already ends on its first pose</source>
         <target state="translated">アニメーションはすでに最初のポーズで終了しています</target>
+      </trans-unit>
+      <trans-unit id="The animation data in this glTF file is damaged or incomplete." xml:space="preserve">
+        <source>The animation data in this glTF file is damaged or incomplete.</source>
+        <target state="translated">このglTFファイル内のアニメーションデータが破損しているか、不完全です。</target>
+        <note>Import error dialog: the animation data inside a glTF file failed validation</note>
       </trans-unit>
       <trans-unit id="The animation duration exceeds the movie timing range." xml:space="preserve">
         <source>The animation duration exceeds the movie timing range.</source>
@@ -11843,13 +12038,18 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="The duplicated selection needs unoccupied key times and enough timeline room." xml:space="preserve">
         <source>The duplicated selection needs unoccupied key times and enough timeline room.</source>
-        <target state="translated">複製した選択範囲には、空いているキーの時間とタイムラインの十分な余地が必要です。</target>
+        <target state="translated">複製した選択範囲には、空いているキーフレームの時間とタイムラインの十分な余地が必要です。</target>
       </trans-unit>
       <trans-unit id="The edit was saved, but its animation preview could not be restored.&#10;%@" xml:space="preserve">
         <source>The edit was saved, but its animation preview could not be restored.
 %@</source>
         <target state="translated">編集内容は保存されましたが、アニメーションのプレビューを復元できませんでした。
 %@</target>
+      </trans-unit>
+      <trans-unit id="The editable animation in this glTF file doesn’t match its playback data." xml:space="preserve">
+        <source>The editable animation in this glTF file doesn’t match its playback data.</source>
+        <target state="translated">このglTFファイル内の編集可能なアニメーションが再生データと一致しません。</target>
+        <note>Import error dialog: a glTF file’s editable animation and its playable animation disagree</note>
       </trans-unit>
       <trans-unit id="The explicitly selected glTF animation clip no longer exists" xml:space="preserve">
         <source>The explicitly selected glTF animation clip no longer exists</source>
@@ -11897,7 +12097,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="The key change could not be applied." xml:space="preserve">
         <source>The key change could not be applied.</source>
-        <target state="translated">キーの変更を適用できませんでした。</target>
+        <target state="translated">キーフレームの変更を適用できませんでした。</target>
       </trans-unit>
       <trans-unit id="The limb" xml:space="preserve">
         <source>The limb</source>
@@ -11999,19 +12199,19 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="The selected key is no longer available." xml:space="preserve">
         <source>The selected key is no longer available.</source>
-        <target state="translated">選択したキーは利用できなくなりました。</target>
+        <target state="translated">選択したキーフレームは利用できなくなりました。</target>
       </trans-unit>
       <trans-unit id="The selected keys are no longer available" xml:space="preserve">
         <source>The selected keys are no longer available</source>
-        <target state="translated">選択したキーは利用できなくなりました</target>
+        <target state="translated">選択したキーフレームは利用できなくなりました</target>
       </trans-unit>
       <trans-unit id="The selected keys cannot move there" xml:space="preserve">
         <source>The selected keys cannot move there</source>
-        <target state="translated">選択したキーをそこに移動できません</target>
+        <target state="translated">選択したキーフレームをそこに移動できません</target>
       </trans-unit>
       <trans-unit id="The selected keys do not support this interpolation or the resulting motion." xml:space="preserve">
         <source>The selected keys do not support this interpolation or the resulting motion.</source>
-        <target state="translated">選択したキーは、この補間またはその結果の動きに対応していません。</target>
+        <target state="translated">選択したキーフレームは、この補間またはその結果の動きに対応していません。</target>
       </trans-unit>
       <trans-unit id="The selected node already has every supported animation channel." xml:space="preserve">
         <source>The selected node already has every supported animation channel.</source>
@@ -12023,7 +12223,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="The selection cannot keep its spacing and place the primary key at frame %@." xml:space="preserve">
         <source>The selection cannot keep its spacing and place the primary key at frame %@.</source>
-        <target state="translated">選択したキーの間隔を保ったまま、プライマリキーをフレーム%@に配置できません。</target>
+        <target state="translated">選択したキーフレームの間隔を保ったまま、プライマリキーフレームをフレーム%@に配置できません。</target>
       </trans-unit>
       <trans-unit id="The selection cannot move by that many frames" xml:space="preserve">
         <source>The selection cannot move by that many frames</source>
@@ -12031,11 +12231,11 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="The selection changed, overlaps another key, or cannot fit in the animation." xml:space="preserve">
         <source>The selection changed, overlaps another key, or cannot fit in the animation.</source>
-        <target state="translated">選択範囲が変更されたか、別のキーと重なっているか、アニメーションに収まりません。</target>
+        <target state="translated">選択範囲が変更されたか、別のキーフレームと重なっているか、アニメーションに収まりません。</target>
       </trans-unit>
       <trans-unit id="The whole selection must fit at unoccupied key times." xml:space="preserve">
         <source>The whole selection must fit at unoccupied key times.</source>
-        <target state="translated">選択範囲全体が、キーのない時間に収まる必要があります。</target>
+        <target state="translated">選択範囲全体が、キーフレームのない時間に収まる必要があります。</target>
       </trans-unit>
       <trans-unit id="Thermal" xml:space="preserve">
         <source>Thermal</source>
@@ -12050,6 +12250,26 @@ Create an animation, then set poses over time.</source>
         <source>This Pose</source>
         <target state="translated">このポーズ</target>
       </trans-unit>
+      <trans-unit id="This VoxEdit file is damaged or incomplete." xml:space="preserve">
+        <source>This VoxEdit file is damaged or incomplete.</source>
+        <target state="translated">このVoxEditファイルは破損しているか、不完全です。</target>
+        <note>Import error dialog: a VoxEdit file has invalid or unreadable data</note>
+      </trans-unit>
+      <trans-unit id="This VoxEdit project is too large or complex to import." xml:space="preserve">
+        <source>This VoxEdit project is too large or complex to import.</source>
+        <target state="translated">このVoxEditプロジェクトは大きすぎるか複雑すぎるため、読み込めません。</target>
+        <note>Import error dialog: a VoxEdit project exceeds the size, file count, node or key limits</note>
+      </trans-unit>
+      <trans-unit id="This animation can’t be exported exactly as it plays in Voxel Max." xml:space="preserve">
+        <source>This animation can’t be exported exactly as it plays in Voxel Max.</source>
+        <target state="translated">このアニメーションは、Voxel Maxでの再生とまったく同じようには書き出せません。</target>
+        <note>Export error dialog: the exported glTF animation would not match the animation in the app</note>
+      </trans-unit>
+      <trans-unit id="This animation contains data Voxel Max can’t export." xml:space="preserve">
+        <source>This animation contains data Voxel Max can’t export.</source>
+        <target state="translated">このアニメーションには、Voxel Maxで書き出せないデータが含まれています。</target>
+        <note>Export error dialog: the animation’s editable data can’t be converted for export</note>
+      </trans-unit>
       <trans-unit id="This animation's motion path could not be evaluated with the available preview inputs." xml:space="preserve">
         <source>This animation's motion path could not be evaluated with the available preview inputs.</source>
         <target state="translated">このアニメーションのモーションパスを、利用可能なプレビュー入力で評価できませんでした。</target>
@@ -12058,13 +12278,23 @@ Create an animation, then set poses over time.</source>
         <source>This document's animations were made in a newer version of Voxel Max. They are kept as they are; update to play or edit them.</source>
         <target state="translated">この書類のアニメーションは新しいバージョンのVoxel Maxで作成されています。アニメーションはそのまま保持されます。再生や編集を行うにはVoxel Maxをアップデートしてください。</target>
       </trans-unit>
+      <trans-unit id="This glTF file is damaged or incomplete." xml:space="preserve">
+        <source>This glTF file is damaged or incomplete.</source>
+        <target state="translated">このglTFファイルは破損しているか、不完全です。</target>
+        <note>Error dialog: a glTF file’s node, skin or animation tables are malformed</note>
+      </trans-unit>
+      <trans-unit id="This glTF file’s animation controls objects in a way Voxel Max doesn’t support." xml:space="preserve">
+        <source>This glTF file’s animation controls objects in a way Voxel Max doesn’t support.</source>
+        <target state="translated">このglTFファイルのアニメーションは、Voxel Maxが対応していない方法でオブジェクトを制御しています。</target>
+        <note>Error dialog: a glTF animation writes object properties Voxel Max can’t track</note>
+      </trans-unit>
       <trans-unit id="This glTF scene requires an animation execution capability that this importer does not implement: %@." xml:space="preserve">
         <source>This glTF scene requires an animation execution capability that this importer does not implement: %@.</source>
         <target state="translated">このglTFシーンには、読み込み機能に対応していないアニメーション機能が必要です：%@。</target>
       </trans-unit>
       <trans-unit id="This limb's joints are not set, so its parts may separate when it bends. To set them, open %@'s menu in the Scene outline and choose Set Joint Pivots of Group. Keys already on the limb will then turn about the new joints." xml:space="preserve">
         <source>This limb's joints are not set, so its parts may separate when it bends. To set them, open %@'s menu in the Scene outline and choose Set Joint Pivots of Group. Keys already on the limb will then turn about the new joints.</source>
-        <target state="translated">関節が設定されていないため、曲げたときにパーツが離れることがあります。シーンのアウトラインで%@のメニューを開き、「グループの関節ピボットを設定」を選択してください。設定済みのキーは新しい関節を中心に回転します。</target>
+        <target state="translated">関節が設定されていないため、曲げたときにパーツが離れることがあります。シーンのアウトラインで%@のメニューを開き、「グループの関節ピボットを設定」を選択してください。設定済みのキーフレームは新しい関節を中心に回転します。</target>
       </trans-unit>
       <trans-unit id="This limb's joints could not be found, so its parts may separate when it bends. Set each part's pivot where it meets its parent, or try Set Joint Pivots of Group from %@'s menu in the Scene outline." xml:space="preserve">
         <source>This limb's joints could not be found, so its parts may separate when it bends. Set each part's pivot where it meets its parent, or try Set Joint Pivots of Group from %@'s menu in the Scene outline.</source>
@@ -12151,6 +12381,11 @@ Create an animation, then set poses over time.</source>
         <source>To create a model on device you need a minimum of %1$d images and a maximum of %2$d images.</source>
         <target state="translated">デバイス上でモデルを作成するには、%1$d〜%2$d枚の画像が必要です。</target>
         <note>Text to explain the photo limits in object capture.</note>
+      </trans-unit>
+      <trans-unit id="Toggle sign" xml:space="preserve">
+        <source>Toggle sign</source>
+        <target state="translated">符号を切り替え</target>
+        <note>VoiceOver label of the numeric keypad key that switches between positive and negative</note>
       </trans-unit>
       <trans-unit id="Too many materials" xml:space="preserve">
         <source>Too many materials</source>
@@ -12265,6 +12500,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="Turntable" xml:space="preserve">
         <source>Turntable</source>
         <target state="translated">ターンテーブル</target>
+      </trans-unit>
+      <trans-unit id="Turntable: %@" xml:space="preserve">
+        <source>Turntable: %@</source>
+        <target state="translated">ターンテーブル：%@</target>
+        <note>Exporter turntable button: the spin direction, or Off</note>
       </trans-unit>
       <trans-unit id="Turtle Island" xml:space="preserve">
         <source>Turtle Island</source>
@@ -12390,7 +12630,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Undo/Redo" xml:space="preserve">
         <source>Undo/Redo</source>
-        <target state="translated">取り消す/やり直す</target>
+        <target state="translated">取り消す／やり直す</target>
         <note>Intro gestures row: undo with two fingers, redo with three</note>
       </trans-unit>
       <trans-unit id="Undo: tap with two fingers. Redo: tap with three fingers." xml:space="preserve">
@@ -12488,6 +12728,11 @@ Create an animation, then set poses over time.</source>
         <target state="translated">iCloud Drive / Voxel Maxを使用</target>
         <note>The title of a button that lets the user choose to use iCloud Drive for storing scenes.</note>
       </trans-unit>
+      <trans-unit id="VCR Font" xml:space="preserve">
+        <source>VCR Font</source>
+        <target state="translated">VCRフォント</target>
+        <note>Stencil library section: letters in the VCR typeface</note>
+      </trans-unit>
       <trans-unit id="Value" xml:space="preserve">
         <source>Value</source>
         <target state="translated">値</target>
@@ -12553,6 +12798,41 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="Voxel Max Scene render style." xml:space="preserve">
         <source>Voxel Max Scene render style.</source>
         <target state="translated">Voxel Maxシーンのレンダリングスタイル。</target>
+      </trans-unit>
+      <trans-unit id="Voxel Max can’t open this type of file." xml:space="preserve">
+        <source>Voxel Max can’t open this type of file.</source>
+        <target state="translated">Voxel Maxではこの種類のファイルを開けません。</target>
+        <note>Import error dialog: the chosen file’s format isn’t one Voxel Max can import</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t access this file." xml:space="preserve">
+        <source>Voxel Max couldn’t access this file.</source>
+        <target state="translated">Voxel Maxはこのファイルにアクセスできませんでした。</target>
+        <note>Shortcuts error: a convert action received a file it can’t open</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t create the scene." xml:space="preserve">
+        <source>Voxel Max couldn’t create the scene.</source>
+        <target state="translated">Voxel Maxでシーンを作成できませんでした。</target>
+        <note>Shortcuts error: the Create Voxel Max Scene action failed to make or open the new scene</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t process this animation." xml:space="preserve">
+        <source>Voxel Max couldn’t process this animation.</source>
+        <target state="translated">Voxel Maxでこのアニメーションを処理できませんでした。</target>
+        <note>Error message shown when the animation engine rejects an animation during playback, import or export</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t read the dropped item." xml:space="preserve">
+        <source>Voxel Max couldn’t read the dropped item.</source>
+        <target state="translated">Voxel Maxでドロップされた項目を読み込めませんでした。</target>
+        <note>Import error dialog: a dragged or pasted item couldn’t be loaded as a file</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t read the objects in this glTF file." xml:space="preserve">
+        <source>Voxel Max couldn’t read the objects in this glTF file.</source>
+        <target state="translated">Voxel MaxでこのglTFファイル内のオブジェクトを読み込めませんでした。</target>
+        <note>Import error dialog: the object geometry in a glTF file can’t be read</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t run the animation in this glTF file." xml:space="preserve">
+        <source>Voxel Max couldn’t run the animation in this glTF file.</source>
+        <target state="translated">Voxel MaxでこのglTFファイル内のアニメーションを実行できませんでした。</target>
+        <note>Import error dialog: the animation program inside a glTF file failed to start or run</note>
       </trans-unit>
       <trans-unit id="Voxel Max needs access to the VoxEdit project folder." xml:space="preserve">
         <source>Voxel Max needs access to the VoxEdit project folder.</source>
@@ -12654,14 +12934,14 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="You need at least &lt;min num of images&gt; images of your object to create a model. (Review, Object Capture)" xml:space="preserve">
         <source>You need at least %d images of your object to create a model.</source>
-        <target state="translated">モデルを作成するには、オブジェクトの画像が%d枚以上必要です。</target>
+        <target state="translated">モデルを作成するには、被写体の画像が%d枚以上必要です。</target>
         <note>Feedback for when user has less than the minimum images required.</note>
       </trans-unit>
       <trans-unit id="Your object may have single color surfaces or be too reflective to add more segments. Tap Continue to capture more detail&#10;without flipping, or Flip Object Anyway. (Review, Object Capture)" xml:space="preserve">
         <source>Your object may have single color surfaces or be too reflective to add more segments. Tap Continue to capture more
 detail without flipping, or Flip Object Anyway.</source>
-        <target state="translated">オブジェクトの表面が単色であるか反射が強すぎるため、セグメントを追加できない可能性があります。
-裏返さずに細部をさらにキャプチャするには「続ける」を、裏返す場合は「それでもオブジェクトを裏返す」をタップしてください。</target>
+        <target state="translated">被写体の表面が単色であるか反射が強すぎるため、セグメントを追加できない可能性があります。
+裏返さずに細部をさらにキャプチャするには「続ける」を、裏返す場合は「それでも被写体を裏返す」をタップしてください。</target>
         <note>Feedback that this object is likely to fail if flipped.</note>
       </trans-unit>
       <trans-unit id="Your scene folder is unavailable. Choose a scene folder in the Gallery, then try again." xml:space="preserve">
@@ -12746,6 +13026,11 @@ detail without flipping, or Flip Object Anyway.</source>
         <source>color format</source>
         <target state="translated">カラー形式</target>
         <note>Qubicle file header field</note>
+      </trans-unit>
+      <trans-unit id="copy" xml:space="preserve">
+        <source>copy</source>
+        <target state="translated">コピー</target>
+        <note>Word added after a document's name when it is duplicated, as in “Castle copy” and “Castle copy 2”</note>
       </trans-unit>
       <trans-unit id="degrees" xml:space="preserve">
         <source>degrees</source>
@@ -12974,7 +13259,7 @@ detail without flipping, or Flip Object Anyway.</source>
       </trans-unit>
       <trans-unit id="no keys yet" xml:space="preserve">
         <source>no keys yet</source>
-        <target state="translated">キーはまだありません</target>
+        <target state="translated">キーフレームはまだありません</target>
       </trans-unit>
       <trans-unit id="no voxels found" xml:space="preserve">
         <source>no voxels found</source>
@@ -13096,6 +13381,11 @@ detail without flipping, or Flip Object Anyway.</source>
         <source>z-axis orientation</source>
         <target state="translated">Z軸の向き</target>
         <note>Qubicle file header field</note>
+      </trans-unit>
+      <trans-unit id="“%@” isn’t in the ZIP file." xml:space="preserve">
+        <source>“%@” isn’t in the ZIP file.</source>
+        <target state="translated">「%@」はZIPファイルに含まれていません。</target>
+        <note>Sprite slices viewer: an image the sheet lists is missing from the archive</note>
       </trans-unit>
       <trans-unit id="↻ %@–%@f" xml:space="preserve">
         <source>↻ %@–%@f</source>
@@ -13558,11 +13848,11 @@ detail without flipping, or Flip Object Anyway.</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.PreviousKey" xml:space="preserve">
         <source>Jump to the previous visible key.</source>
-        <target state="translated">表示されている前のキーに移動します。</target>
+        <target state="translated">表示されている前のキーフレームに移動します。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.NextKey" xml:space="preserve">
         <source>Jump to the next visible key.</source>
-        <target state="translated">表示されている次のキーに移動します。</target>
+        <target state="translated">表示されている次のキーフレームに移動します。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.GoToFrame" xml:space="preserve">
         <source>Enter an exact animation frame.</source>
@@ -13598,27 +13888,27 @@ detail without flipping, or Flip Object Anyway.</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.FrameSelected" xml:space="preserve">
         <source>Fit the selected keys in the timeline.</source>
-        <target state="translated">選択したキーをタイムラインに収めます。</target>
+        <target state="translated">選択したキーフレームをタイムラインに収めます。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.SelectAll" xml:space="preserve">
         <source>Select all visible animation keys.</source>
-        <target state="translated">表示されているすべてのアニメーションキーを選択します。</target>
+        <target state="translated">表示されているすべてのキーフレームを選択します。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.Copy" xml:space="preserve">
         <source>Copy the selected animation keys.</source>
-        <target state="translated">選択したアニメーションキーをコピーします。</target>
+        <target state="translated">選択したキーフレームをコピーします。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.Cut" xml:space="preserve">
         <source>Copy and remove the selected animation keys.</source>
-        <target state="translated">選択したアニメーションキーをコピーして削除します。</target>
+        <target state="translated">選択したキーフレームをコピーして削除します。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.Paste" xml:space="preserve">
         <source>Paste copied animation keys at the playhead.</source>
-        <target state="translated">コピーしたアニメーションキーを再生ヘッドの位置にペーストします。</target>
+        <target state="translated">コピーしたキーフレームを再生ヘッドの位置にペーストします。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.MoveToFrame" xml:space="preserve">
         <source>Move the selected keys together to an exact frame.</source>
-        <target state="translated">選択したキーをまとめて指定したフレームに移動します。</target>
+        <target state="translated">選択したキーフレームをまとめて指定したフレームに移動します。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.Retime" xml:space="preserve">
         <source>Change the selected motion span without changing its first frame.</source>
@@ -13626,23 +13916,23 @@ detail without flipping, or Flip Object Anyway.</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.EasingCurve" xml:space="preserve">
         <source>Edit the timing from the selected key to the next key on its channel.</source>
-        <target state="translated">選択したキーから同じチャンネルの次のキーまでのタイミングを編集します。</target>
+        <target state="translated">選択したキーフレームから同じチャンネルの次のキーフレームまでのタイミングを編集します。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.NudgeEarlier" xml:space="preserve">
         <source>Move the selected keys earlier by one frame.</source>
-        <target state="translated">選択したキーを1フレーム前に移動します。</target>
+        <target state="translated">選択したキーフレームを1フレーム前に移動します。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.NudgeLater" xml:space="preserve">
         <source>Move the selected keys later by one frame.</source>
-        <target state="translated">選択したキーを1フレーム後ろに移動します。</target>
+        <target state="translated">選択したキーフレームを1フレーム後ろに移動します。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.NudgeEarlierTen" xml:space="preserve">
         <source>Move the selected keys earlier by ten frames.</source>
-        <target state="translated">選択したキーを10フレーム前に移動します。</target>
+        <target state="translated">選択したキーフレームを10フレーム前に移動します。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.NudgeLaterTen" xml:space="preserve">
         <source>Move the selected keys later by ten frames.</source>
-        <target state="translated">選択したキーを10フレーム後ろに移動します。</target>
+        <target state="translated">選択したキーフレームを10フレーム後ろに移動します。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.Duplicate" xml:space="preserve">
         <source>Copy the selected motion immediately after itself, keeping the clipboard unchanged.</source>
@@ -13650,7 +13940,7 @@ detail without flipping, or Flip Object Anyway.</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.Delete" xml:space="preserve">
         <source>Remove the selected animation keys or marker.</source>
-        <target state="translated">選択したアニメーションキーまたはマーカーを削除します。</target>
+        <target state="translated">選択したキーフレームまたはマーカーを削除します。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.Cancel" xml:space="preserve">
         <source>Cancel the current timeline interaction or selection mode.</source>
@@ -13670,7 +13960,7 @@ detail without flipping, or Flip Object Anyway.</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.Cut" xml:space="preserve">
         <source>Cut Selected Keys</source>
-        <target state="translated">選択したキーをカット</target>
+        <target state="translated">選択したキーフレームをカット</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.PlayPause" xml:space="preserve">
         <source>Play or Pause Animation</source>
@@ -13694,11 +13984,11 @@ detail without flipping, or Flip Object Anyway.</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.PreviousKey" xml:space="preserve">
         <source>Previous Key</source>
-        <target state="translated">前のキー</target>
+        <target state="translated">前のキーフレーム</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.NextKey" xml:space="preserve">
         <source>Next Key</source>
-        <target state="translated">次のキー</target>
+        <target state="translated">次のキーフレーム</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.GoToFrame" xml:space="preserve">
         <source>Go to Animation Frame</source>
@@ -13734,27 +14024,27 @@ detail without flipping, or Flip Object Anyway.</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.FrameSelected" xml:space="preserve">
         <source>Frame Selected Keys</source>
-        <target state="translated">選択したキーを画面に収める</target>
+        <target state="translated">選択したキーフレームを画面に収める</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.SelectAll" xml:space="preserve">
         <source>Select All Keys</source>
-        <target state="translated">すべてのキーを選択</target>
+        <target state="translated">すべてのキーフレームを選択</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.Copy" xml:space="preserve">
         <source>Copy Selected Keys</source>
-        <target state="translated">選択したキーをコピー</target>
+        <target state="translated">選択したキーフレームをコピー</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.Paste" xml:space="preserve">
         <source>Paste Keys at Playhead</source>
-        <target state="translated">再生ヘッドの位置にキーをペースト</target>
+        <target state="translated">再生ヘッドの位置にキーフレームをペースト</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.MoveToFrame" xml:space="preserve">
         <source>Move Selected Keys to Frame</source>
-        <target state="translated">選択したキーを指定フレームに移動</target>
+        <target state="translated">選択したキーフレームを指定フレームに移動</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.Retime" xml:space="preserve">
         <source>Change Timing of Selected Keys</source>
-        <target state="translated">選択したキーのタイミングを変更</target>
+        <target state="translated">選択したキーフレームのタイミングを変更</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.EasingCurve" xml:space="preserve">
         <source>Easing Curve…</source>
@@ -13782,7 +14072,7 @@ detail without flipping, or Flip Object Anyway.</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.Delete" xml:space="preserve">
         <source>Delete Selected Keys</source>
-        <target state="translated">選択したキーを削除</target>
+        <target state="translated">選択したキーフレームを削除</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.Cancel" xml:space="preserve">
         <source>Cancel Timeline Action</source>
@@ -13972,7 +14262,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="Foundry.Timeout.Download" xml:space="preserve">
         <source>Downloading the model stalled for %1$@. Request ID: %2$@. Retry to download it again.</source>
-        <target state="translated">モデルのダウンロードが%1$@止まっています。リクエストID：%2$@。再試行して、もう一度ダウンロードしてください。</target>
+        <target state="translated">モデルのダウンロードが%1$@間停止しています。リクエストID：%2$@。再試行して、もう一度ダウンロードしてください。</target>
       </trans-unit>
       <trans-unit id="Foundry.Timeout.Submit" xml:space="preserve">
         <source>Sending the image to Foundry got no answer within %1$@. Request ID: %2$@. Retry to send it again.</source>
@@ -14728,7 +15018,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXComposeType.Select.Color.None" xml:space="preserve">
         <source>Deselect All - Color</source>
-        <target state="translated">すべてを選択解除 - カラー</target>
+        <target state="translated">すべての選択を解除 - カラー</target>
       </trans-unit>
       <trans-unit id="VXComposeType.Select.Contract" xml:space="preserve">
         <source>Select - Contract</source>
@@ -14768,7 +15058,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXComposeType.Select.Volume.None" xml:space="preserve">
         <source>Deselect All</source>
-        <target state="translated">すべてを選択解除</target>
+        <target state="translated">すべての選択を解除</target>
       </trans-unit>
       <trans-unit id="VXComposeType.ToolTip.Adjust.CloneTranslate" xml:space="preserve">
         <source>💡Clones all control points and moves their position on any axis by dragging on a nearby plane or using the gizmo.</source>
@@ -15025,7 +15315,7 @@ These files could not be recovered: %@</source>
       <trans-unit id="VXComposeType.ToolTip.Select.Color.None" xml:space="preserve">
         <source>💡Deselects only the voxels having the current palette color.
 💡The first tapped voxel's material will be added to the recent material list.</source>
-        <target state="translated">💡現在のパレットと同じカラーのボクセルだけを選択解除します。
+        <target state="translated">💡現在のパレットと同じカラーのボクセルだけの選択を解除します。
 💡最初にタップしたボクセルのマテリアルが最近使った一覧に追加されます。</target>
       </trans-unit>
       <trans-unit id="VXComposeType.ToolTip.Select.Volume.All.Object" xml:space="preserve">
@@ -15556,7 +15846,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXObjectToolMenu.Select.None" xml:space="preserve">
         <source>Deselect All</source>
-        <target state="translated">すべてを選択解除</target>
+        <target state="translated">すべての選択を解除</target>
       </trans-unit>
       <trans-unit id="VXOutlineType.Button" xml:space="preserve">
         <source>Outline</source>
@@ -15720,7 +16010,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXRenderStyle.ToolTip.Isometric" xml:space="preserve">
         <source>💡Classic pixel art style with orthographic projection and sharp cubic edges.</source>
-        <target state="translated">💡正投影とシャープな立方体のエッジによる、クラシックなピクセルアートスタイルです。</target>
+        <target state="translated">💡平行投影とシャープな立方体のエッジによる、クラシックなピクセルアートスタイルです。</target>
       </trans-unit>
       <trans-unit id="VXRenderStyle.ToolTip.MarchingCubes" xml:space="preserve">
         <source>💡Generates mesh surfaces from voxels with angular, geometric appearance.</source>
@@ -16180,35 +16470,35 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXShareFormat.DAE" xml:space="preserve">
         <source>Share 3D - Collada DAE</source>
-        <target state="translated">3Dで共有 - Collada DAE</target>
+        <target state="translated">3D形式で共有 - Collada DAE</target>
       </trans-unit>
       <trans-unit id="VXShareFormat.FBX" xml:space="preserve">
         <source>Share 3D - Autodesk FBX</source>
-        <target state="translated">3Dで共有 - Autodesk FBX</target>
+        <target state="translated">3D形式で共有 - Autodesk FBX</target>
       </trans-unit>
       <trans-unit id="VXShareFormat.GIF" xml:space="preserve">
         <source>Share 2D - Animation GIF</source>
-        <target state="translated">2Dで共有 - GIFアニメーション</target>
+        <target state="translated">2D形式で共有 - GIFアニメーション</target>
       </trans-unit>
       <trans-unit id="VXShareFormat.GLTF" xml:space="preserve">
         <source>Share 3D - Khronos GLTF</source>
-        <target state="translated">3Dで共有 - Khronos GLTF</target>
+        <target state="translated">3D形式で共有 - Khronos GLTF</target>
       </trans-unit>
       <trans-unit id="VXShareFormat.HEIC" xml:space="preserve">
         <source>Share 2D - Image HEIC</source>
-        <target state="translated">2Dで共有 - HEIC画像</target>
+        <target state="translated">2D形式で共有 - HEIC画像</target>
       </trans-unit>
       <trans-unit id="VXShareFormat.MOV" xml:space="preserve">
         <source>Share 2D - Animation MOV</source>
-        <target state="translated">2Dで共有 - MOVアニメーション</target>
+        <target state="translated">2D形式で共有 - MOVアニメーション</target>
       </trans-unit>
       <trans-unit id="VXShareFormat.MP4" xml:space="preserve">
         <source>Share 2D - Animation MP4</source>
-        <target state="translated">2Dで共有 - MP4アニメーション</target>
+        <target state="translated">2D形式で共有 - MP4アニメーション</target>
       </trans-unit>
       <trans-unit id="VXShareFormat.OBJ" xml:space="preserve">
         <source>Share 3D - WaveFront OBJ</source>
-        <target state="translated">3Dで共有 - WaveFront OBJ</target>
+        <target state="translated">3D形式で共有 - WaveFront OBJ</target>
       </trans-unit>
       <trans-unit id="VXShareFormat.Palette.ACO" xml:space="preserve">
         <source>Share Palette - Adobe Photoshop ACO</source>
@@ -16228,39 +16518,39 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXShareFormat.PNG" xml:space="preserve">
         <source>Share 2D - Image PNG</source>
-        <target state="translated">2Dで共有 - PNG画像</target>
+        <target state="translated">2D形式で共有 - PNG画像</target>
       </trans-unit>
       <trans-unit id="VXShareFormat.QB" xml:space="preserve">
         <source>Share Voxel - Qubicle QB</source>
-        <target state="translated">ボクセルで共有 - Qubicle QB</target>
+        <target state="translated">ボクセル形式で共有 - Qubicle QB</target>
       </trans-unit>
       <trans-unit id="VXShareFormat.SCN" xml:space="preserve">
         <source>Share 3D - SceneKit SCNZ</source>
-        <target state="translated">3Dで共有 - SceneKit SCNZ</target>
+        <target state="translated">3D形式で共有 - SceneKit SCNZ</target>
       </trans-unit>
       <trans-unit id="VXShareFormat.Slices.PNG" xml:space="preserve">
         <source>Share 2D - Slices PNG</source>
-        <target state="translated">2Dで共有 - PNGスライス</target>
+        <target state="translated">2D形式で共有 - PNGスライス</target>
       </trans-unit>
       <trans-unit id="VXShareFormat.STL" xml:space="preserve">
         <source>Share 3D - Stereolithography STL</source>
-        <target state="translated">3Dで共有 - ステレオリソグラフィSTL</target>
+        <target state="translated">3D形式で共有 - ステレオリソグラフィSTL</target>
       </trans-unit>
       <trans-unit id="VXShareFormat.USDZ" xml:space="preserve">
         <source>Share 3D - Pixar USDZ</source>
-        <target state="translated">3Dで共有 - Pixar USDZ</target>
+        <target state="translated">3D形式で共有 - Pixar USDZ</target>
       </trans-unit>
       <trans-unit id="VXShareFormat.VOX" xml:space="preserve">
         <source>Share Voxel - MagicaVoxel VOX</source>
-        <target state="translated">ボクセルで共有 - MagicaVoxel VOX</target>
+        <target state="translated">ボクセル形式で共有 - MagicaVoxel VOX</target>
       </trans-unit>
       <trans-unit id="VXShareFormat.VoxelMax" xml:space="preserve">
         <source>Share Voxel - Voxel Max VMAX</source>
-        <target state="translated">ボクセルで共有 - Voxel Max VMAX</target>
+        <target state="translated">ボクセル形式で共有 - Voxel Max VMAX</target>
       </trans-unit>
       <trans-unit id="VXShareFormat.VoxelMaxAssetPack" xml:space="preserve">
         <source>Share Voxel - Asset Pack VMAX</source>
-        <target state="translated">ボクセルで共有 - VMAXアセットパック</target>
+        <target state="translated">ボクセル形式で共有 - VMAXアセットパック</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Adjust.ControlSeeds.All" xml:space="preserve">
         <source>All Control Points</source>
@@ -16344,7 +16634,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Asset.DeselectAll" xml:space="preserve">
         <source>Deselect All</source>
-        <target state="translated">選択を解除</target>
+        <target state="translated">すべての選択を解除</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Asset.Detach.Items" xml:space="preserve">
         <source>Detach %@</source>
@@ -16664,11 +16954,11 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Brush.Size.Decrease" xml:space="preserve">
         <source>Decrease Brush Size</source>
-        <target state="translated">ブラシサイズを小さくする</target>
+        <target state="translated">ブラシサイズを縮小</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Brush.Size.Increase" xml:space="preserve">
         <source>Increase Brush Size</source>
-        <target state="translated">ブラシサイズを大きくする</target>
+        <target state="translated">ブラシサイズを拡大</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Brush.Spheric" xml:space="preserve">
         <source>Spheric Brush - %@</source>
@@ -16740,11 +17030,11 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Button.Brush.Size.Decrease" xml:space="preserve">
         <source>Decrease Brush Size</source>
-        <target state="translated">ブラシサイズを小さくする</target>
+        <target state="translated">ブラシサイズを縮小</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Button.Brush.Size.Increase" xml:space="preserve">
         <source>Increase Brush Size</source>
-        <target state="translated">ブラシサイズを大きくする</target>
+        <target state="translated">ブラシサイズを拡大</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Button.Brush.Spheric" xml:space="preserve">
         <source>Spheric</source>
@@ -17352,7 +17642,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Menu.Title.Present" xml:space="preserve">
         <source>Present</source>
-        <target state="translated">プレゼンター</target>
+        <target state="translated">プレゼンテーション</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Menu.Title.Presenter.Helpers" xml:space="preserve">
         <source>Visible Helpers</source>
@@ -17404,7 +17694,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Menu.Title.RendererSettings.GrainIntensity" xml:space="preserve">
         <source>Grain Intensity</source>
-        <target state="translated">粒子の強度</target>
+        <target state="translated">グレインの強度</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Menu.Title.RendererSettings.LightIntensity" xml:space="preserve">
         <source>Light Intensity</source>
@@ -18008,7 +18298,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Scene.DeselectAll" xml:space="preserve">
         <source>Deselect All</source>
-        <target state="translated">すべてを選択解除</target>
+        <target state="translated">すべての選択を解除</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Scene.Duplicate" xml:space="preserve">
         <source>Duplicate</source>

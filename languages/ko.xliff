@@ -309,6 +309,21 @@
         <source>%@ resource %@ needs packaged data before playback.</source>
         <target state="translated">%1$@ 리소스 %2$@에는 재생 전에 패키지 데이터가 필요합니다.</target>
       </trans-unit>
+      <trans-unit id="%@ s" xml:space="preserve">
+        <source>%@ s</source>
+        <target state="translated">%@초</target>
+        <note>Keyframe subtitle: the key's time in seconds, with the short unit for seconds</note>
+      </trans-unit>
+      <trans-unit id="%@ s · %lld frames · %@ fps|==|plural.other" xml:space="preserve">
+        <source>%@ s · %lld frames · %@ fps</source>
+        <target state="translated">%@초 · %lld프레임 · %@ fps</target>
+        <note>Exporter summary: the movie length in seconds, its frame count and its average frame rate</note>
+      </trans-unit>
+      <trans-unit id="%@ seconds · %lld tracks|==|plural.other" xml:space="preserve">
+        <source>%@ seconds · %lld tracks</source>
+        <target state="translated">%@초 · %lld개 트랙</target>
+        <note>Animation Settings note: the animation's length in seconds and how many tracks it has</note>
+      </trans-unit>
       <trans-unit id="%@ value" xml:space="preserve">
         <source>%@ value</source>
         <target state="translated">%@ 값</target>
@@ -317,6 +332,11 @@
       <trans-unit id="%@ · %@" xml:space="preserve">
         <source>%@ · %@</source>
         <target state="translated">%@ · %@</target>
+      </trans-unit>
+      <trans-unit id="%@ · %@ seconds · %lld tracks|==|plural.other" xml:space="preserve">
+        <source>%@ · %@ seconds · %lld tracks</source>
+        <target state="translated">%@ · %@초 · %lld개 트랙</target>
+        <note>Rename Animation subtitle: the animation's name, its length in seconds and how many tracks it has</note>
       </trans-unit>
       <trans-unit id="%@ · %@ · Current F%@" xml:space="preserve">
         <source>%@ · %@ · Current F%@</source>
@@ -327,8 +347,8 @@
         <target state="translated">%1$@ · %2$@ · 범위 0–%3$lld · %4$@ fps</target>
       </trans-unit>
       <trans-unit id="%@ · %lld keys · Primary %@ · Spacing preserved · Range 0–%lld" xml:space="preserve">
-        <source>%@ · %lld keys · Primary %@ · Spacing preserved · Range 0–%lld</source>
-        <target state="translated">%1$@ · %2$lld개 키 프레임 · 기준 %3$@ · 간격 유지 · 범위 0–%4$lld</target>
+        <source>%1$@ · %#@keys@ · Primary %3$@ · Spacing preserved · Range 0–%4$lld</source>
+        <target state="translated">%1$@ · %#@keys@ · 기준 %3$@ · 간격 유지 · 범위 0–%4$lld</target>
       </trans-unit>
       <trans-unit id="%@ · Current F%lld · %@ fps. Frames after %lld extend the animation." xml:space="preserve">
         <source>%@ · Current F%lld · %@ fps. Frames after %lld extend the animation.</source>
@@ -380,7 +400,7 @@
         <source>%@%@ · IK</source>
         <target state="translated">%@%@ · IK</target>
       </trans-unit>
-      <trans-unit id="%@%lld animations" xml:space="preserve">
+      <trans-unit id="%@%lld animations|==|plural.other" xml:space="preserve">
         <source>%@%lld animations</source>
         <target state="translated">%1$@%2$lld개 애니메이션</target>
       </trans-unit>
@@ -500,7 +520,7 @@
         <source>%lld keys selected</source>
         <target state="translated">%lld개 키 프레임 선택됨</target>
       </trans-unit>
-      <trans-unit id="%lld keys · First key stays at frame %@" xml:space="preserve">
+      <trans-unit id="%lld keys · First key stays at frame %@|==|plural.other" xml:space="preserve">
         <source>%lld keys · First key stays at frame %@</source>
         <target state="translated">%1$lld개 키 프레임 · 첫 키 프레임은 프레임 %2$@에 유지됨</target>
       </trans-unit>
@@ -554,6 +574,11 @@
         <source>512</source>
         <target state="translated">512</target>
       </trans-unit>
+      <trans-unit id="8Bit Font" xml:space="preserve">
+        <source>8Bit Font</source>
+        <target state="translated">8Bit 서체</target>
+        <note>Stencil library section: letters in an 8-bit typeface</note>
+      </trans-unit>
       <trans-unit id="A %@ key has no valid UUID." xml:space="preserve">
         <source>A %@ key has no valid UUID.</source>
         <target state="translated">%@ 키 프레임에 유효한 UUID가 없습니다.</target>
@@ -561,6 +586,11 @@
       <trans-unit id="A composed glTF node pose is not a TRS transform" xml:space="preserve">
         <source>A composed glTF node pose is not a TRS transform</source>
         <target state="translated">합성된 glTF 노드 포즈가 TRS 변환이 아닙니다</target>
+      </trans-unit>
+      <trans-unit id="A file this project needs is missing." xml:space="preserve">
+        <source>A file this project needs is missing.</source>
+        <target state="translated">이 프로젝트에 필요한 파일이 없습니다.</target>
+        <note>Error message shown when a file that the open project depends on can’t be found</note>
       </trans-unit>
       <trans-unit id="A glTF core node cannot mix matrix and TRS" xml:space="preserve">
         <source>A glTF core node cannot mix matrix and TRS</source>
@@ -581,6 +611,11 @@
       <trans-unit id="A nonempty native export cannot omit its physical root hierarchy" xml:space="preserve">
         <source>A nonempty native export cannot omit its physical root hierarchy</source>
         <target state="translated">비어 있지 않은 네이티브 내보내기에서는 물리적 루트 계층 구조를 생략할 수 없습니다</target>
+      </trans-unit>
+      <trans-unit id="A part of Voxel Max needed to play this animation is missing. Reinstall Voxel Max and try again." xml:space="preserve">
+        <source>A part of Voxel Max needed to play this animation is missing. Reinstall Voxel Max and try again.</source>
+        <target state="translated">이 애니메이션을 재생하는 데 필요한 Voxel Max 구성 요소가 없습니다. Voxel Max를 다시 설치한 다음 다시 시도하십시오.</target>
+        <note>Import error dialog: a bundled animation runtime file is missing from the app</note>
       </trans-unit>
       <trans-unit id="A present glTF core transform cannot be null" xml:space="preserve">
         <source>A present glTF core transform cannot be null</source>
@@ -707,11 +742,16 @@
       </trans-unit>
       <trans-unit id="Add Position, Rotation or Scale keys" xml:space="preserve">
         <source>Add Position, Rotation or Scale keys</source>
-        <target state="translated">위치, 회전 또는 크기 키 프레임 추가</target>
+        <target state="translated">위치, 회전 또는 배율 키 프레임 추가</target>
       </trans-unit>
       <trans-unit id="Add a starting pose for %@." xml:space="preserve">
         <source>Add a starting pose for %@.</source>
         <target state="translated">%@의 시작 포즈를 추가하십시오.</target>
+      </trans-unit>
+      <trans-unit id="Add an image to generate a model from." xml:space="preserve">
+        <source>Add an image to generate a model from.</source>
+        <target state="translated">모델을 생성할 이미지를 추가하십시오.</target>
+        <note>Shortcuts error: the generate model action ran without an input image</note>
       </trans-unit>
       <trans-unit id="Add to Selection" xml:space="preserve">
         <source>Add to Selection</source>
@@ -823,6 +863,11 @@
       <trans-unit id="An unkeyed matrix node has a competing transform writer" xml:space="preserve">
         <source>An unkeyed matrix node has a competing transform writer</source>
         <target state="translated">키 프레임이 없는 행렬 노드에 충돌하는 변환 쓰기가 있습니다</target>
+      </trans-unit>
+      <trans-unit id="Animals" xml:space="preserve">
+        <source>Animals</source>
+        <target state="translated">동물</target>
+        <note>Stencil library section</note>
       </trans-unit>
       <trans-unit id="Animate" xml:space="preserve">
         <source>Animate</source>
@@ -1063,6 +1108,11 @@
         <source>Assimp could not write the export</source>
         <target state="translated">Assimp에서 내보내기를 쓸 수 없습니다</target>
       </trans-unit>
+      <trans-unit id="Authored %@ s · keys extend playback to %@ s" xml:space="preserve">
+        <source>Authored %@ s · keys extend playback to %@ s</source>
+        <target state="translated">작성된 길이 %@초 · 키 프레임으로 재생이 %@초까지 연장됨</target>
+        <note>Animation Settings note: the authored length in seconds, and the longer length that keys beyond it make the animation play</note>
+      </trans-unit>
       <trans-unit id="Authored Duration (seconds)" xml:space="preserve">
         <source>Authored Duration (seconds)</source>
         <target state="translated">작성된 길이(초)</target>
@@ -1121,6 +1171,11 @@
         <target state="translated">크기가 3인치에서 6피트 사이</target>
         <note>First set of tips for the Supported Objects page in the object Capture Help screen.</note>
       </trans-unit>
+      <trans-unit id="Birds" xml:space="preserve">
+        <source>Birds</source>
+        <target state="translated">새</target>
+        <note>Stencil library section</note>
+      </trans-unit>
       <trans-unit id="Black" xml:space="preserve">
         <source>Black</source>
         <target state="translated">검은색</target>
@@ -1169,6 +1224,11 @@
         <source>Building</source>
         <target state="translated">건물</target>
         <note>Art kit brush name</note>
+      </trans-unit>
+      <trans-unit id="Buildings" xml:space="preserve">
+        <source>Buildings</source>
+        <target state="translated">건물</target>
+        <note>Stencil library section</note>
       </trans-unit>
       <trans-unit id="BundledName.Aerial" xml:space="preserve">
         <source>Aerial</source>
@@ -6749,6 +6809,16 @@
         <source>Bézier</source>
         <target state="translated">베지어</target>
       </trans-unit>
+      <trans-unit id="CCW" xml:space="preserve">
+        <source>CCW</source>
+        <target state="translated">반시계 방향</target>
+        <note>Exporter turntable direction, short for counterclockwise</note>
+      </trans-unit>
+      <trans-unit id="CW" xml:space="preserve">
+        <source>CW</source>
+        <target state="translated">시계 방향</target>
+        <note>Exporter turntable direction, short for clockwise</note>
+      </trans-unit>
       <trans-unit id="Calculating… (Estimated time, Object Capture)" xml:space="preserve">
         <source>Calculating…</source>
         <target state="translated">계산 중…</target>
@@ -7110,6 +7180,11 @@ Select it in the scene or the Asset Manager.</source>
         <source>Clear Text</source>
         <target state="translated">텍스트 지우기</target>
       </trans-unit>
+      <trans-unit id="Clear value" xml:space="preserve">
+        <source>Clear value</source>
+        <target state="translated">값 지우기</target>
+        <note>VoiceOver label of the numeric keypad key that clears the field</note>
+      </trans-unit>
       <trans-unit id="Clip Keys" xml:space="preserve">
         <source>Clip Keys</source>
         <target state="translated">클립 키 프레임</target>
@@ -7307,7 +7382,7 @@ Select it in the scene or the Asset Manager.</source>
         <target state="translated">복사</target>
         <note>Option to copy to pasteboard</note>
       </trans-unit>
-      <trans-unit id="Copy %lld Keys" xml:space="preserve">
+      <trans-unit id="Copy %lld Keys|==|plural.other" xml:space="preserve">
         <source>Copy %lld Keys</source>
         <target state="translated">%lld개 키 프레임 복사</target>
       </trans-unit>
@@ -7342,6 +7417,16 @@ Select it in the scene or the Asset Manager.</source>
       <trans-unit id="Could not preserve the OBJ mesh groups" xml:space="preserve">
         <source>Could not preserve the OBJ mesh groups</source>
         <target state="translated">OBJ 메쉬 그룹을 유지할 수 없습니다</target>
+      </trans-unit>
+      <trans-unit id="Couldn’t open the ZIP file: %@" xml:space="preserve">
+        <source>Couldn’t open the ZIP file: %@</source>
+        <target state="translated">ZIP 파일을 열 수 없습니다: %@</target>
+        <note>Sprite slices viewer: the ZIP archive could not be opened; the system’s reason follows</note>
+      </trans-unit>
+      <trans-unit id="Couldn’t read the image: %@" xml:space="preserve">
+        <source>Couldn’t read the image: %@</source>
+        <target state="translated">이미지를 읽을 수 없습니다: %@</target>
+        <note>Sprite slices viewer: an image in the archive could not be read; the system’s reason follows</note>
       </trans-unit>
       <trans-unit id="Counterclockwise" xml:space="preserve">
         <source>Counterclockwise</source>
@@ -7551,6 +7636,11 @@ Select it in the scene or the Asset Manager.</source>
         <source>Delete selected scenes</source>
         <target state="translated">선택한 장면 삭제</target>
         <note>A button that deletes the selected scenes.</note>
+      </trans-unit>
+      <trans-unit id="Delete “%@”? %@ seconds · %lld tracks. You can undo this change.|==|plural.other" xml:space="preserve">
+        <source>Delete “%@”? %@ seconds · %lld tracks. You can undo this change.</source>
+        <target state="translated">‘%@’을(를) 삭제하겠습니까? %@초 · %lld개 트랙. 이 변경 사항은 실행 취소할 수 있습니다.</target>
+        <note>Delete Animation confirmation: the animation's name, its length in seconds and how many tracks it has</note>
       </trans-unit>
       <trans-unit id="Deleting scene…" xml:space="preserve">
         <source>Deleting scene…</source>
@@ -8108,7 +8198,7 @@ Select it in the scene or the Asset Manager.</source>
       </trans-unit>
       <trans-unit id="Extended Dynamic Range." xml:space="preserve">
         <source>Extended Dynamic Range.</source>
-        <target state="translated">확장된 다이내믹 레인지.</target>
+        <target state="translated">확장된 다이내믹 레인지를 사용합니다.</target>
       </trans-unit>
       <trans-unit id="FBX" xml:space="preserve">
         <source>FBX</source>
@@ -8264,6 +8354,11 @@ Select it in the scene or the Asset Manager.</source>
         <source>Follow clip</source>
         <target state="translated">클립 따라가기</target>
       </trans-unit>
+      <trans-unit id="Food" xml:space="preserve">
+        <source>Food</source>
+        <target state="translated">음식</target>
+        <note>Stencil library section</note>
+      </trans-unit>
       <trans-unit id="For best quality, three segments are recommended. (Review, Object Capture, 1st Segment)" xml:space="preserve">
         <source>For best quality, three segments are recommended.</source>
         <target state="translated">최상의 품질을 위해 세 구간을 권장합니다.</target>
@@ -8308,6 +8403,16 @@ final model may have missing areas.</source>
       <trans-unit id="Frame %@" xml:space="preserve">
         <source>Frame %@</source>
         <target state="translated">프레임 %@</target>
+      </trans-unit>
+      <trans-unit id="Frame %@ (off-grid)" xml:space="preserve">
+        <source>Frame %@ (off-grid)</source>
+        <target state="translated">프레임 %@(프레임 사이)</target>
+        <note>Keyframe subtitle: a frame position between whole frames</note>
+      </trans-unit>
+      <trans-unit id="Frame %@ of %lld, %@ seconds, off grid" xml:space="preserve">
+        <source>Frame %@ of %lld, %@ seconds, off grid</source>
+        <target state="translated">전체 %2$lld프레임 중 %1$@, %3$@초, 프레임 사이</target>
+        <note>VoiceOver value of the time counter when the playhead is between whole frames</note>
       </trans-unit>
       <trans-unit id="Frame %lld already has a key" xml:space="preserve">
         <source>Frame %lld already has a key</source>
@@ -8465,7 +8570,7 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="Guidance scale for generation (1.0 - 20.0)." xml:space="preserve">
         <source>Guidance scale for generation (1.0 - 20.0).</source>
-        <target state="translated">생성에 사용할 가이던스 스케일(1.0 - 20.0).</target>
+        <target state="translated">생성에 사용할 가이던스 스케일입니다(1.0 - 20.0).</target>
       </trans-unit>
       <trans-unit id="Half Bridge" xml:space="preserve">
         <source>Half Bridge</source>
@@ -8494,6 +8599,11 @@ final model may have missing areas.</source>
       <trans-unit id="Heavy Bag" xml:space="preserve">
         <source>Heavy Bag</source>
         <target state="translated">샌드백</target>
+      </trans-unit>
+      <trans-unit id="Heightmaps" xml:space="preserve">
+        <source>Heightmaps</source>
+        <target state="translated">높이 맵</target>
+        <note>Stencil library section: height map images</note>
       </trans-unit>
       <trans-unit id="Held" xml:space="preserve">
         <source>Held</source>
@@ -8539,6 +8649,11 @@ final model may have missing areas.</source>
       <trans-unit id="Hide Properties" xml:space="preserve">
         <source>Hide Properties</source>
         <target state="translated">속성 가리기</target>
+      </trans-unit>
+      <trans-unit id="Hide keyboard" xml:space="preserve">
+        <source>Hide keyboard</source>
+        <target state="translated">키보드 가리기</target>
+        <note>VoiceOver label of the key that hides the numeric keypad</note>
       </trans-unit>
       <trans-unit id="Hierarchy %lld points, properties %lld points" xml:space="preserve">
         <source>Hierarchy %lld points, properties %lld points</source>
@@ -8718,7 +8833,7 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="Input image for generating 3D shape." xml:space="preserve">
         <source>Input image for generating 3D shape.</source>
-        <target state="translated">3D 형상 생성을 위한 입력 이미지.</target>
+        <target state="translated">3D 형상 생성에 사용할 입력 이미지입니다.</target>
       </trans-unit>
       <trans-unit id="Interpolation" xml:space="preserve">
         <source>Interpolation</source>
@@ -8883,7 +8998,7 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="Invalid glTF node scale array" xml:space="preserve">
         <source>Invalid glTF node scale array</source>
-        <target state="translated">유효하지 않은 glTF 노드 크기 배열</target>
+        <target state="translated">유효하지 않은 glTF 노드 배율 배열</target>
       </trans-unit>
       <trans-unit id="Invalid glTF output count" xml:space="preserve">
         <source>Invalid glTF output count</source>
@@ -8972,6 +9087,11 @@ final model may have missing areas.</source>
       <trans-unit id="KHR_node_visibility.visible must be a boolean" xml:space="preserve">
         <source>KHR_node_visibility.visible must be a boolean</source>
         <target state="translated">KHR_node_visibility.visible은 불리언이어야 합니다</target>
+      </trans-unit>
+      <trans-unit id="Karma Font" xml:space="preserve">
+        <source>Karma Font</source>
+        <target state="translated">Karma 서체</target>
+        <note>Stencil library section: letters in the Karma typeface</note>
       </trans-unit>
       <trans-unit id="Keep Direction" xml:space="preserve">
         <source>Keep Direction</source>
@@ -9076,7 +9196,7 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="Keys Not Nudged" xml:space="preserve">
         <source>Keys Not Nudged</source>
-        <target state="translated">키 프레임을 조금 이동할 수 없음</target>
+        <target state="translated">키 프레임을 미세 이동할 수 없음</target>
       </trans-unit>
       <trans-unit id="Keys Not Pasted" xml:space="preserve">
         <source>Keys Not Pasted</source>
@@ -9275,6 +9395,11 @@ Create an animation, then set poses over time.</source>
         <source>Marker %@, frame %@</source>
         <target state="translated">마커 %1$@, 프레임 %2$@</target>
       </trans-unit>
+      <trans-unit id="Marker %lld" xml:space="preserve">
+        <source>Marker %lld</source>
+        <target state="translated">마커 %lld</target>
+        <note>Default name of a new timeline marker, numbered</note>
+      </trans-unit>
       <trans-unit id="Marker name" xml:space="preserve">
         <source>Marker name</source>
         <target state="translated">마커 이름</target>
@@ -9330,6 +9455,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="Meshing Mode" xml:space="preserve">
         <source>Meshing Mode</source>
         <target state="translated">메쉬 생성 모드</target>
+      </trans-unit>
+      <trans-unit id="Military" xml:space="preserve">
+        <source>Military</source>
+        <target state="translated">군사</target>
+        <note>Stencil library section</note>
       </trans-unit>
       <trans-unit id="Min" xml:space="preserve">
         <source>Min</source>
@@ -9539,6 +9669,11 @@ Create an animation, then set poses over time.</source>
         <source>Multiple or unbound runtime execution scenarios cannot be combined implicitly</source>
         <target state="translated">여러 개 또는 바인딩되지 않은 런타임 실행 시나리오는 암시적으로 결합할 수 없습니다</target>
       </trans-unit>
+      <trans-unit id="My Stencils" xml:space="preserve">
+        <source>My Stencils</source>
+        <target state="translated">나의 스텐실</target>
+        <note>Stencil library section: stencils the user saved</note>
+      </trans-unit>
       <trans-unit id="Name" xml:space="preserve">
         <source>Name</source>
         <target state="translated">이름</target>
@@ -9656,6 +9791,11 @@ Create an animation, then set poses over time.</source>
         <source>Next Marker</source>
         <target state="translated">다음 마커</target>
       </trans-unit>
+      <trans-unit id="Next field" xml:space="preserve">
+        <source>Next field</source>
+        <target state="translated">다음 필드</target>
+        <note>VoiceOver label of the numeric keypad key that moves to the next field</note>
+      </trans-unit>
       <trans-unit id="Next key" xml:space="preserve">
         <source>Next key</source>
         <target state="translated">다음 키 프레임</target>
@@ -9691,6 +9831,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="No earlier key" xml:space="preserve">
         <source>No earlier key</source>
         <target state="translated">이전 키 프레임 없음</target>
+      </trans-unit>
+      <trans-unit id="No images found in this ZIP file." xml:space="preserve">
+        <source>No images found in this ZIP file.</source>
+        <target state="translated">이 ZIP 파일에서 이미지를 찾을 수 없습니다.</target>
+        <note>Sprite slices viewer: the ZIP archive has no images</note>
       </trans-unit>
       <trans-unit id="No keys at the playhead to copy" xml:space="preserve">
         <source>No keys at the playhead to copy</source>
@@ -9795,11 +9940,11 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Nudge Selection" xml:space="preserve">
         <source>Nudge Selection</source>
-        <target state="translated">선택 항목 조금 이동</target>
+        <target state="translated">선택 항목 미세 이동</target>
       </trans-unit>
       <trans-unit id="Number of inference steps (20 - 50)." xml:space="preserve">
         <source>Number of inference steps (20 - 50).</source>
-        <target state="translated">추론 단계 수(20 - 50).</target>
+        <target state="translated">추론 단계 수입니다(20 - 50).</target>
       </trans-unit>
       <trans-unit id="OBJ" xml:space="preserve">
         <source>OBJ</source>
@@ -9850,7 +9995,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Octree resolution for mesh generation." xml:space="preserve">
         <source>Octree resolution for mesh generation.</source>
-        <target state="translated">메쉬 생성에 사용할 옥트리 해상도.</target>
+        <target state="translated">메쉬 생성에 사용할 옥트리 해상도입니다.</target>
       </trans-unit>
       <trans-unit id="Off" xml:space="preserve">
         <source>Off</source>
@@ -9860,7 +10005,7 @@ Create an animation, then set poses over time.</source>
         <source>On</source>
         <target state="translated">켬</target>
       </trans-unit>
-      <trans-unit id="On, %lld selected" xml:space="preserve">
+      <trans-unit id="On, %lld selected|==|plural.other" xml:space="preserve">
         <source>On, %lld selected</source>
         <target state="translated">켬, %lld개 선택됨</target>
       </trans-unit>
@@ -9870,7 +10015,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Opaque or transparent background." xml:space="preserve">
         <source>Opaque or transparent background.</source>
-        <target state="translated">불투명 또는 투명 배경.</target>
+        <target state="translated">배경을 불투명 또는 투명으로 설정합니다.</target>
       </trans-unit>
       <trans-unit id="Opaque, matte objects with varied surface textures scan best. (Help, Object Capture)" xml:space="preserve">
         <source>Opaque, matte objects with varied surface textures scan best.</source>
@@ -9910,6 +10055,11 @@ Create an animation, then set poses over time.</source>
         <source>Open Scene in Mode</source>
         <target state="translated">지정한 모드에서 장면 열기</target>
         <note>Title of the intent to open a scene in a specific mode.</note>
+      </trans-unit>
+      <trans-unit id="Open Voxel Max and try again." xml:space="preserve">
+        <source>Open Voxel Max and try again.</source>
+        <target state="translated">Voxel Max를 열고 다시 시도하십시오.</target>
+        <note>Shortcuts error: the action ran before a Voxel Max window was ready</note>
       </trans-unit>
       <trans-unit id="Open a project or create a new scene. Your recent projects will appear here." xml:space="preserve">
         <source>Open a project or create a new scene. Your recent projects will appear here.</source>
@@ -10042,6 +10192,26 @@ Create an animation, then set poses over time.</source>
         <source>PICK</source>
         <target state="translated">선택</target>
       </trans-unit>
+      <trans-unit id="Paint medieval keeps, timber houses, and gatehouses" xml:space="preserve">
+        <source>Paint medieval keeps, timber houses, and gatehouses</source>
+        <target state="translated">중세 본성, 목조 가옥, 성문을 그립니다</target>
+        <note>Tooltip of the Medieval art kit brush</note>
+      </trans-unit>
+      <trans-unit id="Paint modular containers, stairs, catwalks, and supports" xml:space="preserve">
+        <source>Paint modular containers, stairs, catwalks, and supports</source>
+        <target state="translated">모듈식 컨테이너, 계단, 캣워크, 지지대를 그립니다</target>
+        <note>Tooltip of the Industrial art kit brush</note>
+      </trans-unit>
+      <trans-unit id="Paint picturesque modular buildings" xml:space="preserve">
+        <source>Paint picturesque modular buildings</source>
+        <target state="translated">그림 같은 모듈식 건물을 그립니다</target>
+        <note>Tooltip of the Building art kit brush</note>
+      </trans-unit>
+      <trans-unit id="Paint with the %@ art kit" xml:space="preserve">
+        <source>Paint with the %@ art kit</source>
+        <target state="translated">%@ 아트 키트로 그립니다</target>
+        <note>Tooltip of an art kit brush: the kit's name</note>
+      </trans-unit>
       <trans-unit id="Palette Page" xml:space="preserve">
         <source>Palette Page</source>
         <target state="translated">팔레트 페이지</target>
@@ -10086,7 +10256,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Parent-local scale · multiplier" xml:space="preserve">
         <source>Parent-local scale · multiplier</source>
-        <target state="translated">상위 로컬 크기 · 배율</target>
+        <target state="translated">상위 로컬 배율 · 배수</target>
       </trans-unit>
       <trans-unit id="Part" xml:space="preserve">
         <source>Part</source>
@@ -10126,7 +10296,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Paste Scale" xml:space="preserve">
         <source>Paste Scale</source>
-        <target state="translated">크기 붙여넣기</target>
+        <target state="translated">배율 붙여넣기</target>
       </trans-unit>
       <trans-unit id="Paste at Playhead" xml:space="preserve">
         <source>Paste at Playhead</source>
@@ -10242,6 +10412,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="Placed" xml:space="preserve">
         <source>Placed</source>
         <target state="translated">배치됨</target>
+      </trans-unit>
+      <trans-unit id="Plants" xml:space="preserve">
+        <source>Plants</source>
+        <target state="translated">식물</target>
+        <note>Stencil library section</note>
       </trans-unit>
       <trans-unit id="Play %lld Times|==|plural.other" xml:space="preserve">
         <source>Play %lld Times</source>
@@ -10390,7 +10565,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Prediction Model." xml:space="preserve">
         <source>Prediction Model.</source>
-        <target state="translated">예측 모델.</target>
+        <target state="translated">예측 모델입니다.</target>
       </trans-unit>
       <trans-unit id="Prediction Octree Resolution" xml:space="preserve">
         <source>Prediction Octree Resolution</source>
@@ -10585,7 +10760,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Random seed for generation." xml:space="preserve">
         <source>Random seed for generation.</source>
-        <target state="translated">생성에 사용할 무작위 시드.</target>
+        <target state="translated">생성에 사용할 무작위 시드입니다.</target>
       </trans-unit>
       <trans-unit id="Raster instance topology is inconsistent" xml:space="preserve">
         <source>Raster instance topology is inconsistent</source>
@@ -10859,7 +11034,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Reset Scale" xml:space="preserve">
         <source>Reset Scale</source>
-        <target state="translated">크기 재설정</target>
+        <target state="translated">배율 재설정</target>
       </trans-unit>
       <trans-unit id="Reset Split" xml:space="preserve">
         <source>Reset Split</source>
@@ -11096,7 +11271,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Scale" xml:space="preserve">
         <source>Scale</source>
-        <target state="translated">크기</target>
+        <target state="translated">배율</target>
       </trans-unit>
       <trans-unit id="Scale Part" xml:space="preserve">
         <source>Scale Part</source>
@@ -11260,7 +11435,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Select a position, rotation, or scale channel" xml:space="preserve">
         <source>Select a position, rotation, or scale channel</source>
-        <target state="translated">위치, 회전 또는 크기 채널을 선택하십시오</target>
+        <target state="translated">위치, 회전 또는 배율 채널을 선택하십시오</target>
       </trans-unit>
       <trans-unit id="Select an animated target" xml:space="preserve">
         <source>Select an animated target</source>
@@ -11284,11 +11459,11 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Select one position, rotation or scale channel" xml:space="preserve">
         <source>Select one position, rotation or scale channel</source>
-        <target state="translated">위치, 회전 또는 크기 채널 하나를 선택하십시오</target>
+        <target state="translated">위치, 회전 또는 배율 채널 하나를 선택하십시오</target>
       </trans-unit>
       <trans-unit id="Select one position, rotation, or scale channel first" xml:space="preserve">
         <source>Select one position, rotation, or scale channel first</source>
-        <target state="translated">먼저 위치, 회전 또는 크기 채널 하나를 선택하십시오</target>
+        <target state="translated">먼저 위치, 회전 또는 배율 채널 하나를 선택하십시오</target>
       </trans-unit>
       <trans-unit id="Select previous key" xml:space="preserve">
         <source>Select previous key</source>
@@ -11642,6 +11817,11 @@ Create an animation, then set poses over time.</source>
         <source>Step</source>
         <target state="translated">계단식</target>
       </trans-unit>
+      <trans-unit id="Step %@" xml:space="preserve">
+        <source>Step %@</source>
+        <target state="translated">단계 %@</target>
+        <note>Numeric field button: the amount each nudge changes the value</note>
+      </trans-unit>
       <trans-unit id="Steps" xml:space="preserve">
         <source>Steps</source>
         <target state="translated">단계</target>
@@ -11765,6 +11945,11 @@ Create an animation, then set poses over time.</source>
         <source>The Qubicle file has too many matrices (%u; maximum %@).</source>
         <target state="translated">Qubicle 파일에 행렬이 너무 많습니다(%1$u개, 최대 %2$@개).</target>
       </trans-unit>
+      <trans-unit id="The VoxEdit animation doesn’t match its rig." xml:space="preserve">
+        <source>The VoxEdit animation doesn’t match its rig.</source>
+        <target state="translated">VoxEdit 애니메이션이 해당 리그와 일치하지 않습니다.</target>
+        <note>Import error dialog: a VoxEdit animation file was made for a different rig</note>
+      </trans-unit>
       <trans-unit id="The VoxEdit file ends unexpectedly." xml:space="preserve">
         <source>The VoxEdit file ends unexpectedly.</source>
         <target state="translated">VoxEdit 파일이 예기치 않게 끝납니다.</target>
@@ -11773,6 +11958,11 @@ Create an animation, then set poses over time.</source>
         <source>The VoxEdit file is damaged (%@).</source>
         <target state="translated">VoxEdit 파일이 손상되었습니다(%@).</target>
       </trans-unit>
+      <trans-unit id="The action couldn’t be completed." xml:space="preserve">
+        <source>The action couldn’t be completed.</source>
+        <target state="translated">작업을 완료할 수 없습니다.</target>
+        <note>Generic error message shown when an action fails for an internal reason</note>
+      </trans-unit>
       <trans-unit id="The actual glTF scene does not match its authored-native coordinate root" xml:space="preserve">
         <source>The actual glTF scene does not match its authored-native coordinate root</source>
         <target state="translated">실제 glTF 장면이 작성된 네이티브 좌표 루트와 일치하지 않습니다</target>
@@ -11780,6 +11970,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="The animation already ends on its first pose" xml:space="preserve">
         <source>The animation already ends on its first pose</source>
         <target state="translated">애니메이션이 이미 첫 포즈로 끝납니다</target>
+      </trans-unit>
+      <trans-unit id="The animation data in this glTF file is damaged or incomplete." xml:space="preserve">
+        <source>The animation data in this glTF file is damaged or incomplete.</source>
+        <target state="translated">이 glTF 파일의 애니메이션 데이터가 손상되었거나 불완전합니다.</target>
+        <note>Import error dialog: the animation data inside a glTF file failed validation</note>
       </trans-unit>
       <trans-unit id="The animation duration exceeds the movie timing range." xml:space="preserve">
         <source>The animation duration exceeds the movie timing range.</source>
@@ -11850,6 +12045,11 @@ Create an animation, then set poses over time.</source>
 %@</source>
         <target state="translated">편집 내용은 저장되었지만 애니메이션 미리보기를 복원할 수 없습니다.
 %@</target>
+      </trans-unit>
+      <trans-unit id="The editable animation in this glTF file doesn’t match its playback data." xml:space="preserve">
+        <source>The editable animation in this glTF file doesn’t match its playback data.</source>
+        <target state="translated">이 glTF 파일의 편집 가능한 애니메이션이 재생 데이터와 일치하지 않습니다.</target>
+        <note>Import error dialog: a glTF file’s editable animation and its playable animation disagree</note>
       </trans-unit>
       <trans-unit id="The explicitly selected glTF animation clip no longer exists" xml:space="preserve">
         <source>The explicitly selected glTF animation clip no longer exists</source>
@@ -12050,6 +12250,26 @@ Create an animation, then set poses over time.</source>
         <source>This Pose</source>
         <target state="translated">이 포즈</target>
       </trans-unit>
+      <trans-unit id="This VoxEdit file is damaged or incomplete." xml:space="preserve">
+        <source>This VoxEdit file is damaged or incomplete.</source>
+        <target state="translated">이 VoxEdit 파일이 손상되었거나 불완전합니다.</target>
+        <note>Import error dialog: a VoxEdit file has invalid or unreadable data</note>
+      </trans-unit>
+      <trans-unit id="This VoxEdit project is too large or complex to import." xml:space="preserve">
+        <source>This VoxEdit project is too large or complex to import.</source>
+        <target state="translated">이 VoxEdit 프로젝트는 너무 크거나 복잡하여 가져올 수 없습니다.</target>
+        <note>Import error dialog: a VoxEdit project exceeds the size, file count, node or key limits</note>
+      </trans-unit>
+      <trans-unit id="This animation can’t be exported exactly as it plays in Voxel Max." xml:space="preserve">
+        <source>This animation can’t be exported exactly as it plays in Voxel Max.</source>
+        <target state="translated">이 애니메이션은 Voxel Max에서 재생되는 그대로 정확하게 내보낼 수 없습니다.</target>
+        <note>Export error dialog: the exported glTF animation would not match the animation in the app</note>
+      </trans-unit>
+      <trans-unit id="This animation contains data Voxel Max can’t export." xml:space="preserve">
+        <source>This animation contains data Voxel Max can’t export.</source>
+        <target state="translated">이 애니메이션에는 Voxel Max에서 내보낼 수 없는 데이터가 포함되어 있습니다.</target>
+        <note>Export error dialog: the animation’s editable data can’t be converted for export</note>
+      </trans-unit>
       <trans-unit id="This animation's motion path could not be evaluated with the available preview inputs." xml:space="preserve">
         <source>This animation's motion path could not be evaluated with the available preview inputs.</source>
         <target state="translated">사용할 수 있는 미리보기 입력으로 이 애니메이션의 모션 경로를 평가할 수 없습니다.</target>
@@ -12057,6 +12277,16 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="This document's animations were made in a newer version of Voxel Max. They are kept as they are; update to play or edit them." xml:space="preserve">
         <source>This document's animations were made in a newer version of Voxel Max. They are kept as they are; update to play or edit them.</source>
         <target state="translated">이 문서의 애니메이션은 최신 버전의 Voxel Max에서 만들어졌습니다. 애니메이션은 그대로 유지됩니다. 재생하거나 편집하려면 업데이트하십시오.</target>
+      </trans-unit>
+      <trans-unit id="This glTF file is damaged or incomplete." xml:space="preserve">
+        <source>This glTF file is damaged or incomplete.</source>
+        <target state="translated">이 glTF 파일이 손상되었거나 불완전합니다.</target>
+        <note>Error dialog: a glTF file’s node, skin or animation tables are malformed</note>
+      </trans-unit>
+      <trans-unit id="This glTF file’s animation controls objects in a way Voxel Max doesn’t support." xml:space="preserve">
+        <source>This glTF file’s animation controls objects in a way Voxel Max doesn’t support.</source>
+        <target state="translated">이 glTF 파일의 애니메이션은 Voxel Max에서 지원하지 않는 방식으로 오브젝트를 제어합니다.</target>
+        <note>Error dialog: a glTF animation writes object properties Voxel Max can’t track</note>
       </trans-unit>
       <trans-unit id="This glTF scene requires an animation execution capability that this importer does not implement: %@." xml:space="preserve">
         <source>This glTF scene requires an animation execution capability that this importer does not implement: %@.</source>
@@ -12151,6 +12381,11 @@ Create an animation, then set poses over time.</source>
         <source>To create a model on device you need a minimum of %1$d images and a maximum of %2$d images.</source>
         <target state="translated">기기에서 모델을 만들려면 최소 %1$d개, 최대 %2$d개의 이미지가 필요합니다.</target>
         <note>Text to explain the photo limits in object capture.</note>
+      </trans-unit>
+      <trans-unit id="Toggle sign" xml:space="preserve">
+        <source>Toggle sign</source>
+        <target state="translated">부호 전환</target>
+        <note>VoiceOver label of the numeric keypad key that switches between positive and negative</note>
       </trans-unit>
       <trans-unit id="Too many materials" xml:space="preserve">
         <source>Too many materials</source>
@@ -12265,6 +12500,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="Turntable" xml:space="preserve">
         <source>Turntable</source>
         <target state="translated">턴테이블</target>
+      </trans-unit>
+      <trans-unit id="Turntable: %@" xml:space="preserve">
+        <source>Turntable: %@</source>
+        <target state="translated">턴테이블: %@</target>
+        <note>Exporter turntable button: the spin direction, or Off</note>
       </trans-unit>
       <trans-unit id="Turtle Island" xml:space="preserve">
         <source>Turtle Island</source>
@@ -12488,6 +12728,11 @@ Create an animation, then set poses over time.</source>
         <target state="translated">iCloud Drive / Voxel Max 사용</target>
         <note>The title of a button that lets the user choose to use iCloud Drive for storing scenes.</note>
       </trans-unit>
+      <trans-unit id="VCR Font" xml:space="preserve">
+        <source>VCR Font</source>
+        <target state="translated">VCR 서체</target>
+        <note>Stencil library section: letters in the VCR typeface</note>
+      </trans-unit>
       <trans-unit id="Value" xml:space="preserve">
         <source>Value</source>
         <target state="translated">값</target>
@@ -12548,11 +12793,46 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Voxel Max Scene meshing mode." xml:space="preserve">
         <source>Voxel Max Scene meshing mode.</source>
-        <target state="translated">Voxel Max 장면 메쉬 생성 모드.</target>
+        <target state="translated">Voxel Max 장면의 메쉬 생성 모드입니다.</target>
       </trans-unit>
       <trans-unit id="Voxel Max Scene render style." xml:space="preserve">
         <source>Voxel Max Scene render style.</source>
-        <target state="translated">Voxel Max 장면 렌더링 스타일.</target>
+        <target state="translated">Voxel Max 장면의 렌더링 스타일입니다.</target>
+      </trans-unit>
+      <trans-unit id="Voxel Max can’t open this type of file." xml:space="preserve">
+        <source>Voxel Max can’t open this type of file.</source>
+        <target state="translated">Voxel Max에서 이 유형의 파일을 열 수 없습니다.</target>
+        <note>Import error dialog: the chosen file’s format isn’t one Voxel Max can import</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t access this file." xml:space="preserve">
+        <source>Voxel Max couldn’t access this file.</source>
+        <target state="translated">Voxel Max에서 이 파일에 접근할 수 없습니다.</target>
+        <note>Shortcuts error: a convert action received a file it can’t open</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t create the scene." xml:space="preserve">
+        <source>Voxel Max couldn’t create the scene.</source>
+        <target state="translated">Voxel Max에서 장면을 만들 수 없습니다.</target>
+        <note>Shortcuts error: the Create Voxel Max Scene action failed to make or open the new scene</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t process this animation." xml:space="preserve">
+        <source>Voxel Max couldn’t process this animation.</source>
+        <target state="translated">Voxel Max에서 이 애니메이션을 처리할 수 없습니다.</target>
+        <note>Error message shown when the animation engine rejects an animation during playback, import or export</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t read the dropped item." xml:space="preserve">
+        <source>Voxel Max couldn’t read the dropped item.</source>
+        <target state="translated">Voxel Max에서 드롭한 항목을 읽을 수 없습니다.</target>
+        <note>Import error dialog: a dragged or pasted item couldn’t be loaded as a file</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t read the objects in this glTF file." xml:space="preserve">
+        <source>Voxel Max couldn’t read the objects in this glTF file.</source>
+        <target state="translated">Voxel Max에서 이 glTF 파일의 오브젝트를 읽을 수 없습니다.</target>
+        <note>Import error dialog: the object geometry in a glTF file can’t be read</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t run the animation in this glTF file." xml:space="preserve">
+        <source>Voxel Max couldn’t run the animation in this glTF file.</source>
+        <target state="translated">Voxel Max에서 이 glTF 파일의 애니메이션을 실행할 수 없습니다.</target>
+        <note>Import error dialog: the animation program inside a glTF file failed to start or run</note>
       </trans-unit>
       <trans-unit id="Voxel Max needs access to the VoxEdit project folder." xml:space="preserve">
         <source>Voxel Max needs access to the VoxEdit project folder.</source>
@@ -12746,6 +13026,11 @@ detail without flipping, or Flip Object Anyway.</source>
         <source>color format</source>
         <target state="translated">색상 포맷</target>
         <note>Qubicle file header field</note>
+      </trans-unit>
+      <trans-unit id="copy" xml:space="preserve">
+        <source>copy</source>
+        <target state="translated">사본</target>
+        <note>Word added after a document's name when it is duplicated, as in “Castle copy” and “Castle copy 2”</note>
       </trans-unit>
       <trans-unit id="degrees" xml:space="preserve">
         <source>degrees</source>
@@ -13014,7 +13299,7 @@ detail without flipping, or Flip Object Anyway.</source>
       </trans-unit>
       <trans-unit id="scale channel" xml:space="preserve">
         <source>scale channel</source>
-        <target state="translated">크기 채널</target>
+        <target state="translated">배율 채널</target>
       </trans-unit>
       <trans-unit id="scene" xml:space="preserve">
         <source>scene</source>
@@ -13097,6 +13382,11 @@ detail without flipping, or Flip Object Anyway.</source>
         <target state="translated">Z축 방향</target>
         <note>Qubicle file header field</note>
       </trans-unit>
+      <trans-unit id="“%@” isn’t in the ZIP file." xml:space="preserve">
+        <source>“%@” isn’t in the ZIP file.</source>
+        <target state="translated">‘%@’이(가) ZIP 파일에 없습니다.</target>
+        <note>Sprite slices viewer: an image the sheet lists is missing from the archive</note>
+      </trans-unit>
       <trans-unit id="↻ %@–%@f" xml:space="preserve">
         <source>↻ %@–%@f</source>
         <target state="translated">↻ %@–%@f</target>
@@ -13131,7 +13421,7 @@ detail without flipping, or Flip Object Anyway.</source>
       </trans-unit>
       <trans-unit id="1Wu-fJ-mgZ.text" xml:space="preserve">
         <source>Scale</source>
-        <target state="translated">크기</target>
+        <target state="translated">배율</target>
         <note>Class = "UILabel"; text = "Scale"; ObjectID = "1Wu-fJ-mgZ";</note>
       </trans-unit>
       <trans-unit id="2Uk-kw-JrO.accessibilityLabel" xml:space="preserve">
@@ -13181,7 +13471,7 @@ detail without flipping, or Flip Object Anyway.</source>
       </trans-unit>
       <trans-unit id="aFQ-os-8og.accessibilityLabel" xml:space="preserve">
         <source>Scale</source>
-        <target state="translated">크기</target>
+        <target state="translated">배율</target>
         <note>Class = "UITextField"; accessibilityLabel = "Scale"; ObjectID = "aFQ-os-8og";</note>
       </trans-unit>
       <trans-unit id="aFQ-os-8og.placeholder" xml:space="preserve">
@@ -13206,7 +13496,7 @@ detail without flipping, or Flip Object Anyway.</source>
       </trans-unit>
       <trans-unit id="cPY-K4-MSQ.accessibilityLabel" xml:space="preserve">
         <source>Scale</source>
-        <target state="translated">크기</target>
+        <target state="translated">배율</target>
         <note>Class = "UITextField"; accessibilityLabel = "Scale"; ObjectID = "cPY-K4-MSQ";</note>
       </trans-unit>
       <trans-unit id="cPY-K4-MSQ.placeholder" xml:space="preserve">
@@ -13341,7 +13631,7 @@ detail without flipping, or Flip Object Anyway.</source>
       </trans-unit>
       <trans-unit id="YYM-RI-aF9.accessibilityLabel" xml:space="preserve">
         <source>Scale</source>
-        <target state="translated">크기</target>
+        <target state="translated">배율</target>
         <note>Class = "UITextField"; accessibilityLabel = "Scale"; ObjectID = "YYM-RI-aF9";</note>
       </trans-unit>
       <trans-unit id="YYM-RI-aF9.placeholder" xml:space="preserve">
@@ -13351,7 +13641,7 @@ detail without flipping, or Flip Object Anyway.</source>
       </trans-unit>
       <trans-unit id="zDy-e4-mGX.accessibilityLabel" xml:space="preserve">
         <source>Scale</source>
-        <target state="translated">크기</target>
+        <target state="translated">배율</target>
         <note>Class = "UITextField"; accessibilityLabel = "Scale"; ObjectID = "zDy-e4-mGX";</note>
       </trans-unit>
       <trans-unit id="zDy-e4-mGX.placeholder" xml:space="preserve">
@@ -13714,7 +14004,7 @@ detail without flipping, or Flip Object Anyway.</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.Snap" xml:space="preserve">
         <source>Toggle Frame Snapping</source>
-        <target state="translated">프레임 스냅 토글</target>
+        <target state="translated">프레임 스냅 켜기/끄기</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.ZoomIn" xml:space="preserve">
         <source>Zoom In Timeline</source>
@@ -13820,7 +14110,7 @@ Navigate to Recently Deleted to recover it.</source>
       </trans-unit>
       <trans-unit id="Alert.Document.SaveFailed.KeepEditing" xml:space="preserve">
         <source>Keep Editing</source>
-        <target state="translated">계속 편집하기</target>
+        <target state="translated">계속 편집</target>
       </trans-unit>
       <trans-unit id="Alert.Document.SaveFailed.Location.iCloud" xml:space="preserve">
         <source>iCloud Drive › Voxel Max</source>
@@ -13835,7 +14125,7 @@ Navigate to Recently Deleted to recover it.</source>
 Your latest changes were saved to “%2$@” in %3$@.
 Keep editing, or close and continue from the recovered copy.</source>
         <target state="translated">‘%1$@’을(를) 원래 위치에 저장할 수 없습니다.
-최근 변경 사항을 %3$@의 ‘%2$@’에 저장했습니다.
+최신 변경 사항을 %3$@의 ‘%2$@’에 저장했습니다.
 계속 편집하거나, 이 문서를 닫고 복구된 사본에서 이어서 작업하십시오.</target>
       </trans-unit>
       <trans-unit id="Alert.Document.SaveFailed.NoCopyMessage" xml:space="preserve">
@@ -14054,7 +14344,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXAntialiasingStyle.Smooth" xml:space="preserve">
         <source>Anti-Aliasing - Smooth</source>
-        <target state="translated">안티에일리어싱 - 부드럽게</target>
+        <target state="translated">안티에일리어싱 - 부드러움</target>
       </trans-unit>
       <trans-unit id="VXAntialiasingStyle.ToolTip.Dithered" xml:space="preserve">
         <source>💡Uses a subtle dithering pattern to smooth pixel edges.</source>
@@ -14066,7 +14356,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXAntialiasingStyle.ToolTip.None" xml:space="preserve">
         <source>💡Sharp, pixelated edges with maximum rendering performance.</source>
-        <target state="translated">💡최대 렌더링 성능의 선명하고 픽셀화된 가장자리.</target>
+        <target state="translated">💡렌더링 성능을 최대로 유지하며 가장자리를 선명하고 픽셀화된 상태로 표시합니다.</target>
       </trans-unit>
       <trans-unit id="VXAntialiasingStyle.ToolTip.Smooth" xml:space="preserve">
         <source>💡Provides the cleanest edge smoothing and best visual quality.</source>
@@ -15086,11 +15376,11 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXComposeType.ToolTip.Swipe.iOS" xml:space="preserve">
         <source>💡Long press the toolbar element for more options.</source>
-        <target state="translated">💡다른 옵션을 보려면 도구 막대 항목을 길게 누릅니다.</target>
+        <target state="translated">💡추가 옵션을 보려면 도구 막대 항목을 길게 누릅니다.</target>
       </trans-unit>
       <trans-unit id="VXComposeType.ToolTip.Swipe.macOS" xml:space="preserve">
         <source>💡Right-Click the toolbar element for more options.</source>
-        <target state="translated">💡다른 옵션을 보려면 도구 막대 항목을 오른쪽 클릭합니다.</target>
+        <target state="translated">💡추가 옵션을 보려면 도구 막대 항목을 오른쪽 클릭합니다.</target>
       </trans-unit>
       <trans-unit id="VXComposeType.ToolTip.Switch.iOS" xml:space="preserve">
         <source>💡Tap again the toolbar element to switch to &lt;bold&gt;%@&lt;/bold&gt; editing mode.</source>
@@ -15114,7 +15404,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXDebugMode.ToolTip.Disabled" xml:space="preserve">
         <source>💡Normal rendering with all debugging information hidden.</source>
-        <target state="translated">💡모든 디버깅 정보를 가린 일반 렌더링.</target>
+        <target state="translated">💡모든 디버깅 정보를 가리고 일반 방식으로 렌더링합니다.</target>
       </trans-unit>
       <trans-unit id="VXDebugMode.ToolTip.Enabled" xml:space="preserve">
         <source>💡Displays performance metrics and debugging information overlay.</source>
@@ -15352,7 +15642,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXLightingType.Blinn" xml:space="preserve">
         <source>Lighting - Blinn</source>
-        <target state="translated">조명 - 블린</target>
+        <target state="translated">조명 - Blinn</target>
       </trans-unit>
       <trans-unit id="VXLightingType.Button" xml:space="preserve">
         <source>Lighting</source>
@@ -15368,15 +15658,15 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXLightingType.ToolTip.Blinn" xml:space="preserve">
         <source>💡Fast shading model with smooth highlights and realistic material appearance.</source>
-        <target state="translated">💡부드러운 하이라이트와 사실적인 재질 표현을 제공하는 빠른 셰이딩 모델.</target>
+        <target state="translated">💡부드러운 하이라이트와 사실적인 재질 표현을 제공하는 빠른 셰이딩 모델입니다.</target>
       </trans-unit>
       <trans-unit id="VXLightingType.ToolTip.Constant" xml:space="preserve">
         <source>💡Uniform lighting with no highlights, showing pure colors.</source>
-        <target state="translated">💡하이라이트 없이 순수한 색상을 보여 주는 균일한 조명.</target>
+        <target state="translated">💡하이라이트 없이 순수한 색상을 보여 주는 균일한 조명입니다.</target>
       </trans-unit>
       <trans-unit id="VXLightingType.ToolTip.PBR" xml:space="preserve">
         <source>💡Most realistic lighting with accurate material properties and complex reflections.</source>
-        <target state="translated">💡정확한 재질 속성과 복잡한 반사를 갖춘 가장 사실적인 조명.</target>
+        <target state="translated">💡정확한 재질 속성과 복잡한 반사를 갖춘 가장 사실적인 조명입니다.</target>
       </trans-unit>
       <trans-unit id="VXMirrorMenu.Center" xml:space="preserve">
         <source>Center</source>
@@ -15584,7 +15874,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXOutlineType.ToolTip.None" xml:space="preserve">
         <source>💡Clean rendering without any outline effects or edge enhancement.</source>
-        <target state="translated">💡윤곽선 효과나 가장자리 강조가 없는 깔끔한 렌더링.</target>
+        <target state="translated">💡윤곽선 효과나 가장자리 강조 없이 깔끔하게 렌더링합니다.</target>
       </trans-unit>
       <trans-unit id="VXPresenterEnabledHelpers.Button.None" xml:space="preserve">
         <source>Off</source>
@@ -15592,11 +15882,11 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXPresenterEnabledHelpers.Button.Primary" xml:space="preserve">
         <source>Primary</source>
-        <target state="translated">주</target>
+        <target state="translated">기본</target>
       </trans-unit>
       <trans-unit id="VXPresenterEnabledHelpers.Button.PrimaryAndSecondary" xml:space="preserve">
         <source>Primary &amp; Secondary</source>
-        <target state="translated">주 및 보조</target>
+        <target state="translated">기본 및 보조</target>
       </trans-unit>
       <trans-unit id="VXPresenterEnabledHelpers.None" xml:space="preserve">
         <source>Visible Helpers - Off</source>
@@ -15604,11 +15894,11 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXPresenterEnabledHelpers.Primary" xml:space="preserve">
         <source>Visible Helpers - Primary</source>
-        <target state="translated">표시할 보조 요소 - 주</target>
+        <target state="translated">표시할 보조 요소 - 기본</target>
       </trans-unit>
       <trans-unit id="VXPresenterEnabledHelpers.PrimaryAndSecondary" xml:space="preserve">
         <source>Visible Helpers - Primary &amp; Secondary</source>
-        <target state="translated">표시할 보조 요소 - 주 및 보조</target>
+        <target state="translated">표시할 보조 요소 - 기본 및 보조</target>
       </trans-unit>
       <trans-unit id="VXPresenterEnabledHelpers.ToolTip.None" xml:space="preserve">
         <source />
@@ -15720,7 +16010,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXRenderStyle.ToolTip.Isometric" xml:space="preserve">
         <source>💡Classic pixel art style with orthographic projection and sharp cubic edges.</source>
-        <target state="translated">💡직교 투영과 선명한 정육면체 가장자리를 사용하는 클래식 픽셀 아트 스타일.</target>
+        <target state="translated">💡직교 투영과 선명한 정육면체 가장자리를 사용하는 클래식 픽셀 아트 스타일입니다.</target>
       </trans-unit>
       <trans-unit id="VXRenderStyle.ToolTip.MarchingCubes" xml:space="preserve">
         <source>💡Generates mesh surfaces from voxels with angular, geometric appearance.</source>
@@ -16084,7 +16374,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXShadowType.ToolTip.Hard" xml:space="preserve">
         <source>💡Sharp, crisp shadows with well-defined edges and high contrast.</source>
-        <target state="translated">💡가장자리가 뚜렷하고 대비가 높은 선명한 그림자.</target>
+        <target state="translated">💡가장자리가 뚜렷하고 대비가 높은 선명한 그림자를 만듭니다.</target>
       </trans-unit>
       <trans-unit id="VXShadowType.ToolTip.None" xml:space="preserve">
         <source>💡No shadows rendered, providing uniform lighting throughout the scene.</source>
@@ -16092,7 +16382,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXShadowType.ToolTip.Soft" xml:space="preserve">
         <source>💡Smooth, gradual shadows with soft edges for more realistic lighting.</source>
-        <target state="translated">💡더 사실적인 조명을 위한, 가장자리가 부드럽고 점진적인 그림자.</target>
+        <target state="translated">💡가장자리가 부드럽고 점진적인 그림자로 조명을 더 사실적으로 표현합니다.</target>
       </trans-unit>
       <trans-unit id="VXShareFormat.Button.DAE" xml:space="preserve">
         <source>Collada DAE</source>
@@ -16500,7 +16790,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Asset.Properties.Scale" xml:space="preserve">
         <source>Scale</source>
-        <target state="translated">크기</target>
+        <target state="translated">배율</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Asset.Properties.Size" xml:space="preserve">
         <source>Size</source>
@@ -16632,7 +16922,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Brush.Cubic.Hollow.Simple" xml:space="preserve">
         <source>Cubic - Hollow</source>
-        <target state="translated">정육면체 - 속이 빈</target>
+        <target state="translated">정육면체 - 속 빔</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Brush.Cubic.Simple" xml:space="preserve">
         <source>Cubic</source>
@@ -16664,11 +16954,11 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Brush.Size.Decrease" xml:space="preserve">
         <source>Decrease Brush Size</source>
-        <target state="translated">브러시 크기 감소</target>
+        <target state="translated">브러시 크기 줄이기</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Brush.Size.Increase" xml:space="preserve">
         <source>Increase Brush Size</source>
-        <target state="translated">브러시 크기 증가</target>
+        <target state="translated">브러시 크기 늘리기</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Brush.Spheric" xml:space="preserve">
         <source>Spheric Brush - %@</source>
@@ -16680,7 +16970,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Brush.Spheric.Hollow.Simple" xml:space="preserve">
         <source>Spheric - Hollow</source>
-        <target state="translated">구형 - 속이 빈</target>
+        <target state="translated">구형 - 속 빔</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Brush.Spheric.Simple" xml:space="preserve">
         <source>Spheric</source>
@@ -16724,7 +17014,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Button.Brush.Cubic.Hollow" xml:space="preserve">
         <source>Cubic - Hollow</source>
-        <target state="translated">정육면체 - 속이 빈</target>
+        <target state="translated">정육면체 - 속 빔</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Button.Brush.Displacement.Box" xml:space="preserve">
         <source>Displacement Box</source>
@@ -16740,11 +17030,11 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Button.Brush.Size.Decrease" xml:space="preserve">
         <source>Decrease Brush Size</source>
-        <target state="translated">브러시 크기 감소</target>
+        <target state="translated">브러시 크기 줄이기</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Button.Brush.Size.Increase" xml:space="preserve">
         <source>Increase Brush Size</source>
-        <target state="translated">브러시 크기 증가</target>
+        <target state="translated">브러시 크기 늘리기</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Button.Brush.Spheric" xml:space="preserve">
         <source>Spheric</source>
@@ -16752,7 +17042,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Button.Brush.Spheric.Hollow" xml:space="preserve">
         <source>Spheric - Hollow</source>
-        <target state="translated">구형 - 속이 빈</target>
+        <target state="translated">구형 - 속 빔</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Button.Brush.Spheric.Tangent" xml:space="preserve">
         <source>Spheric - Clay</source>
@@ -16852,11 +17142,11 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Button.Scene.Paste.SceneItems" xml:space="preserve">
         <source>Paste Items Over</source>
-        <target state="translated">위에 항목 붙여넣기</target>
+        <target state="translated">항목 위에 붙여넣기</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Button.Scene.Paste.SceneItems.Inside" xml:space="preserve">
         <source>Paste Items Inside</source>
-        <target state="translated">안에 항목 붙여넣기</target>
+        <target state="translated">항목 안에 붙여넣기</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Button.Scene.Paste.VoxelSelection" xml:space="preserve">
         <source>Paste Voxels</source>
@@ -17500,19 +17790,19 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Menu.Title.View.Appearance" xml:space="preserve">
         <source>Appearance</source>
-        <target state="translated">모양</target>
+        <target state="translated">화면 모드</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Menu.Title.View.Appearance.Dark" xml:space="preserve">
         <source>Appearance - Dark</source>
-        <target state="translated">모양 - 다크</target>
+        <target state="translated">화면 모드 - 다크</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Menu.Title.View.Appearance.Light" xml:space="preserve">
         <source>Appearance - Light</source>
-        <target state="translated">모양 - 라이트</target>
+        <target state="translated">화면 모드 - 라이트</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Menu.Title.View.Appearance.System" xml:space="preserve">
         <source>Appearance - Auto</source>
-        <target state="translated">모양 - 자동</target>
+        <target state="translated">화면 모드 - 자동</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Menu.Title.Voxelization.Resolution" xml:space="preserve">
         <source>Voxelization Resolution</source>
@@ -17900,7 +18190,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Recorder.Preview.Keep" xml:space="preserve">
         <source>Keep Editing</source>
-        <target state="translated">계속 편집하기</target>
+        <target state="translated">계속 편집</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Recorder.Preview.Loop" xml:space="preserve">
         <source>Loop</source>
@@ -18384,7 +18674,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Toolbar.Toggle" xml:space="preserve">
         <source>Toggle Toolbar</source>
-        <target state="translated">도구 막대 토글</target>
+        <target state="translated">도구 막대 보기/가리기</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Adjust.ControlSeeds.All" xml:space="preserve">
         <source>💡Adjusts all control points.</source>
@@ -19392,7 +19682,7 @@ These files could not be recovered: %@</source>
         <source>Physically accurate lighting and shadows.
 💡Tap again to switch to &lt;bold&gt;Standard&lt;/bold&gt;.
 💡The &lt;bold&gt;Ray Tracing&lt;/bold&gt; options can be modified in &lt;bold&gt;Settings&lt;/bold&gt;.</source>
-        <target state="translated">물리적으로 정확한 조명과 그림자.
+        <target state="translated">조명과 그림자를 물리적으로 정확하게 표현합니다.
 💡다시 탭하면 &lt;bold&gt;표준&lt;/bold&gt;으로 전환합니다.
 💡&lt;bold&gt;설정&lt;/bold&gt;에서 &lt;bold&gt;레이 트레이싱&lt;/bold&gt; 옵션을 수정할 수 있습니다.</target>
       </trans-unit>
@@ -20218,11 +20508,11 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="ANTIALIASING_SMOOTH" xml:space="preserve">
         <source>Smooth</source>
-        <target state="translated">부드럽게</target>
+        <target state="translated">부드러움</target>
       </trans-unit>
       <trans-unit id="APPEARANCE" xml:space="preserve">
         <source>Appearance</source>
-        <target state="translated">모양</target>
+        <target state="translated">화면 모드</target>
       </trans-unit>
       <trans-unit id="APPEARANCE_AUTO" xml:space="preserve">
         <source>Auto</source>
@@ -20686,7 +20976,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="EDITOR_VOLUME_512.tooltip" xml:space="preserve">
         <source>Offers 512 work areas, 512 new-scene templates and 512 voxelization. Needs several times the memory of 256; leave off on older devices.</source>
-        <target state="translated">512 작업 영역, 512 새로운 장면 템플릿 및 512 복셀화를 제공합니다. 256보다 몇 배 많은 메모리가 필요하므로 구형 기기에서는 꺼 두십시오.</target>
+        <target state="translated">작업 영역, 새로운 장면 템플릿 및 복셀화에 512 크기를 사용할 수 있습니다. 256보다 몇 배 많은 메모리가 필요하므로 구형 기기에서는 꺼 두십시오.</target>
       </trans-unit>
       <trans-unit id="INLINE_COLOR_EDITOR" xml:space="preserve">
         <source>Inline Color Editor</source>
@@ -20698,7 +20988,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="LIGHTING_BLINN" xml:space="preserve">
         <source>Blinn</source>
-        <target state="translated">블린</target>
+        <target state="translated">Blinn</target>
       </trans-unit>
       <trans-unit id="LIGHTING_CONSTANT" xml:space="preserve">
         <source>Constant</source>
@@ -20786,11 +21076,11 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="PRESENTER_ENABLED_HELPERS_PRIMARY" xml:space="preserve">
         <source>Primary</source>
-        <target state="translated">주</target>
+        <target state="translated">기본</target>
       </trans-unit>
       <trans-unit id="PRESENTER_ENABLED_HELPERS_PRIMARY_AND_SECONDARY" xml:space="preserve">
         <source>Primary &amp; Secondary</source>
-        <target state="translated">주 및 보조</target>
+        <target state="translated">기본 및 보조</target>
       </trans-unit>
       <trans-unit id="EXPERIMENTAL_RENDERER" xml:space="preserve">
         <source>Experimental Renderer</source>

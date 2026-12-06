@@ -348,7 +348,7 @@ Animation “Key/Keyframe” is always “quadro principal” (plural “quadros
 | New Preset… | Novo pré-ajuste… |
 | New Scene | Nova cena |
 | Next | Seguinte |
-| Next Animation Frame | Quadro da animação seguinte |
+| Next Animation Frame | Quadro seguinte da animação |
 | Next Key | Quadro principal seguinte |
 | No Animation Selected | Nenhuma animação selecionada |
 | No keys yet | Nenhum quadro principal ainda |
@@ -419,6 +419,7 @@ Animation “Key/Keyframe” is always “quadro principal” (plural “quadros
 | Playhead | Cursor de reprodução |
 | Pose | Pose |
 | Position | Posição |
+| Position - X / Rotation - X / Offset - X (axis labels) | Posição - X / Rotação - X / Deslocamento - X (keep the “ - ” separator) |
 | Prediction (Replicate) | Previsão |
 | Present (menu bar) | Apresentar |
 | Presenter | Apresentador |
@@ -431,9 +432,9 @@ Animation “Key/Keyframe” is always “quadro principal” (plural “quadros
 | Preview unavailable | Pré-visualização indisponível |
 | Preview Whole Animation | Pré-visualizar a animação inteira |
 | Previous | Anterior |
-| Previous Animation Frame | Quadro da animação anterior |
+| Previous Animation Frame | Quadro anterior da animação |
 | Previous Key | Quadro principal anterior |
-| Primary | Principal |
+| Primary | Principal (in key summaries such as “%lld Keys · Primary” the primary key is “Referência”, matching “Quadro principal de referência”) |
 | Primary Key / Primary key | Quadro principal de referência |
 | Privacy Policy | Política de Privacidade |
 | Process | Processar |
@@ -589,7 +590,7 @@ Animation “Key/Keyframe” is always “quadro principal” (plural “quadros
 | Tool names (Move Tool, Rotate Tool …) | Ferramenta Mover, Ferramenta Girar, Ferramenta Espelhar, Ferramenta Criar, Ferramenta Apagar, Ferramenta Pintar, Ferramenta Selecionar, Ferramenta Virar, Ferramenta Escala, Ferramenta Clonar e mover |
 | Brush shapes, short labels / long names | Cúbica, Cúbica - Oca, Esférica, Esférica - Oca, Esférica - Argila / Pincel cúbico - %@, Pincel cúbico oco - %@, Pincel esférico de argila - %@ |
 | Brush texture names (Dither / Random / Uniform Brush Texture) | Textura de pincel pontilhada / aleatória / uniforme |
-| Distribution - Bezier / Linear / Tile | Distribuição - Bezier / Linear / Lado a lado |
+| Distribution - Bezier / Linear / Tile | Distribuição - Bézier / Linear / Lado a lado (curva de Bézier) |
 | Lighting - Blinn / Constant / Physically Based | Iluminação - Blinn / Constante / Baseada em física |
 | Style - Voxels / Pixel Isometric / Surface Nets / Smooth MC / Faceted MC | Estilo - Voxels / Pixel isométrico / Surface Nets / MC suave / MC facetado |
 | Debug - Off / On / Wireframe | Depuração - Desativada / Ativada / Wireframe |
@@ -610,7 +611,7 @@ Animation “Key/Keyframe” is always “quadro principal” (plural “quadros
 | Translation (transform) | Translação |
 | Transparency | Transparência |
 | Transparent Background | Fundo transparente |
-| Trim start / Trim end | Aparar início / Aparar fim |
+| Trim start / Trim end | Recortar início / Recortar fim (Apple Keynote: Recortar) |
 | Turn On IK / Enable IK | Ativar IK |
 | Turntable | Plataforma giratória |
 | Unable to … (alert titles) | Não foi possível … (Não foi possível apagar a cena) |

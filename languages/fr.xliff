@@ -140,7 +140,7 @@
       </trans-unit>
       <trans-unit id="NSSiriUsageDescription" xml:space="preserve">
         <source>Voxel Max integrates with Siri to let you execute voxel editing commands using voice shortcuts like "Undo in Voxel Max" or "Execute create tool".</source>
-        <target state="translated">Voxel Max s’intègre à Siri pour vous permettre d’exécuter des commandes de modification de voxels à l’aide de raccourcis vocaux comme « Annuler dans Voxel Max » ou « Exécuter l’outil Créer ».</target>
+        <target state="translated">Voxel Max s’intègre à Siri pour vous permettre d’exécuter des commandes de modification de voxels à l’aide de raccourcis vocaux comme « Annuler dans Voxel Max » ou « Exécuter l’outil de création ».</target>
         <note>Privacy - Siri Usage Description</note>
       </trans-unit>
       <trans-unit id="NSSpeechRecognitionUsageDescription" xml:space="preserve">
@@ -274,7 +274,7 @@
       </trans-unit>
       <trans-unit id="%@ belongs to the limb that starts at %@. Turn IK on at %@ and dragging this part bends the whole limb. Without IK the drag moves only this part." xml:space="preserve">
         <source>%@ belongs to the limb that starts at %@. Turn IK on at %@ and dragging this part bends the whole limb. Without IK the drag moves only this part.</source>
-        <target state="translated">%1$@ appartient au membre qui commence à %2$@. Activez l’IK sur %3$@ pour que faire glisser cette pièce plie tout le membre. Sans IK, faire glisser ne déplace que cette pièce.</target>
+        <target state="translated">%1$@ appartient au membre qui commence à %2$@. Activez l’IK sur %3$@ : faire glisser cette pièce pliera alors tout le membre. Sans IK, faire glisser ne déplace que cette pièce.</target>
       </trans-unit>
       <trans-unit id="%@ channel" xml:space="preserve">
         <source>%@ channel</source>
@@ -309,6 +309,31 @@
         <source>%@ resource %@ needs packaged data before playback.</source>
         <target state="translated">La ressource %1$@ %2$@ nécessite des données empaquetées pour la lecture.</target>
       </trans-unit>
+      <trans-unit id="%@ s" xml:space="preserve">
+        <source>%@ s</source>
+        <target state="translated">%@ s</target>
+        <note>Keyframe subtitle: the key's time in seconds, with the short unit for seconds</note>
+      </trans-unit>
+      <trans-unit id="%@ s · %lld frames · %@ fps|==|plural.one" xml:space="preserve">
+        <source>%@ s · %lld frame · %@ fps</source>
+        <target state="translated">%@ s · %lld image · %@ ips</target>
+        <note>Exporter summary: the movie length in seconds, its frame count and its average frame rate</note>
+      </trans-unit>
+      <trans-unit id="%@ s · %lld frames · %@ fps|==|plural.other" xml:space="preserve">
+        <source>%@ s · %lld frames · %@ fps</source>
+        <target state="translated">%@ s · %lld images · %@ ips</target>
+        <note>Exporter summary: the movie length in seconds, its frame count and its average frame rate</note>
+      </trans-unit>
+      <trans-unit id="%@ seconds · %lld tracks|==|plural.one" xml:space="preserve">
+        <source>%@ seconds · %lld track</source>
+        <target state="translated">%@ secondes · %lld piste</target>
+        <note>Animation Settings note: the animation's length in seconds and how many tracks it has</note>
+      </trans-unit>
+      <trans-unit id="%@ seconds · %lld tracks|==|plural.other" xml:space="preserve">
+        <source>%@ seconds · %lld tracks</source>
+        <target state="translated">%@ secondes · %lld pistes</target>
+        <note>Animation Settings note: the animation's length in seconds and how many tracks it has</note>
+      </trans-unit>
       <trans-unit id="%@ value" xml:space="preserve">
         <source>%@ value</source>
         <target state="translated">Valeur de %@</target>
@@ -317,6 +342,16 @@
       <trans-unit id="%@ · %@" xml:space="preserve">
         <source>%@ · %@</source>
         <target state="translated">%@ · %@</target>
+      </trans-unit>
+      <trans-unit id="%@ · %@ seconds · %lld tracks|==|plural.one" xml:space="preserve">
+        <source>%@ · %@ seconds · %lld track</source>
+        <target state="translated">%@ · %@ secondes · %lld piste</target>
+        <note>Rename Animation subtitle: the animation's name, its length in seconds and how many tracks it has</note>
+      </trans-unit>
+      <trans-unit id="%@ · %@ seconds · %lld tracks|==|plural.other" xml:space="preserve">
+        <source>%@ · %@ seconds · %lld tracks</source>
+        <target state="translated">%@ · %@ secondes · %lld pistes</target>
+        <note>Rename Animation subtitle: the animation's name, its length in seconds and how many tracks it has</note>
       </trans-unit>
       <trans-unit id="%@ · %@ · Current F%@" xml:space="preserve">
         <source>%@ · %@ · Current F%@</source>
@@ -327,8 +362,8 @@
         <target state="translated">%@ · %@ · Plage 0–%lld · %@ ips</target>
       </trans-unit>
       <trans-unit id="%@ · %lld keys · Primary %@ · Spacing preserved · Range 0–%lld" xml:space="preserve">
-        <source>%@ · %lld keys · Primary %@ · Spacing preserved · Range 0–%lld</source>
-        <target state="translated">%1$@ · %2$lld images clés · Principale : %3$@ · Espacement conservé · Plage 0–%4$lld</target>
+        <source>%1$@ · %#@keys@ · Primary %3$@ · Spacing preserved · Range 0–%4$lld</source>
+        <target state="translated">%1$@ · %#@keys@ · Principale : %3$@ · Espacement conservé · Plage 0–%4$lld</target>
       </trans-unit>
       <trans-unit id="%@ · Current F%lld · %@ fps. Frames after %lld extend the animation." xml:space="preserve">
         <source>%@ · Current F%lld · %@ fps. Frames after %lld extend the animation.</source>
@@ -380,7 +415,11 @@
         <source>%@%@ · IK</source>
         <target state="translated">%@%@ · IK</target>
       </trans-unit>
-      <trans-unit id="%@%lld animations" xml:space="preserve">
+      <trans-unit id="%@%lld animations|==|plural.one" xml:space="preserve">
+        <source>%@%lld animation</source>
+        <target state="translated">%@%lld animation</target>
+      </trans-unit>
+      <trans-unit id="%@%lld animations|==|plural.other" xml:space="preserve">
         <source>%@%lld animations</source>
         <target state="translated">%@%lld animations</target>
       </trans-unit>
@@ -532,7 +571,11 @@
         <source>%lld keys selected</source>
         <target state="translated">%lld images clés sélectionnées</target>
       </trans-unit>
-      <trans-unit id="%lld keys · First key stays at frame %@" xml:space="preserve">
+      <trans-unit id="%lld keys · First key stays at frame %@|==|plural.one" xml:space="preserve">
+        <source>%lld key · First key stays at frame %@</source>
+        <target state="translated">%1$lld image clé · La première reste à l’image %2$@</target>
+      </trans-unit>
+      <trans-unit id="%lld keys · First key stays at frame %@|==|plural.other" xml:space="preserve">
         <source>%lld keys · First key stays at frame %@</source>
         <target state="translated">%1$lld images clés · La première reste à l’image %2$@</target>
       </trans-unit>
@@ -598,6 +641,11 @@
         <source>512</source>
         <target state="translated">512</target>
       </trans-unit>
+      <trans-unit id="8Bit Font" xml:space="preserve">
+        <source>8Bit Font</source>
+        <target state="translated">Police 8Bit</target>
+        <note>Stencil library section: letters in an 8-bit typeface</note>
+      </trans-unit>
       <trans-unit id="A %@ key has no valid UUID." xml:space="preserve">
         <source>A %@ key has no valid UUID.</source>
         <target state="translated">Une image clé %@ n’a pas d’UUID valide.</target>
@@ -605,6 +653,11 @@
       <trans-unit id="A composed glTF node pose is not a TRS transform" xml:space="preserve">
         <source>A composed glTF node pose is not a TRS transform</source>
         <target state="translated">Une pose de nœud glTF composée n’est pas une transformation TRS</target>
+      </trans-unit>
+      <trans-unit id="A file this project needs is missing." xml:space="preserve">
+        <source>A file this project needs is missing.</source>
+        <target state="translated">Un fichier nécessaire à ce projet est manquant.</target>
+        <note>Error message shown when a file that the open project depends on can’t be found</note>
       </trans-unit>
       <trans-unit id="A glTF core node cannot mix matrix and TRS" xml:space="preserve">
         <source>A glTF core node cannot mix matrix and TRS</source>
@@ -625,6 +678,11 @@
       <trans-unit id="A nonempty native export cannot omit its physical root hierarchy" xml:space="preserve">
         <source>A nonempty native export cannot omit its physical root hierarchy</source>
         <target state="translated">Une exportation native non vide ne peut pas omettre sa hiérarchie de racine physique</target>
+      </trans-unit>
+      <trans-unit id="A part of Voxel Max needed to play this animation is missing. Reinstall Voxel Max and try again." xml:space="preserve">
+        <source>A part of Voxel Max needed to play this animation is missing. Reinstall Voxel Max and try again.</source>
+        <target state="translated">Un composant de Voxel Max nécessaire à la lecture de cette animation est manquant. Réinstallez Voxel Max et réessayez.</target>
+        <note>Import error dialog: a bundled animation runtime file is missing from the app</note>
       </trans-unit>
       <trans-unit id="A present glTF core transform cannot be null" xml:space="preserve">
         <source>A present glTF core transform cannot be null</source>
@@ -757,6 +815,11 @@
         <source>Add a starting pose for %@.</source>
         <target state="translated">Ajoutez une pose de départ pour %@.</target>
       </trans-unit>
+      <trans-unit id="Add an image to generate a model from." xml:space="preserve">
+        <source>Add an image to generate a model from.</source>
+        <target state="translated">Ajoutez une image à partir de laquelle générer un modèle.</target>
+        <note>Shortcuts error: the generate model action ran without an input image</note>
+      </trans-unit>
       <trans-unit id="Add to Selection" xml:space="preserve">
         <source>Add to Selection</source>
         <target state="translated">Ajouter à la sélection</target>
@@ -871,6 +934,11 @@
       <trans-unit id="An unkeyed matrix node has a competing transform writer" xml:space="preserve">
         <source>An unkeyed matrix node has a competing transform writer</source>
         <target state="translated">Un nœud de matrice sans image clé a une écriture de transformation concurrente</target>
+      </trans-unit>
+      <trans-unit id="Animals" xml:space="preserve">
+        <source>Animals</source>
+        <target state="translated">Animaux</target>
+        <note>Stencil library section</note>
       </trans-unit>
       <trans-unit id="Animate" xml:space="preserve">
         <source>Animate</source>
@@ -1111,6 +1179,11 @@
         <source>Assimp could not write the export</source>
         <target state="translated">Assimp n’a pas pu écrire l’exportation</target>
       </trans-unit>
+      <trans-unit id="Authored %@ s · keys extend playback to %@ s" xml:space="preserve">
+        <source>Authored %@ s · keys extend playback to %@ s</source>
+        <target state="translated">Durée définie : %@ s · les images clés prolongent la lecture jusqu’à %@ s</target>
+        <note>Animation Settings note: the authored length in seconds, and the longer length that keys beyond it make the animation play</note>
+      </trans-unit>
       <trans-unit id="Authored Duration (seconds)" xml:space="preserve">
         <source>Authored Duration (seconds)</source>
         <target state="translated">Durée définie (secondes)</target>
@@ -1169,6 +1242,11 @@
         <target state="translated">Taille entre 7,5 cm et 1,8 m</target>
         <note>First set of tips for the Supported Objects page in the object Capture Help screen.</note>
       </trans-unit>
+      <trans-unit id="Birds" xml:space="preserve">
+        <source>Birds</source>
+        <target state="translated">Oiseaux</target>
+        <note>Stencil library section</note>
+      </trans-unit>
       <trans-unit id="Black" xml:space="preserve">
         <source>Black</source>
         <target state="translated">Noir</target>
@@ -1217,6 +1295,11 @@
         <source>Building</source>
         <target state="translated">Bâtiment</target>
         <note>Art kit brush name</note>
+      </trans-unit>
+      <trans-unit id="Buildings" xml:space="preserve">
+        <source>Buildings</source>
+        <target state="translated">Bâtiments</target>
+        <note>Stencil library section</note>
       </trans-unit>
       <trans-unit id="BundledName.Aerial" xml:space="preserve">
         <source>Aerial</source>
@@ -6797,6 +6880,16 @@
         <source>Bézier</source>
         <target state="translated">Bézier</target>
       </trans-unit>
+      <trans-unit id="CCW" xml:space="preserve">
+        <source>CCW</source>
+        <target state="translated">Antihoraire</target>
+        <note>Exporter turntable direction, short for counterclockwise</note>
+      </trans-unit>
+      <trans-unit id="CW" xml:space="preserve">
+        <source>CW</source>
+        <target state="translated">Horaire</target>
+        <note>Exporter turntable direction, short for clockwise</note>
+      </trans-unit>
       <trans-unit id="Calculating… (Estimated time, Object Capture)" xml:space="preserve">
         <source>Calculating…</source>
         <target state="translated">Calcul…</target>
@@ -6804,7 +6897,7 @@
       </trans-unit>
       <trans-unit id="Camera control cube" xml:space="preserve">
         <source>Camera control cube</source>
-        <target state="translated">Cube de navigation de la caméra</target>
+        <target state="translated">Cube de vue de la caméra</target>
       </trans-unit>
       <trans-unit id="Can't flip your object? (Object Capture, Review)" xml:space="preserve">
         <source>Can't flip your object?</source>
@@ -7158,6 +7251,11 @@ Sélectionnez-le dans la scène ou le gestionnaire de ressources.</target>
         <source>Clear Text</source>
         <target state="translated">Effacer le texte</target>
       </trans-unit>
+      <trans-unit id="Clear value" xml:space="preserve">
+        <source>Clear value</source>
+        <target state="translated">Effacer la valeur</target>
+        <note>VoiceOver label of the numeric keypad key that clears the field</note>
+      </trans-unit>
       <trans-unit id="Clip Keys" xml:space="preserve">
         <source>Clip Keys</source>
         <target state="translated">Images clés du clip</target>
@@ -7201,15 +7299,15 @@ Sélectionnez-le dans la scène ou le gestionnaire de ressources.</target>
       </trans-unit>
       <trans-unit id="Collapse %@" xml:space="preserve">
         <source>Collapse %@</source>
-        <target state="translated">Condenser %@</target>
+        <target state="translated">Replier %@</target>
       </trans-unit>
       <trans-unit id="Collapse All" xml:space="preserve">
         <source>Collapse All</source>
-        <target state="translated">Tout condenser</target>
+        <target state="translated">Tout replier</target>
       </trans-unit>
       <trans-unit id="Collapsed" xml:space="preserve">
         <source>Collapsed</source>
-        <target state="translated">Condensé</target>
+        <target state="translated">Replié</target>
       </trans-unit>
       <trans-unit id="Color" xml:space="preserve">
         <source>Color</source>
@@ -7363,7 +7461,11 @@ Sélectionnez-le dans la scène ou le gestionnaire de ressources.</target>
         <target state="translated">Copier</target>
         <note>Option to copy to pasteboard</note>
       </trans-unit>
-      <trans-unit id="Copy %lld Keys" xml:space="preserve">
+      <trans-unit id="Copy %lld Keys|==|plural.one" xml:space="preserve">
+        <source>Copy %lld Key</source>
+        <target state="translated">Copier %lld image clé</target>
+      </trans-unit>
+      <trans-unit id="Copy %lld Keys|==|plural.other" xml:space="preserve">
         <source>Copy %lld Keys</source>
         <target state="translated">Copier %lld images clés</target>
       </trans-unit>
@@ -7402,6 +7504,16 @@ Sélectionnez-le dans la scène ou le gestionnaire de ressources.</target>
       <trans-unit id="Could not preserve the OBJ mesh groups" xml:space="preserve">
         <source>Could not preserve the OBJ mesh groups</source>
         <target state="translated">Impossible de conserver les groupes de maillages du fichier OBJ</target>
+      </trans-unit>
+      <trans-unit id="Couldn’t open the ZIP file: %@" xml:space="preserve">
+        <source>Couldn’t open the ZIP file: %@</source>
+        <target state="translated">Impossible d’ouvrir le fichier ZIP : %@</target>
+        <note>Sprite slices viewer: the ZIP archive could not be opened; the system’s reason follows</note>
+      </trans-unit>
+      <trans-unit id="Couldn’t read the image: %@" xml:space="preserve">
+        <source>Couldn’t read the image: %@</source>
+        <target state="translated">Impossible de lire l’image : %@</target>
+        <note>Sprite slices viewer: an image in the archive could not be read; the system’s reason follows</note>
       </trans-unit>
       <trans-unit id="Counterclockwise" xml:space="preserve">
         <source>Counterclockwise</source>
@@ -7623,6 +7735,16 @@ Sélectionnez-le dans la scène ou le gestionnaire de ressources.</target>
         <source>Delete selected scenes</source>
         <target state="translated">Supprimer les scènes sélectionnées</target>
         <note>A button that deletes the selected scenes.</note>
+      </trans-unit>
+      <trans-unit id="Delete “%@”? %@ seconds · %lld tracks. You can undo this change.|==|plural.one" xml:space="preserve">
+        <source>Delete “%@”? %@ seconds · %lld track. You can undo this change.</source>
+        <target state="translated">Supprimer « %@ » ? %@ secondes · %lld piste. Vous pouvez annuler cette modification.</target>
+        <note>Delete Animation confirmation: the animation's name, its length in seconds and how many tracks it has</note>
+      </trans-unit>
+      <trans-unit id="Delete “%@”? %@ seconds · %lld tracks. You can undo this change.|==|plural.other" xml:space="preserve">
+        <source>Delete “%@”? %@ seconds · %lld tracks. You can undo this change.</source>
+        <target state="translated">Supprimer « %@ » ? %@ secondes · %lld pistes. Vous pouvez annuler cette modification.</target>
+        <note>Delete Animation confirmation: the animation's name, its length in seconds and how many tracks it has</note>
       </trans-unit>
       <trans-unit id="Deleting scene…" xml:space="preserve">
         <source>Deleting scene…</source>
@@ -8122,23 +8244,23 @@ Sélectionnez-le dans la scène ou le gestionnaire de ressources.</target>
       </trans-unit>
       <trans-unit id="Expand %@" xml:space="preserve">
         <source>Expand %@</source>
-        <target state="translated">Développer %@</target>
+        <target state="translated">Déplier %@</target>
       </trans-unit>
       <trans-unit id="Expand %@, animation %@" xml:space="preserve">
         <source>Expand %@, animation %@</source>
-        <target state="translated">Développer %1$@, animation %2$@</target>
+        <target state="translated">Déplier %1$@, animation %2$@</target>
       </trans-unit>
       <trans-unit id="Expand All" xml:space="preserve">
         <source>Expand All</source>
-        <target state="translated">Tout développer</target>
+        <target state="translated">Tout déplier</target>
       </trans-unit>
       <trans-unit id="Expand All Targets" xml:space="preserve">
         <source>Expand All Targets</source>
-        <target state="translated">Développer toutes les cibles</target>
+        <target state="translated">Déplier toutes les cibles</target>
       </trans-unit>
       <trans-unit id="Expanded" xml:space="preserve">
         <source>Expanded</source>
-        <target state="translated">Développé</target>
+        <target state="translated">Déplié</target>
       </trans-unit>
       <trans-unit id="Explicit runtime export requires the qualified portable execution package" xml:space="preserve">
         <source>Explicit runtime export requires the qualified portable execution package</source>
@@ -8336,6 +8458,11 @@ Sélectionnez-le dans la scène ou le gestionnaire de ressources.</target>
         <source>Follow clip</source>
         <target state="translated">Suivre le clip</target>
       </trans-unit>
+      <trans-unit id="Food" xml:space="preserve">
+        <source>Food</source>
+        <target state="translated">Nourriture</target>
+        <note>Stencil library section</note>
+      </trans-unit>
       <trans-unit id="For best quality, three segments are recommended. (Review, Object Capture, 1st Segment)" xml:space="preserve">
         <source>For best quality, three segments are recommended.</source>
         <target state="translated">Pour une qualité optimale, trois segments sont recommandés.</target>
@@ -8380,6 +8507,16 @@ certaines parties du modèle final risquent de manquer.</target>
       <trans-unit id="Frame %@" xml:space="preserve">
         <source>Frame %@</source>
         <target state="translated">Image %@</target>
+      </trans-unit>
+      <trans-unit id="Frame %@ (off-grid)" xml:space="preserve">
+        <source>Frame %@ (off-grid)</source>
+        <target state="translated">Image %@ (hors grille)</target>
+        <note>Keyframe subtitle: a frame position between whole frames</note>
+      </trans-unit>
+      <trans-unit id="Frame %@ of %lld, %@ seconds, off grid" xml:space="preserve">
+        <source>Frame %@ of %lld, %@ seconds, off grid</source>
+        <target state="translated">Image %@ sur %lld, %@ secondes, hors grille</target>
+        <note>VoiceOver value of the time counter when the playhead is between whole frames</note>
       </trans-unit>
       <trans-unit id="Frame %lld already has a key" xml:space="preserve">
         <source>Frame %lld already has a key</source>
@@ -8567,6 +8704,11 @@ certaines parties du modèle final risquent de manquer.</target>
         <source>Heavy Bag</source>
         <target state="translated">Sac de frappe</target>
       </trans-unit>
+      <trans-unit id="Heightmaps" xml:space="preserve">
+        <source>Heightmaps</source>
+        <target state="translated">Cartes de hauteur</target>
+        <note>Stencil library section: height map images</note>
+      </trans-unit>
       <trans-unit id="Held" xml:space="preserve">
         <source>Held</source>
         <target state="translated">Maintenu</target>
@@ -8611,6 +8753,11 @@ certaines parties du modèle final risquent de manquer.</target>
       <trans-unit id="Hide Properties" xml:space="preserve">
         <source>Hide Properties</source>
         <target state="translated">Masquer les propriétés</target>
+      </trans-unit>
+      <trans-unit id="Hide keyboard" xml:space="preserve">
+        <source>Hide keyboard</source>
+        <target state="translated">Masquer le clavier</target>
+        <note>VoiceOver label of the key that hides the numeric keypad</note>
       </trans-unit>
       <trans-unit id="Hierarchy %lld points, properties %lld points" xml:space="preserve">
         <source>Hierarchy %lld points, properties %lld points</source>
@@ -8774,7 +8921,7 @@ certaines parties du modèle final risquent de manquer.</target>
       </trans-unit>
       <trans-unit id="Info" xml:space="preserve">
         <source>Info</source>
-        <target state="translated">Informations</target>
+        <target state="translated">Infos</target>
       </trans-unit>
       <trans-unit id="Inherited from %@" xml:space="preserve">
         <source>Inherited from %@</source>
@@ -9044,6 +9191,11 @@ certaines parties du modèle final risquent de manquer.</target>
       <trans-unit id="KHR_node_visibility.visible must be a boolean" xml:space="preserve">
         <source>KHR_node_visibility.visible must be a boolean</source>
         <target state="translated">KHR_node_visibility.visible doit être un booléen</target>
+      </trans-unit>
+      <trans-unit id="Karma Font" xml:space="preserve">
+        <source>Karma Font</source>
+        <target state="translated">Police Karma</target>
+        <note>Stencil library section: letters in the Karma typeface</note>
       </trans-unit>
       <trans-unit id="Keep Direction" xml:space="preserve">
         <source>Keep Direction</source>
@@ -9347,6 +9499,11 @@ Créez une animation et définissez des poses au fil du temps.</target>
         <source>Marker %@, frame %@</source>
         <target state="translated">Marqueur %@, image %@</target>
       </trans-unit>
+      <trans-unit id="Marker %lld" xml:space="preserve">
+        <source>Marker %lld</source>
+        <target state="translated">Marqueur %lld</target>
+        <note>Default name of a new timeline marker, numbered</note>
+      </trans-unit>
       <trans-unit id="Marker name" xml:space="preserve">
         <source>Marker name</source>
         <target state="translated">Nom du marqueur</target>
@@ -9402,6 +9559,11 @@ Créez une animation et définissez des poses au fil du temps.</target>
       <trans-unit id="Meshing Mode" xml:space="preserve">
         <source>Meshing Mode</source>
         <target state="translated">Mode de maillage</target>
+      </trans-unit>
+      <trans-unit id="Military" xml:space="preserve">
+        <source>Military</source>
+        <target state="translated">Militaire</target>
+        <note>Stencil library section</note>
       </trans-unit>
       <trans-unit id="Min" xml:space="preserve">
         <source>Min</source>
@@ -9635,6 +9797,11 @@ Créez une animation et définissez des poses au fil du temps.</target>
         <source>Multiple or unbound runtime execution scenarios cannot be combined implicitly</source>
         <target state="translated">Impossible de combiner implicitement plusieurs scénarios d’exécution ou des scénarios non liés</target>
       </trans-unit>
+      <trans-unit id="My Stencils" xml:space="preserve">
+        <source>My Stencils</source>
+        <target state="translated">Mes pochoirs</target>
+        <note>Stencil library section: stencils the user saved</note>
+      </trans-unit>
       <trans-unit id="Name" xml:space="preserve">
         <source>Name</source>
         <target state="translated">Nom</target>
@@ -9752,6 +9919,11 @@ Créez une animation et définissez des poses au fil du temps.</target>
         <source>Next Marker</source>
         <target state="translated">Marqueur suivant</target>
       </trans-unit>
+      <trans-unit id="Next field" xml:space="preserve">
+        <source>Next field</source>
+        <target state="translated">Champ suivant</target>
+        <note>VoiceOver label of the numeric keypad key that moves to the next field</note>
+      </trans-unit>
       <trans-unit id="Next key" xml:space="preserve">
         <source>Next key</source>
         <target state="translated">Image clé suivante</target>
@@ -9787,6 +9959,11 @@ Créez une animation et définissez des poses au fil du temps.</target>
       <trans-unit id="No earlier key" xml:space="preserve">
         <source>No earlier key</source>
         <target state="translated">Aucune image clé antérieure</target>
+      </trans-unit>
+      <trans-unit id="No images found in this ZIP file." xml:space="preserve">
+        <source>No images found in this ZIP file.</source>
+        <target state="translated">Aucune image trouvée dans ce fichier ZIP.</target>
+        <note>Sprite slices viewer: the ZIP archive has no images</note>
       </trans-unit>
       <trans-unit id="No keys at the playhead to copy" xml:space="preserve">
         <source>No keys at the playhead to copy</source>
@@ -9956,9 +10133,13 @@ Créez une animation et définissez des poses au fil du temps.</target>
         <source>On</source>
         <target state="translated">Activé</target>
       </trans-unit>
-      <trans-unit id="On, %lld selected" xml:space="preserve">
+      <trans-unit id="On, %lld selected|==|plural.one" xml:space="preserve">
         <source>On, %lld selected</source>
-        <target state="translated">Activé, sélection : %lld</target>
+        <target state="translated">Activé, %lld sélectionné</target>
+      </trans-unit>
+      <trans-unit id="On, %lld selected|==|plural.other" xml:space="preserve">
+        <source>On, %lld selected</source>
+        <target state="translated">Activé, %lld sélectionnés</target>
       </trans-unit>
       <trans-unit id="One or more destination frames are already occupied." xml:space="preserve">
         <source>One or more destination frames are already occupied.</source>
@@ -10006,6 +10187,11 @@ Créez une animation et définissez des poses au fil du temps.</target>
         <source>Open Scene in Mode</source>
         <target state="translated">Ouvrir la scène dans un mode</target>
         <note>Title of the intent to open a scene in a specific mode.</note>
+      </trans-unit>
+      <trans-unit id="Open Voxel Max and try again." xml:space="preserve">
+        <source>Open Voxel Max and try again.</source>
+        <target state="translated">Ouvrez Voxel Max et réessayez.</target>
+        <note>Shortcuts error: the action ran before a Voxel Max window was ready</note>
       </trans-unit>
       <trans-unit id="Open a project or create a new scene. Your recent projects will appear here." xml:space="preserve">
         <source>Open a project or create a new scene. Your recent projects will appear here.</source>
@@ -10138,6 +10324,26 @@ Créez une animation et définissez des poses au fil du temps.</target>
         <source>PICK</source>
         <target state="translated">CHOIX</target>
       </trans-unit>
+      <trans-unit id="Paint medieval keeps, timber houses, and gatehouses" xml:space="preserve">
+        <source>Paint medieval keeps, timber houses, and gatehouses</source>
+        <target state="translated">Peint des donjons médiévaux, des maisons à colombages et des châtelets</target>
+        <note>Tooltip of the Medieval art kit brush</note>
+      </trans-unit>
+      <trans-unit id="Paint modular containers, stairs, catwalks, and supports" xml:space="preserve">
+        <source>Paint modular containers, stairs, catwalks, and supports</source>
+        <target state="translated">Peint des conteneurs, escaliers, passerelles et supports modulaires</target>
+        <note>Tooltip of the Industrial art kit brush</note>
+      </trans-unit>
+      <trans-unit id="Paint picturesque modular buildings" xml:space="preserve">
+        <source>Paint picturesque modular buildings</source>
+        <target state="translated">Peint des bâtiments modulaires pittoresques</target>
+        <note>Tooltip of the Building art kit brush</note>
+      </trans-unit>
+      <trans-unit id="Paint with the %@ art kit" xml:space="preserve">
+        <source>Paint with the %@ art kit</source>
+        <target state="translated">Peint avec le kit créatif %@</target>
+        <note>Tooltip of an art kit brush: the kit's name</note>
+      </trans-unit>
       <trans-unit id="Palette Page" xml:space="preserve">
         <source>Palette Page</source>
         <target state="translated">Page de palette</target>
@@ -10161,7 +10367,7 @@ Créez une animation et définissez des poses au fil du temps.</target>
       </trans-unit>
       <trans-unit id="Pan/Rotate" xml:space="preserve">
         <source>Pan/Rotate</source>
-        <target state="translated">Déplacer/Rotation</target>
+        <target state="translated">Déplacement/Rotation</target>
         <note>Intro gestures row: pan with two fingers, rotate with one</note>
       </trans-unit>
       <trans-unit id="Pan: drag with two fingers on the trackpad, drag with the middle mouse button, or Control-drag with the right mouse button." xml:space="preserve">
@@ -10272,7 +10478,7 @@ Créez une animation et définissez des poses au fil du temps.</target>
       </trans-unit>
       <trans-unit id="Perform" xml:space="preserve">
         <source>Perform</source>
-        <target state="translated">Enregistrer</target>
+        <target state="translated">Capture</target>
       </trans-unit>
       <trans-unit id="Perform ready" xml:space="preserve">
         <source>Perform ready</source>
@@ -10338,6 +10544,11 @@ Créez une animation et définissez des poses au fil du temps.</target>
       <trans-unit id="Placed" xml:space="preserve">
         <source>Placed</source>
         <target state="translated">Placé</target>
+      </trans-unit>
+      <trans-unit id="Plants" xml:space="preserve">
+        <source>Plants</source>
+        <target state="translated">Plantes</target>
+        <note>Stencil library section</note>
       </trans-unit>
       <trans-unit id="Play %lld Times|==|plural.one" xml:space="preserve">
         <source>Play %lld Times</source>
@@ -11750,6 +11961,11 @@ Créez une animation et définissez des poses au fil du temps.</target>
         <source>Step</source>
         <target state="translated">Par paliers</target>
       </trans-unit>
+      <trans-unit id="Step %@" xml:space="preserve">
+        <source>Step %@</source>
+        <target state="translated">Pas %@</target>
+        <note>Numeric field button: the amount each nudge changes the value</note>
+      </trans-unit>
       <trans-unit id="Steps" xml:space="preserve">
         <source>Steps</source>
         <target state="translated">Étapes</target>
@@ -11873,6 +12089,11 @@ Créez une animation et définissez des poses au fil du temps.</target>
         <source>The Qubicle file has too many matrices (%u; maximum %@).</source>
         <target state="translated">Le fichier Qubicle contient trop de matrices (%u, maximum %@).</target>
       </trans-unit>
+      <trans-unit id="The VoxEdit animation doesn’t match its rig." xml:space="preserve">
+        <source>The VoxEdit animation doesn’t match its rig.</source>
+        <target state="translated">L’animation VoxEdit ne correspond pas à son squelette.</target>
+        <note>Import error dialog: a VoxEdit animation file was made for a different rig</note>
+      </trans-unit>
       <trans-unit id="The VoxEdit file ends unexpectedly." xml:space="preserve">
         <source>The VoxEdit file ends unexpectedly.</source>
         <target state="translated">Le fichier VoxEdit se termine de manière inattendue.</target>
@@ -11881,6 +12102,11 @@ Créez une animation et définissez des poses au fil du temps.</target>
         <source>The VoxEdit file is damaged (%@).</source>
         <target state="translated">Le fichier VoxEdit est endommagé (%@).</target>
       </trans-unit>
+      <trans-unit id="The action couldn’t be completed." xml:space="preserve">
+        <source>The action couldn’t be completed.</source>
+        <target state="translated">L’action n’a pas pu être effectuée.</target>
+        <note>Generic error message shown when an action fails for an internal reason</note>
+      </trans-unit>
       <trans-unit id="The actual glTF scene does not match its authored-native coordinate root" xml:space="preserve">
         <source>The actual glTF scene does not match its authored-native coordinate root</source>
         <target state="translated">La scène glTF réelle ne correspond pas à sa racine de coordonnées native créée</target>
@@ -11888,6 +12114,11 @@ Créez une animation et définissez des poses au fil du temps.</target>
       <trans-unit id="The animation already ends on its first pose" xml:space="preserve">
         <source>The animation already ends on its first pose</source>
         <target state="translated">L’animation se termine déjà sur sa première pose</target>
+      </trans-unit>
+      <trans-unit id="The animation data in this glTF file is damaged or incomplete." xml:space="preserve">
+        <source>The animation data in this glTF file is damaged or incomplete.</source>
+        <target state="translated">Les données d’animation de ce fichier glTF sont endommagées ou incomplètes.</target>
+        <note>Import error dialog: the animation data inside a glTF file failed validation</note>
       </trans-unit>
       <trans-unit id="The animation duration exceeds the movie timing range." xml:space="preserve">
         <source>The animation duration exceeds the movie timing range.</source>
@@ -11958,6 +12189,11 @@ Créez une animation et définissez des poses au fil du temps.</target>
 %@</source>
         <target state="translated">La modification a été enregistrée, mais son aperçu d’animation n’a pas pu être restauré.
 %@</target>
+      </trans-unit>
+      <trans-unit id="The editable animation in this glTF file doesn’t match its playback data." xml:space="preserve">
+        <source>The editable animation in this glTF file doesn’t match its playback data.</source>
+        <target state="translated">L’animation modifiable de ce fichier glTF ne correspond pas à ses données de lecture.</target>
+        <note>Import error dialog: a glTF file’s editable animation and its playable animation disagree</note>
       </trans-unit>
       <trans-unit id="The explicitly selected glTF animation clip no longer exists" xml:space="preserve">
         <source>The explicitly selected glTF animation clip no longer exists</source>
@@ -12158,6 +12394,26 @@ Créez une animation et définissez des poses au fil du temps.</target>
         <source>This Pose</source>
         <target state="translated">Cette pose</target>
       </trans-unit>
+      <trans-unit id="This VoxEdit file is damaged or incomplete." xml:space="preserve">
+        <source>This VoxEdit file is damaged or incomplete.</source>
+        <target state="translated">Ce fichier VoxEdit est endommagé ou incomplet.</target>
+        <note>Import error dialog: a VoxEdit file has invalid or unreadable data</note>
+      </trans-unit>
+      <trans-unit id="This VoxEdit project is too large or complex to import." xml:space="preserve">
+        <source>This VoxEdit project is too large or complex to import.</source>
+        <target state="translated">Ce projet VoxEdit est trop volumineux ou trop complexe pour être importé.</target>
+        <note>Import error dialog: a VoxEdit project exceeds the size, file count, node or key limits</note>
+      </trans-unit>
+      <trans-unit id="This animation can’t be exported exactly as it plays in Voxel Max." xml:space="preserve">
+        <source>This animation can’t be exported exactly as it plays in Voxel Max.</source>
+        <target state="translated">Cette animation ne peut pas être exportée exactement telle qu’elle est lue dans Voxel Max.</target>
+        <note>Export error dialog: the exported glTF animation would not match the animation in the app</note>
+      </trans-unit>
+      <trans-unit id="This animation contains data Voxel Max can’t export." xml:space="preserve">
+        <source>This animation contains data Voxel Max can’t export.</source>
+        <target state="translated">Cette animation contient des données que Voxel Max ne peut pas exporter.</target>
+        <note>Export error dialog: the animation’s editable data can’t be converted for export</note>
+      </trans-unit>
       <trans-unit id="This animation's motion path could not be evaluated with the available preview inputs." xml:space="preserve">
         <source>This animation's motion path could not be evaluated with the available preview inputs.</source>
         <target state="translated">Impossible d’évaluer la trajectoire de cette animation avec les données d’aperçu disponibles.</target>
@@ -12165,6 +12421,16 @@ Créez une animation et définissez des poses au fil du temps.</target>
       <trans-unit id="This document's animations were made in a newer version of Voxel Max. They are kept as they are; update to play or edit them." xml:space="preserve">
         <source>This document's animations were made in a newer version of Voxel Max. They are kept as they are; update to play or edit them.</source>
         <target state="translated">Les animations de ce document ont été créées avec une version plus récente de Voxel Max. Elles sont conservées. Mettez Voxel Max à jour pour les lire ou les modifier.</target>
+      </trans-unit>
+      <trans-unit id="This glTF file is damaged or incomplete." xml:space="preserve">
+        <source>This glTF file is damaged or incomplete.</source>
+        <target state="translated">Ce fichier glTF est endommagé ou incomplet.</target>
+        <note>Error dialog: a glTF file’s node, skin or animation tables are malformed</note>
+      </trans-unit>
+      <trans-unit id="This glTF file’s animation controls objects in a way Voxel Max doesn’t support." xml:space="preserve">
+        <source>This glTF file’s animation controls objects in a way Voxel Max doesn’t support.</source>
+        <target state="translated">L’animation de ce fichier glTF contrôle les objets d’une manière que Voxel Max ne prend pas en charge.</target>
+        <note>Error dialog: a glTF animation writes object properties Voxel Max can’t track</note>
       </trans-unit>
       <trans-unit id="This glTF scene requires an animation execution capability that this importer does not implement: %@." xml:space="preserve">
         <source>This glTF scene requires an animation execution capability that this importer does not implement: %@.</source>
@@ -12259,6 +12525,11 @@ Créez une animation et définissez des poses au fil du temps.</target>
         <source>To create a model on device you need a minimum of %1$d images and a maximum of %2$d images.</source>
         <target state="translated">Pour créer un modèle sur l’appareil, il vous faut entre %1$d et %2$d images.</target>
         <note>Text to explain the photo limits in object capture.</note>
+      </trans-unit>
+      <trans-unit id="Toggle sign" xml:space="preserve">
+        <source>Toggle sign</source>
+        <target state="translated">Inverser le signe</target>
+        <note>VoiceOver label of the numeric keypad key that switches between positive and negative</note>
       </trans-unit>
       <trans-unit id="Too many materials" xml:space="preserve">
         <source>Too many materials</source>
@@ -12373,6 +12644,11 @@ Créez une animation et définissez des poses au fil du temps.</target>
       <trans-unit id="Turntable" xml:space="preserve">
         <source>Turntable</source>
         <target state="translated">Rotation sur plateau</target>
+      </trans-unit>
+      <trans-unit id="Turntable: %@" xml:space="preserve">
+        <source>Turntable: %@</source>
+        <target state="translated">Rotation sur plateau : %@</target>
+        <note>Exporter turntable button: the spin direction, or Off</note>
       </trans-unit>
       <trans-unit id="Turtle Island" xml:space="preserve">
         <source>Turtle Island</source>
@@ -12596,6 +12872,11 @@ Créez une animation et définissez des poses au fil du temps.</target>
         <target state="translated">Utiliser iCloud Drive / Voxel Max</target>
         <note>The title of a button that lets the user choose to use iCloud Drive for storing scenes.</note>
       </trans-unit>
+      <trans-unit id="VCR Font" xml:space="preserve">
+        <source>VCR Font</source>
+        <target state="translated">Police VCR</target>
+        <note>Stencil library section: letters in the VCR typeface</note>
+      </trans-unit>
       <trans-unit id="Value" xml:space="preserve">
         <source>Value</source>
         <target state="translated">Valeur</target>
@@ -12661,6 +12942,41 @@ Créez une animation et définissez des poses au fil du temps.</target>
       <trans-unit id="Voxel Max Scene render style." xml:space="preserve">
         <source>Voxel Max Scene render style.</source>
         <target state="translated">Style de rendu de la scène Voxel Max.</target>
+      </trans-unit>
+      <trans-unit id="Voxel Max can’t open this type of file." xml:space="preserve">
+        <source>Voxel Max can’t open this type of file.</source>
+        <target state="translated">Voxel Max ne peut pas ouvrir ce type de fichier.</target>
+        <note>Import error dialog: the chosen file’s format isn’t one Voxel Max can import</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t access this file." xml:space="preserve">
+        <source>Voxel Max couldn’t access this file.</source>
+        <target state="translated">Voxel Max n’a pas pu accéder à ce fichier.</target>
+        <note>Shortcuts error: a convert action received a file it can’t open</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t create the scene." xml:space="preserve">
+        <source>Voxel Max couldn’t create the scene.</source>
+        <target state="translated">Voxel Max n’a pas pu créer la scène.</target>
+        <note>Shortcuts error: the Create Voxel Max Scene action failed to make or open the new scene</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t process this animation." xml:space="preserve">
+        <source>Voxel Max couldn’t process this animation.</source>
+        <target state="translated">Voxel Max n’a pas pu traiter cette animation.</target>
+        <note>Error message shown when the animation engine rejects an animation during playback, import or export</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t read the dropped item." xml:space="preserve">
+        <source>Voxel Max couldn’t read the dropped item.</source>
+        <target state="translated">Voxel Max n’a pas pu lire l’élément déposé.</target>
+        <note>Import error dialog: a dragged or pasted item couldn’t be loaded as a file</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t read the objects in this glTF file." xml:space="preserve">
+        <source>Voxel Max couldn’t read the objects in this glTF file.</source>
+        <target state="translated">Voxel Max n’a pas pu lire les objets de ce fichier glTF.</target>
+        <note>Import error dialog: the object geometry in a glTF file can’t be read</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t run the animation in this glTF file." xml:space="preserve">
+        <source>Voxel Max couldn’t run the animation in this glTF file.</source>
+        <target state="translated">Voxel Max n’a pas pu exécuter l’animation de ce fichier glTF.</target>
+        <note>Import error dialog: the animation program inside a glTF file failed to start or run</note>
       </trans-unit>
       <trans-unit id="Voxel Max needs access to the VoxEdit project folder." xml:space="preserve">
         <source>Voxel Max needs access to the VoxEdit project folder.</source>
@@ -12848,12 +13164,17 @@ sans le retourner, ou « Retourner quand même ».</target>
       </trans-unit>
       <trans-unit id="collapsed" xml:space="preserve">
         <source>collapsed</source>
-        <target state="translated">condensé</target>
+        <target state="translated">replié</target>
       </trans-unit>
       <trans-unit id="color format" xml:space="preserve">
         <source>color format</source>
         <target state="translated">format de couleur</target>
         <note>Qubicle file header field</note>
+      </trans-unit>
+      <trans-unit id="copy" xml:space="preserve">
+        <source>copy</source>
+        <target state="translated">copie</target>
+        <note>Word added after a document's name when it is duplicated, as in “Castle copy” and “Castle copy 2”</note>
       </trans-unit>
       <trans-unit id="degrees" xml:space="preserve">
         <source>degrees</source>
@@ -12873,7 +13194,7 @@ sans le retourner, ou « Retourner quand même ».</target>
       </trans-unit>
       <trans-unit id="expanded" xml:space="preserve">
         <source>expanded</source>
-        <target state="translated">développé</target>
+        <target state="translated">déplié</target>
       </trans-unit>
       <trans-unit id="external runtime geometry missing for %@" xml:space="preserve">
         <source>external runtime geometry missing for %@</source>
@@ -13204,6 +13525,11 @@ sans le retourner, ou « Retourner quand même ».</target>
         <source>z-axis orientation</source>
         <target state="translated">orientation de l’axe z</target>
         <note>Qubicle file header field</note>
+      </trans-unit>
+      <trans-unit id="“%@” isn’t in the ZIP file." xml:space="preserve">
+        <source>“%@” isn’t in the ZIP file.</source>
+        <target state="translated">« %@ » ne figure pas dans le fichier ZIP.</target>
+        <note>Sprite slices viewer: an image the sheet lists is missing from the archive</note>
       </trans-unit>
       <trans-unit id="↻ %@–%@f" xml:space="preserve">
         <source>↻ %@–%@f</source>
@@ -13616,12 +13942,12 @@ sans le retourner, ou « Retourner quand même ».</target>
       </trans-unit>
       <trans-unit id="Oq7-fO-Vdt.normalTitle" xml:space="preserve">
         <source>Material #1</source>
-        <target state="translated">Matériau n° 1</target>
+        <target state="translated">Matériau nº 1</target>
         <note>Class = "VXButton"; normalTitle = "Material #1"; ObjectID = "Oq7-fO-Vdt";</note>
       </trans-unit>
       <trans-unit id="r4p-Vo-s0X.normalTitle" xml:space="preserve">
         <source>Material #1</source>
-        <target state="translated">Matériau n° 1</target>
+        <target state="translated">Matériau nº 1</target>
         <note>Class = "UIButton"; normalTitle = "Material #1"; ObjectID = "r4p-Vo-s0X";</note>
       </trans-unit>
     </body>
@@ -13858,7 +14184,7 @@ sans le retourner, ou « Retourner quand même ».</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.MoveToFrame" xml:space="preserve">
         <source>Move Selected Keys to Frame</source>
-        <target state="translated">Déplacer les images clés sélectionnées</target>
+        <target state="translated">Déplacer les images clés sélectionnées vers une image</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.Retime" xml:space="preserve">
         <source>Change Timing of Selected Keys</source>
@@ -13950,7 +14276,7 @@ Continuez la modification ou fermez le document et poursuivez à partir de la co
         <source>“%@” couldn’t be saved where it is stored, and no recovery copy could be written.
 Keep editing, or close anyway and lose the unsaved changes.</source>
         <target state="translated">Impossible d’enregistrer « %@ » à son emplacement actuel ou de créer une copie de récupération.
-Continuez la modification ou fermez quand même et perdez les modifications non enregistrées.</target>
+Continuez la modification ou fermez quand même, en perdant les modifications non enregistrées.</target>
       </trans-unit>
       <trans-unit id="Alert.Document.SaveFailed.OutdatedMessage" xml:space="preserve">
         <source>“%1$@” couldn’t be saved where it is stored.
@@ -14508,7 +14834,7 @@ Ces fichiers n’ont pas pu être récupérés : %@</target>
 💡Tap to switch to another &lt;bold&gt;Range&lt;/bold&gt; type.</source>
         <target state="translated">💡Maintenez la touche &lt;bold&gt;Majuscule&lt;/bold&gt; pour ajuster la plage de couleurs.
 💡Avec un périphérique sensible à la pression, la plage s’ajuste pendant le dessin.
-💡Touchez pour changer le type de &lt;bold&gt;plage&lt;/bold&gt;.</target>
+💡Cliquez pour changer le type de &lt;bold&gt;plage&lt;/bold&gt;.</target>
       </trans-unit>
       <trans-unit id="VXColorRangeType.ToolTip.Low.iOS" xml:space="preserve">
         <source>💡Swipe over the palette active selection to tweak the color range.
@@ -14568,7 +14894,7 @@ Ces fichiers n’ont pas pu être récupérés : %@</target>
       </trans-unit>
       <trans-unit id="VXColorTool.Button.Randomize" xml:space="preserve">
         <source>Shuffle</source>
-        <target state="translated">Mélanger</target>
+        <target state="translated">Ordre aléatoire</target>
       </trans-unit>
       <trans-unit id="VXColorTool.Button.Reset" xml:space="preserve">
         <source>Reset</source>
@@ -14584,7 +14910,7 @@ Ces fichiers n’ont pas pu être récupérés : %@</target>
       </trans-unit>
       <trans-unit id="VXColorTool.Randomize" xml:space="preserve">
         <source>Shuffled</source>
-        <target state="translated">Couleurs mélangées</target>
+        <target state="translated">Ordre aléatoire appliqué</target>
       </trans-unit>
       <trans-unit id="VXColorTool.Reset" xml:space="preserve">
         <source>Colors Reset</source>
@@ -14812,11 +15138,11 @@ Ces fichiers n’ont pas pu être récupérés : %@</target>
       </trans-unit>
       <trans-unit id="VXComposeType.Select.Color.Contract" xml:space="preserve">
         <source>Select Color - Contract</source>
-        <target state="translated">Contracter la sélection de couleur</target>
+        <target state="translated">Sélectionner la couleur - Contracter</target>
       </trans-unit>
       <trans-unit id="VXComposeType.Select.Color.Expand" xml:space="preserve">
         <source>Select Color - Expand</source>
-        <target state="translated">Étendre la sélection de couleur</target>
+        <target state="translated">Sélectionner la couleur - Étendre</target>
       </trans-unit>
       <trans-unit id="VXComposeType.Select.Color.Instances" xml:space="preserve">
         <source>Select All Clones - Color</source>
@@ -16416,7 +16742,7 @@ Ces fichiers n’ont pas pu être récupérés : %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Asset.CollapseAll" xml:space="preserve">
         <source>Collapse All</source>
-        <target state="translated">Tout condenser</target>
+        <target state="translated">Tout replier</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Asset.Copy" xml:space="preserve">
         <source>Copy…</source>
@@ -16488,7 +16814,7 @@ Ces fichiers n’ont pas pu être récupérés : %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Asset.ExpandAll" xml:space="preserve">
         <source>Expand All</source>
-        <target state="translated">Tout développer</target>
+        <target state="translated">Tout déplier</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Asset.Filter" xml:space="preserve">
         <source>Filter…</source>
@@ -17244,11 +17570,11 @@ Ces fichiers n’ont pas pu être récupérés : %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Hints" xml:space="preserve">
         <source>Info</source>
-        <target state="translated">Informations</target>
+        <target state="translated">Infos</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Hints.Learn" xml:space="preserve">
         <source>Info - Learn</source>
-        <target state="translated">Informations - Apprendre</target>
+        <target state="translated">Infos - Apprendre</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Hints.Mode.Hover" xml:space="preserve">
         <source>On Hover</source>
@@ -17268,11 +17594,11 @@ Ces fichiers n’ont pas pu être récupérés : %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Hints.Off" xml:space="preserve">
         <source>Info - Off</source>
-        <target state="translated">Informations - Désactivées</target>
+        <target state="translated">Infos - Désactivées</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Hints.On" xml:space="preserve">
         <source>Info - On</source>
-        <target state="translated">Informations - Activées</target>
+        <target state="translated">Infos - Activées</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Import.AnimatedScenes" xml:space="preserve">
         <source>Animated Scenes</source>
@@ -17468,7 +17794,7 @@ Ces fichiers n’ont pas pu être récupérés : %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Menu.Title.Presenter.Record" xml:space="preserve">
         <source>Record</source>
-        <target state="translated">Enregistrer</target>
+        <target state="translated">Capturer</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Menu.Title.Presenter.Share" xml:space="preserve">
         <source>AR</source>
@@ -17616,7 +17942,7 @@ Ces fichiers n’ont pas pu être récupérés : %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Menu.Title.View.Appearance.Light" xml:space="preserve">
         <source>Appearance - Light</source>
-        <target state="translated">Apparence - Claire</target>
+        <target state="translated">Apparence - Clair</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Menu.Title.View.Appearance.System" xml:space="preserve">
         <source>Appearance - Auto</source>
@@ -17912,7 +18238,7 @@ Ces fichiers n’ont pas pu être récupérés : %@</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Presenter.Record" xml:space="preserve">
         <source>Record</source>
-        <target state="translated">Enregistrer</target>
+        <target state="translated">Capturer</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Presenter.Recorder.Control" xml:space="preserve">
         <source>Recorder Control</source>
@@ -20406,7 +20732,7 @@ Ces fichiers n’ont pas pu être récupérés : %@</target>
       </trans-unit>
       <trans-unit id="CONTROL_CUBE_STYLE" xml:space="preserve">
         <source>Control Cube Style</source>
-        <target state="translated">Style du cube de navigation</target>
+        <target state="translated">Style du cube de vue</target>
       </trans-unit>
       <trans-unit id="CONTROL_CUBE_STYLE_COLORED" xml:space="preserve">
         <source>Colored</source>
@@ -20890,7 +21216,7 @@ Ces fichiers n’ont pas pu être récupérés : %@</target>
       </trans-unit>
       <trans-unit id="PRESENTER_ENABLED_HELPERS_NONE" xml:space="preserve">
         <source>Off</source>
-        <target state="translated">Désactivé</target>
+        <target state="translated">Désactivées</target>
       </trans-unit>
       <trans-unit id="PRESENTER_ENABLED_HELPERS_PRIMARY" xml:space="preserve">
         <source>Primary</source>
@@ -20938,7 +21264,7 @@ Ces fichiers n’ont pas pu être récupérés : %@</target>
       </trans-unit>
       <trans-unit id="PRIMARY_TOOLS_VISUALIZERS.NONE" xml:space="preserve">
         <source>Off</source>
-        <target state="translated">Désactivé</target>
+        <target state="translated">Désactivées</target>
       </trans-unit>
       <trans-unit id="PRIMARY_TOOLS_VISUALIZERS.POINTER" xml:space="preserve">
         <source>Affected Area</source>
