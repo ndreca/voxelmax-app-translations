@@ -36,3 +36,38 @@ jobs:
             echo
             echo "Download **translation-packs** from the Artifacts list at the bottom of [this run's summary](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}) and unzip it. Send \`<language>.vmaxlang\` to your iPhone, iPad or Mac with AirDrop, Files or Mail, open it, and choose **Preview**. See [CONTRIBUTING.md](${{ github.server_url }}/${{ github.repository }}/blob/main/CONTRIBUTING.md#see-your-translation-in-the-app) for details."
           } >> "$GITHUB_STEP_SUMMARY"
+  publish:
+    if: github.event_name == 'push'
+    needs: packs
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: packs-latest
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: translation-packs
+          path: dist
+      - name: Update the packs-latest release
+        run: |
+          if gh api "repos/$GH_REPO/git/refs/tags/packs-latest" >/dev/null 2>&1; then
+            gh api -X PATCH "repos/$GH_REPO/git/refs/tags/packs-latest" -f sha="$GITHUB_SHA" -F force=true >/dev/null
+          else
+            gh api "repos/$GH_REPO/git/refs" -f ref=refs/tags/packs-latest -f sha="$GITHUB_SHA" >/dev/null
+          fi
+          short=$(echo "$GITHUB_SHA" | cut -c1-7)
+          notes="Ready-to-try translation packs for every language, built from main at $short. Download the \`.vmaxlang\` file for your language, send it to your iPhone, iPad or Mac with AirDrop, Files or Mail, open it, and choose **Preview**. This release is rebuilt every time main changes. See [CONTRIBUTING.md](https://github.com/$GH_REPO/blob/main/CONTRIBUTING.md#see-your-translation-in-the-app)."
+          if gh release view packs-latest >/dev/null 2>&1; then
+            gh release edit packs-latest --title "Latest translation packs" --notes "$notes"
+          else
+            gh release create packs-latest --title "Latest translation packs" --notes "$notes" --verify-tag
+          fi
+          gh release upload packs-latest dist/*.vmaxlang --clobber
+          for asset in $(gh release view packs-latest --json assets --jq '.assets[].name'); do
+            [ -f "dist/$asset" ] || gh release delete-asset packs-latest "$asset" --yes
+          done

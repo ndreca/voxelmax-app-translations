@@ -2,6 +2,8 @@
 
 The words in [Voxel Max](https://voxelmax.com), the voxel art and animation app for iPhone, iPad and Mac, in every language it speaks. Anyone can propose a better translation or a new language here. Reviewed changes ship with the next release of the app, and every pull request builds a pack you can open in Voxel Max to see your wording before then.
 
+**Try a language now:** download its `.vmaxlang` file from [Latest translation packs](https://github.com/ndreca/voxelmax-app-translations/releases/tag/packs-latest) and open it on your iPhone, iPad or Mac. It needs Voxel Max 1.5.59 or later. [CONTRIBUTING.md](CONTRIBUTING.md#see-your-translation-in-the-app) explains the preview.
+
 To contribute, read [CONTRIBUTING.md](CONTRIBUTING.md). In short: edit the `<target>` of a string in your language's file, run `python3 tools/check.py languages/<code>.xliff`, and open a pull request with signed-off commits.
 
 ## Languages

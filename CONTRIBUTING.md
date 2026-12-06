@@ -88,19 +88,26 @@ Then:
 
 ## See your translation in the app
 
-Every pull request builds a translation pack for each language, so you can see your wording on your own device before it ships.
+Packs for every language, built from `main`, are always on the [Latest translation packs](https://github.com/ndreca/voxelmax-app-translations/releases/tag/packs-latest) release. Every pull request also builds packs with its own changes, so you can see your wording on your own device before it merges.
 
 Previewing needs Voxel Max 1.5.59 or later.
 
-1. In the checks list at the bottom of your pull request, choose **Details** next to **Check and build translation packs**.
-2. Choose **Summary** in the sidebar, then download **translation-packs** from **Artifacts** at the bottom of the page. You need to be signed in to GitHub.
-3. Unzip it. It holds one `<code>.vmaxlang` file per language.
-4. Send `<code>.vmaxlang` to your iPhone, iPad or Mac with AirDrop, Files or Mail.
-5. Open the file. Voxel Max asks "Preview Polski · Polish Translation?" (with your language's name). Choose **Preview**.
+1. Download `<code>.vmaxlang` for your language:
+   - **What's on `main`:** from the [Latest translation packs](https://github.com/ndreca/voxelmax-app-translations/releases/tag/packs-latest) release.
+   - **Your pull request:** in its checks list, choose **Details** next to **Check and build translation packs**, then **Summary**, and download **translation-packs** from **Artifacts** at the bottom of the page (you need to be signed in to GitHub). Unzip it; it holds one `<code>.vmaxlang` file per language.
+2. Send the file to your iPhone, iPad or Mac with AirDrop, Files or Mail.
+3. Open the file. Voxel Max asks "Preview Polski · Polish Translation?" (with your language's name) and shows how many strings the pack translates. Choose **Preview**.
+4. Close and reopen Voxel Max (on a Mac, choose **Relaunch Now**). The app then shows the pack's wording.
 
-You can also open a pack from inside the app: **Settings → General → Preview a Translation…**
+You can also add a pack from inside the app: **Settings → General → Preview a Translation…**
 
-While you preview, a banner on every screen names the language. Its menu has **Stop Preview**, **Highlight Untranslated** (marks text still showing the shipped wording) and **Show Issues** (lists strings left out because they failed the checks). Nothing is saved: the preview ends when you stop it or quit the app. It works for languages Voxel Max doesn't ship yet.
+The pack stays installed until you remove it, and works for languages Voxel Max doesn't ship yet. A banner on every screen names the language. Its menu has:
+
+- **Highlight Untranslated:** marks text still showing the shipped wording with ⟦ ⟧.
+- **Show Issues:** lists strings left out because they failed the checks, for example a missing or changed placeholder.
+- **Remove Translation Pack:** removes the pack.
+
+Highlight Untranslated and Remove Translation Pack take effect the next time Voxel Max opens. Opening a second pack replaces the first. If Voxel Max closes unexpectedly while a pack is active, it removes the pack the next time it opens and tells you.
 
 To build a pack on your computer instead:
 
