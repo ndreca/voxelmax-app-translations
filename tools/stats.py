@@ -37,13 +37,13 @@ def table():
         code = path.stem
         total, translated, signed_off = counts(path)
         known = code in LANGUAGES
-        rows.append((-translated / total if total else 0, english_name(code) if known else code, native_name(code) if known else "", code, total, translated, signed_off))
+        rows.append((english_name(code) if known else code, native_name(code) if known else "", code, total, translated, signed_off))
     rows.sort()
     lines = [
         "| Language | Native name | File | Translated | Reviewed by a native speaker |",
         "| --- | --- | --- | ---: | ---: |",
     ]
-    for _, name, native, code, total, translated, signed_off in rows:
+    for name, native, code, total, translated, signed_off in rows:
         lines.append(f"| {name} | {native} | [`languages/{code}.xliff`](languages/{code}.xliff) | {percent(translated, total)} | {percent(signed_off, total)} |")
     return "\n".join(lines)
 
