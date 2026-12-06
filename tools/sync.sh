@@ -11,7 +11,8 @@ case $CMD in
     VERSION=$(sed -n 's/^MARKETING_VERSION *= *//p' $APP/Config.xcconfig)
     COMMIT=$(git -C $APP rev-parse --short=9 HEAD)
     print "{\n  \"appVersion\": \"$VERSION\",\n  \"appCommit\": \"$COMMIT\"\n}" > $REPO/source.json
-    python3 $REPO/tools/english.py ;;
+    python3 $REPO/tools/english.py
+    python3 $REPO/tools/check.py ;;
   import)
     FILE=${3:?$(usage)}
     ARGS=()

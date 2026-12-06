@@ -204,6 +204,11 @@
         <source>Image Files</source>
         <target state="translated">Fișiere imagine</target>
       </trans-unit>
+      <trans-unit id="Voxel Max Translation Pack" xml:space="preserve">
+        <source>Voxel Max Translation Pack</source>
+        <target state="needs-review-translation">Pachet de traducere Voxel Max</target>
+        <note>Document type name for a translation pack file (.vmaxlang)</note>
+      </trans-unit>
     </body>
   </file>
   <file original="App" source-language="en" target-language="ro" datatype="plaintext">
@@ -253,6 +258,16 @@
       <trans-unit id="%@ %@%@, %@, %@%@%@" xml:space="preserve">
         <source>%@ %@%@, %@, %@%@%@</source>
         <target state="translated">%@ %@%@, %@, %@%@%@</target>
+      </trans-unit>
+      <trans-unit id="%@ (Preview)" xml:space="preserve">
+        <source>%@ (Preview)</source>
+        <target state="needs-review-translation">%@ (previzualizare)</target>
+        <note>Settings value for Language while a translation is previewed, as in “Polski (Preview)”</note>
+      </trans-unit>
+      <trans-unit id="%@ (System)" xml:space="preserve">
+        <source>%@ (System)</source>
+        <target state="translated">%@ (sistem)</target>
+        <note>Settings value for Language when Voxel Max follows the system language, as in “English (System)”</note>
       </trans-unit>
       <trans-unit id="%@ - %@" xml:space="preserve">
         <source>%1$@ - %2$@</source>
@@ -6942,6 +6957,11 @@
         <target state="translated">membrană-fustă vest</target>
         <note>Name of a part, group or clip in the bundled scenes; numbers after it are kept. Context: Animated Scenes: Tidepool Octopus Box › web-skirt</note>
       </trans-unit>
+      <trans-unit id="By %@" xml:space="preserve">
+        <source>By %@</source>
+        <target state="needs-review-translation">De %@</target>
+        <note>Translation pack sheet: who made the pack; the argument is a list of names</note>
+      </trans-unit>
       <trans-unit id="Bézier" xml:space="preserve">
         <source>Bézier</source>
         <target state="translated">Bézier</target>
@@ -7031,6 +7051,11 @@
         <source>Can‘t find your object. It should be larger than 3 in (8 cm) in each dimension.</source>
         <target state="translated">Obiectul nu poate fi găsit. Trebuie să aibă peste 8 cm pe fiecare dimensiune.</target>
         <note>Feedback message when detection has failed.</note>
+      </trans-unit>
+      <trans-unit id="Can’t Preview This File" xml:space="preserve">
+        <source>Can’t Preview This File</source>
+        <target state="needs-review-translation">Fișierul nu poate fi previzualizat</target>
+        <note>Translation preview: title when a file can't be loaded</note>
       </trans-unit>
       <trans-unit id="Capture Help (Help, Object Capture)" xml:space="preserve">
         <source>Capture Help</source>
@@ -7163,6 +7188,11 @@
       <trans-unit id="Child particle %@ needs an unambiguous packaged emitter in its owner's particles directory." xml:space="preserve">
         <source>Child particle %@ needs an unambiguous packaged emitter in its owner's particles directory.</source>
         <target state="translated">Particula copil %@ necesită un emițător neambiguu, inclus în pachet, în dosarul de particule al proprietarului.</target>
+      </trans-unit>
+      <trans-unit id="Choose Folder" xml:space="preserve">
+        <source>Choose Folder</source>
+        <target state="translated">Alegeți dosarul</target>
+        <note>Title and button of the notice asking for the folder that holds a model’s separate data files.</note>
       </trans-unit>
       <trans-unit id="Choose Object" xml:space="preserve">
         <source>Choose Object</source>
@@ -7333,6 +7363,21 @@ Selectați-l în scenă sau în Managerul de resurse.</target>
       <trans-unit id="Close Editor" xml:space="preserve">
         <source>Close Editor</source>
         <target state="translated">Închideți editorul</target>
+      </trans-unit>
+      <trans-unit id="Close and reopen Voxel Max to apply this change." xml:space="preserve">
+        <source>Close and reopen Voxel Max to apply this change.</source>
+        <target state="needs-review-translation">Închideți și redeschideți Voxel Max pentru a aplica această modificare.</target>
+        <note>iPhone and iPad: a translation preview option takes effect after reopening the app</note>
+      </trans-unit>
+      <trans-unit id="Close and reopen Voxel Max to show its own text again." xml:space="preserve">
+        <source>Close and reopen Voxel Max to show its own text again.</source>
+        <target state="needs-review-translation">Închideți și redeschideți Voxel Max pentru a afișa din nou textele proprii.</target>
+        <note>iPhone and iPad: removing the translation pack takes effect after reopening the app</note>
+      </trans-unit>
+      <trans-unit id="Close and reopen Voxel Max to use %@." xml:space="preserve">
+        <source>Close and reopen Voxel Max to use %@.</source>
+        <target state="needs-review-translation">Închideți și redeschideți Voxel Max pentru a utiliza %@.</target>
+        <note>iPhone and iPad: the translation pack takes effect after reopening the app; the argument is the language name</note>
       </trans-unit>
       <trans-unit id="Close animation editor" xml:space="preserve">
         <source>Close animation editor</source>
@@ -8316,6 +8361,11 @@ Selectați-l în scenă sau în Managerul de resurse.</target>
         <target state="translated">Timp estimat rămas: %@</target>
         <note>Estimated processing time it takes to reconstruct the object.</note>
       </trans-unit>
+      <trans-unit id="Every phrase in this pack passed the checks." xml:space="preserve">
+        <source>Every phrase in this pack passed the checks.</source>
+        <target state="needs-review-translation">Toate textele din acest pachet au trecut verificările.</target>
+        <note>Translation preview issues list: no problems</note>
+      </trans-unit>
       <trans-unit id="Execute ${command}" xml:space="preserve">
         <source>Execute ${command}</source>
         <target state="translated">Executați ${command}</target>
@@ -8686,6 +8736,11 @@ final poate avea zone lipsă.</target>
         <source>GenAI VMAX Scene</source>
         <target state="translated">Scenă VMAX cu IA generativă</target>
       </trans-unit>
+      <trans-unit id="General" xml:space="preserve">
+        <source>General</source>
+        <target state="translated">General</target>
+        <note>Settings section title: the first section, holding the app language</note>
+      </trans-unit>
       <trans-unit id="Generated native glTF geometry contains a zero direction" xml:space="preserve">
         <source>Generated native glTF geometry contains a zero direction</source>
         <target state="translated">Geometria glTF nativă generată conține o direcție nulă</target>
@@ -8857,6 +8912,11 @@ final poate avea zone lipsă.</target>
         <source>Hierarchy %lld points, properties %lld points</source>
         <target state="translated">Ierarhie: %lld, proprietăți: %lld (puncte)</target>
       </trans-unit>
+      <trans-unit id="Highlight Untranslated" xml:space="preserve">
+        <source>Highlight Untranslated</source>
+        <target state="needs-review-translation">Evidențiați textul netradus</target>
+        <note>Banner menu toggle: mark text that still shows the shipped wording</note>
+      </trans-unit>
       <trans-unit id="Hinge" xml:space="preserve">
         <source>Hinge</source>
         <target state="translated">Balama</target>
@@ -8956,6 +9016,11 @@ final poate avea zone lipsă.</target>
         <source>Import Without These Animations</source>
         <target state="translated">Importați fără aceste animații</target>
         <note>Title of an alert that appears when the user tries to import an animation that has a name that is already in use.</note>
+      </trans-unit>
+      <trans-unit id="Import a .glb File Instead" xml:space="preserve">
+        <source>Import a .glb File Instead</source>
+        <target state="translated">Importați în schimb un fișier .glb</target>
+        <note>Title of the notice shown when a .gltf file’s separate data files can’t be read.</note>
       </trans-unit>
       <trans-unit id="Import to Foundry" xml:space="preserve">
         <source>Import to Foundry</source>
@@ -9412,10 +9477,20 @@ final poate avea zone lipsă.</target>
         <source>Keys mode</source>
         <target state="translated">Mod chei</target>
       </trans-unit>
+      <trans-unit id="Language" xml:space="preserve">
+        <source>Language</source>
+        <target state="translated">Limbă</target>
+        <note>Settings row title: the language Voxel Max is shown in</note>
+      </trans-unit>
       <trans-unit id="Last Opened" xml:space="preserve">
         <source>Last Opened</source>
         <target state="translated">Ultima deschidere</target>
         <note>The title of the last opened sort order.</note>
+      </trans-unit>
+      <trans-unit id="Later" xml:space="preserve">
+        <source>Later</source>
+        <target state="needs-review-translation">Mai târziu</target>
+        <note>Button that postpones a relaunch</note>
       </trans-unit>
       <trans-unit id="Later 1 Frame" xml:space="preserve">
         <source>Later 1 Frame</source>
@@ -9424,6 +9499,11 @@ final poate avea zone lipsă.</target>
       <trans-unit id="Later 10 Frames" xml:space="preserve">
         <source>Later 10 Frames</source>
         <target state="translated">Cu 10 cadre mai târziu</target>
+      </trans-unit>
+      <trans-unit id="Layout stays left-to-right in preview." xml:space="preserve">
+        <source>Layout stays left-to-right in preview.</source>
+        <target state="needs-review-translation">În previzualizare, aspectul rămâne de la stânga la dreapta.</target>
+        <note>Translation pack sheet: right-to-left languages show their text, but the layout is not mirrored</note>
       </trans-unit>
       <trans-unit id="Leave blank, or enter a whole number from 0 to 1000" xml:space="preserve">
         <source>Leave blank, or enter a whole number from 0 to 1000</source>
@@ -9448,6 +9528,11 @@ final poate avea zone lipsă.</target>
       <trans-unit id="Limb End" xml:space="preserve">
         <source>Limb End</source>
         <target state="translated">Capătul membrului</target>
+      </trans-unit>
+      <trans-unit id="Line breaks differ from the English." xml:space="preserve">
+        <source>Line breaks differ from the English.</source>
+        <target state="needs-review-translation">Întreruperile de rând diferă de cele din engleză.</target>
+        <note>Translation preview: why a translated string was skipped</note>
       </trans-unit>
       <trans-unit id="Linear" xml:space="preserve">
         <source>Linear</source>
@@ -9542,6 +9627,11 @@ final poate avea zone lipsă.</target>
         <source>MOVE PLAYHEAD</source>
         <target state="translated">MUTAȚI CAPUL DE REDARE</target>
       </trans-unit>
+      <trans-unit id="Made for Voxel Max %@. Phrases added since then show the shipped text." xml:space="preserve">
+        <source>Made for Voxel Max %@. Phrases added since then show the shipped text.</source>
+        <target state="needs-review-translation">Creat pentru Voxel Max %@. Textele adăugate ulterior apar în varianta inclusă în aplicație.</target>
+        <note>Translation pack sheet: the pack is older than the app; the argument is a version number</note>
+      </trans-unit>
       <trans-unit id="MagicaVoxel" xml:space="preserve">
         <source>MagicaVoxel</source>
         <target state="translated">MagicaVoxel</target>
@@ -9605,6 +9695,11 @@ Creați o animație, apoi setați posturi în timp.</target>
       <trans-unit id="Markers" xml:space="preserve">
         <source>Markers</source>
         <target state="translated">Marcaje</target>
+      </trans-unit>
+      <trans-unit id="Markup tags differ from the English." xml:space="preserve">
+        <source>Markup tags differ from the English.</source>
+        <target state="needs-review-translation">Etichetele de marcare diferă de cele din engleză.</target>
+        <note>Translation preview: why a translated string was skipped</note>
       </trans-unit>
       <trans-unit id="Max" xml:space="preserve">
         <source>Max</source>
@@ -10310,6 +10405,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <target state="translated">Deschideți scena într-un mod</target>
         <note>Title of the intent to open a scene in a specific mode.</note>
       </trans-unit>
+      <trans-unit id="Open System Settings › General › Language &amp; Region, then choose Voxel Max under Applications." xml:space="preserve">
+        <source>Open System Settings › General › Language &amp; Region, then choose Voxel Max under Applications.</source>
+        <target state="translated">Deschideți Configurări sistem › General › Limbă și regiune și alegeți Voxel Max la Aplicații.</target>
+        <note>Settings footer under Language on Mac when System Settings could not be opened</note>
+      </trans-unit>
       <trans-unit id="Open Voxel Max and try again." xml:space="preserve">
         <source>Open Voxel Max and try again.</source>
         <target state="translated">Deschideți Voxel Max și încercați din nou.</target>
@@ -10667,6 +10767,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>Placed</source>
         <target state="translated">Plasat</target>
       </trans-unit>
+      <trans-unit id="Placeholders differ from the English." xml:space="preserve">
+        <source>Placeholders differ from the English.</source>
+        <target state="needs-review-translation">Substituenții diferă de cei din engleză.</target>
+        <note>Translation preview: why a translated string was skipped</note>
+      </trans-unit>
       <trans-unit id="Plants" xml:space="preserve">
         <source>Plants</source>
         <target state="translated">Plante</target>
@@ -10877,6 +10982,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>Preview</source>
         <target state="translated">Previzualizare</target>
       </trans-unit>
+      <trans-unit id="Preview %@ Translation?" xml:space="preserve">
+        <source>Preview %@ Translation?</source>
+        <target state="needs-review-translation">Previzualizați traducerea „%@”?</target>
+        <note>Translation pack sheet title; the argument is the language name, as in “Polski · Polish”</note>
+      </trans-unit>
       <trans-unit id="Preview Range" xml:space="preserve">
         <source>Preview Range</source>
         <target state="translated">Interval de previzualizare</target>
@@ -10884,6 +10994,11 @@ Creați o animație, apoi setați posturi în timp.</target>
       <trans-unit id="Preview Whole Animation" xml:space="preserve">
         <source>Preview Whole Animation</source>
         <target state="translated">Previzualizați toată animația</target>
+      </trans-unit>
+      <trans-unit id="Preview a Translation…" xml:space="preserve">
+        <source>Preview a Translation…</source>
+        <target state="needs-review-translation">Previzualizați o traducere…</target>
+        <note>Settings button: load a translation pack to see the app in that wording</note>
       </trans-unit>
       <trans-unit id="Preview animation" xml:space="preserve">
         <source>Preview animation</source>
@@ -10901,6 +11016,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>Preview unavailable</source>
         <target state="translated">Previzualizare indisponibilă</target>
         <note>A description of a preview that is unavailable.</note>
+      </trans-unit>
+      <trans-unit id="Previewing %@" xml:space="preserve">
+        <source>Previewing %@</source>
+        <target state="needs-review-translation">Previzualizare: %@</target>
+        <note>Banner shown on every screen while a translation is previewed; the argument is the language name in that language</note>
       </trans-unit>
       <trans-unit id="Previous Key" xml:space="preserve">
         <source>Previous Key</source>
@@ -11105,6 +11225,26 @@ Creați o animație, apoi setați posturi în timp.</target>
         <target state="translated">Relativ la: %@</target>
         <note>Properties values are relative to this parent</note>
       </trans-unit>
+      <trans-unit id="Relaunch Now" xml:space="preserve">
+        <source>Relaunch Now</source>
+        <target state="needs-review-translation">Relansați acum</target>
+        <note>Button that quits and reopens Voxel Max on Mac</note>
+      </trans-unit>
+      <trans-unit id="Relaunch Voxel Max to apply this change." xml:space="preserve">
+        <source>Relaunch Voxel Max to apply this change.</source>
+        <target state="needs-review-translation">Relansați Voxel Max pentru a aplica această modificare.</target>
+        <note>Mac: a translation preview option takes effect after a relaunch</note>
+      </trans-unit>
+      <trans-unit id="Relaunch Voxel Max to show its own text again." xml:space="preserve">
+        <source>Relaunch Voxel Max to show its own text again.</source>
+        <target state="needs-review-translation">Relansați Voxel Max pentru a afișa din nou textele proprii.</target>
+        <note>Mac: removing the translation pack takes effect after a relaunch</note>
+      </trans-unit>
+      <trans-unit id="Relaunch Voxel Max to use %@." xml:space="preserve">
+        <source>Relaunch Voxel Max to use %@.</source>
+        <target state="needs-review-translation">Relansați Voxel Max pentru a utiliza %@.</target>
+        <note>Mac: the translation pack takes effect after a relaunch; the argument is the language name</note>
+      </trans-unit>
       <trans-unit id="Remove %@ key at frame %@" xml:space="preserve">
         <source>Remove %@ key at frame %@</source>
         <target state="translated">Eliminați cheia %@ de la cadrul %@</target>
@@ -11121,6 +11261,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>Remove Download</source>
         <target state="translated">Eliminați descărcarea</target>
         <note>A button that removes a download from the list of downloads.</note>
+      </trans-unit>
+      <trans-unit id="Remove Translation Pack" xml:space="preserve">
+        <source>Remove Translation Pack</source>
+        <target state="needs-review-translation">Eliminați pachetul de traducere</target>
+        <note>Settings and banner menu item: remove the installed translation pack</note>
       </trans-unit>
       <trans-unit id="Remove from Recents" xml:space="preserve">
         <source>Remove from Recents</source>
@@ -11893,6 +12038,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>Show Animation Properties</source>
         <target state="translated">Afișați proprietățile animației</target>
       </trans-unit>
+      <trans-unit id="Show Issues" xml:space="preserve">
+        <source>Show Issues</source>
+        <target state="needs-review-translation">Afișați problemele</target>
+        <note>Banner menu item: list the strings skipped from the translation pack</note>
+      </trans-unit>
       <trans-unit id="Show Menu" xml:space="preserve">
         <source>Show Menu</source>
         <target state="translated">Afișați meniul</target>
@@ -11922,6 +12072,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>Showing %@ of %@ nearby markers</source>
         <target state="translated">Marcaje apropiate: %@ din %@</target>
       </trans-unit>
+      <trans-unit id="Shows %@ the next time Voxel Max opens." xml:space="preserve">
+        <source>Shows %@ the next time Voxel Max opens.</source>
+        <target state="needs-review-translation">Afișează %@ la următoarea deschidere a Voxel Max.</target>
+        <note>Settings footer when a translation pack is installed but not active yet; the argument is the language name</note>
+      </trans-unit>
       <trans-unit id="Shows all transform channels at frame %@" xml:space="preserve">
         <source>Shows all transform channels at frame %@</source>
         <target state="translated">Afișează toate canalele de transformare la cadrul %@</target>
@@ -11937,6 +12092,11 @@ Creați o animație, apoi setați posturi în timp.</target>
       <trans-unit id="Shows or hides this channel's values and makes it the one the stage handles and diamond act on" xml:space="preserve">
         <source>Shows or hides this channel's values and makes it the one the stage handles and diamond act on</source>
         <target state="translated">Afișează sau ascunde valorile acestui canal și îl face canalul asupra căruia acționează mânerele din scenă și rombul</target>
+      </trans-unit>
+      <trans-unit id="Shows preview options" xml:space="preserve">
+        <source>Shows preview options</source>
+        <target state="needs-review-translation">Afișează opțiunile de previzualizare</target>
+        <note>VoiceOver hint for the translation preview banner</note>
       </trans-unit>
       <trans-unit id="Shows the parts list" xml:space="preserve">
         <source>Shows the parts list</source>
@@ -11966,6 +12126,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>Skip</source>
         <target state="translated">Omiteți</target>
         <note>Title for skip button on the review screen.</note>
+      </trans-unit>
+      <trans-unit id="Skipped because they would break the app: %lld. Choose Show Issues in the banner to see them." xml:space="preserve">
+        <source>Skipped because they would break the app: %lld. Choose Show Issues in the banner to see them.</source>
+        <target state="needs-review-translation">Omise deoarece ar afecta aplicația: %lld. Alegeți „Afișați problemele” din banner pentru a le vedea.</target>
+        <note>Translation pack sheet: strings that failed the checks; the argument is their number</note>
       </trans-unit>
       <trans-unit id="Smooth" xml:space="preserve">
         <source>Smooth</source>
@@ -12511,6 +12676,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>The selection changed, overlaps another key, or cannot fit in the animation.</source>
         <target state="translated">Selecția s-a modificat, se suprapune peste altă cheie sau nu încape în animație.</target>
       </trans-unit>
+      <trans-unit id="The translation pack can’t be read anymore, so it was removed." xml:space="preserve">
+        <source>The translation pack can’t be read anymore, so it was removed.</source>
+        <target state="needs-review-translation">Pachetul de traducere nu mai poate fi citit, așa că a fost eliminat.</target>
+        <note>Shown at launch when the stored translation pack is damaged or unreadable</note>
+      </trans-unit>
       <trans-unit id="The whole selection must fit at unoccupied key times." xml:space="preserve">
         <source>The whole selection must fit at unoccupied key times.</source>
         <target state="translated">Întreaga selecție trebuie să încapă în momente libere pentru chei.</target>
@@ -12523,6 +12693,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>Thin structures</source>
         <target state="translated">Structuri subțiri</target>
         <note>Second set of tips for the Supported Objects page in the object Capture Help screen.</note>
+      </trans-unit>
+      <trans-unit id="This .gltf file keeps its model data in separate files that Voxel Max can’t open. Export the model as a single .glb file, then import that file." xml:space="preserve">
+        <source>This .gltf file keeps its model data in separate files that Voxel Max can’t open. Export the model as a single .glb file, then import that file.</source>
+        <target state="translated">Acest fișier .gltf își păstrează datele modelului în fișiere separate pe care Voxel Max nu le poate deschide. Exportați modelul ca un singur fișier .glb, apoi importați acel fișier.</target>
+        <note>Import notice when a .gltf file’s separate data files can’t be read.</note>
       </trans-unit>
       <trans-unit id="This Pose" xml:space="preserve">
         <source>This Pose</source>
@@ -12556,6 +12731,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>This document's animations were made in a newer version of Voxel Max. They are kept as they are; update to play or edit them.</source>
         <target state="translated">Animațiile acestui document au fost create într-o versiune mai nouă de Voxel Max. Sunt păstrate neschimbate; actualizați aplicația pentru a le reda sau edita.</target>
       </trans-unit>
+      <trans-unit id="This file has no translated phrases Voxel Max can show." xml:space="preserve">
+        <source>This file has no translated phrases Voxel Max can show.</source>
+        <target state="needs-review-translation">Acest fișier nu conține texte traduse pe care Voxel Max le poate afișa.</target>
+        <note>Translation preview: every string was empty, skipped or not previewable</note>
+      </trans-unit>
       <trans-unit id="This glTF file is damaged or incomplete." xml:space="preserve">
         <source>This glTF file is damaged or incomplete.</source>
         <target state="translated">Acest fișier glTF este deteriorat sau incomplet.</target>
@@ -12570,6 +12750,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>This glTF scene requires an animation execution capability that this importer does not implement: %@.</source>
         <target state="translated">Această scenă glTF necesită o capacitate de execuție a animației pe care acest importator nu o implementează: %@.</target>
       </trans-unit>
+      <trans-unit id="This isn’t a Voxel Max translation pack. Choose a .vmaxlang or .xliff file from the translations repository." xml:space="preserve">
+        <source>This isn’t a Voxel Max translation pack. Choose a .vmaxlang or .xliff file from the translations repository.</source>
+        <target state="needs-review-translation">Acesta nu este un pachet de traducere Voxel Max. Alegeți un fișier .vmaxlang sau .xliff din depozitul de traduceri.</target>
+        <note>Translation preview: the chosen file could not be read</note>
+      </trans-unit>
       <trans-unit id="This limb's joints are not set, so its parts may separate when it bends. To set them, open %@'s menu in the Scene outline and choose Set Joint Pivots of Group. Keys already on the limb will then turn about the new joints." xml:space="preserve">
         <source>This limb's joints are not set, so its parts may separate when it bends. To set them, open %@'s menu in the Scene outline and choose Set Joint Pivots of Group. Keys already on the limb will then turn about the new joints.</source>
         <target state="translated">Articulațiile acestui membru nu sunt setate, așa că părțile lui se pot separa când se îndoaie. Pentru a le seta, deschideți meniul pentru %@ în ierarhia scenei și alegeți „Setați pivoturile articulațiilor pentru Grup”. Cheile existente ale membrului se vor roti apoi în jurul noilor articulații.</target>
@@ -12578,6 +12763,21 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>This limb's joints could not be found, so its parts may separate when it bends. Set each part's pivot where it meets its parent, or try Set Joint Pivots of Group from %@'s menu in the Scene outline.</source>
         <target state="translated">Articulațiile acestui membru nu au fost găsite, așa că părțile lui se pot separa când se îndoaie. Setați pivotul fiecărei părți acolo unde se întâlnește cu părintele sau încercați „Setați pivoturile articulațiilor pentru Grup” din meniul pentru %@ din ierarhia scenei.</target>
       </trans-unit>
+      <trans-unit id="This model keeps its data in separate files. Choose the folder that holds it." xml:space="preserve">
+        <source>This model keeps its data in separate files. Choose the folder that holds it.</source>
+        <target state="translated">Acest model își păstrează datele în fișiere separate. Alegeți dosarul care le conține.</target>
+        <note>Notice shown when a model such as a .gltf needs its folder to read its separate data files.</note>
+      </trans-unit>
+      <trans-unit id="This pack can’t be opened safely. Download it again from the translations repository." xml:space="preserve">
+        <source>This pack can’t be opened safely. Download it again from the translations repository.</source>
+        <target state="needs-review-translation">Acest pachet nu poate fi deschis în siguranță. Descărcați-l din nou din depozitul de traduceri.</target>
+        <note>Translation preview: the zip was malformed, too large or held unexpected paths</note>
+      </trans-unit>
+      <trans-unit id="This pack’s manifest is missing or doesn’t match its translation file." xml:space="preserve">
+        <source>This pack’s manifest is missing or doesn’t match its translation file.</source>
+        <target state="needs-review-translation">Manifestul acestui pachet lipsește sau nu corespunde fișierului de traducere.</target>
+        <note>Translation preview: manifest.json missing, unreadable or naming another language</note>
+      </trans-unit>
       <trans-unit id="This part" xml:space="preserve">
         <source>This part</source>
         <target state="translated">Această parte</target>
@@ -12585,6 +12785,11 @@ Creați o animație, apoi setați posturi în timp.</target>
       <trans-unit id="This part belongs to the limb that starts at %@. Select %@ and turn IK on there to bend the whole limb." xml:space="preserve">
         <source>This part belongs to the limb that starts at %@. Select %@ and turn IK on there to bend the whole limb.</source>
         <target state="translated">Această parte aparține membrului care începe la %@. Selectați %@ și activați IK acolo pentru a îndoi tot membrul.</target>
+      </trans-unit>
+      <trans-unit id="This plural has no “other” form." xml:space="preserve">
+        <source>This plural has no “other” form.</source>
+        <target state="needs-review-translation">Acestui plural îi lipsește forma „other”.</target>
+        <note>Translation preview: why a plural string was skipped</note>
       </trans-unit>
       <trans-unit id="This pose only." xml:space="preserve">
         <source>This pose only.</source>
@@ -12702,6 +12907,26 @@ Creați o animație, apoi setați posturi în timp.</target>
         <target state="translated">Părinte</target>
         <note>Gizmo transform space aligned to the selection parent</note>
       </trans-unit>
+      <trans-unit id="Translated: %lld of %lld (%@)" xml:space="preserve">
+        <source>Translated: %lld of %lld (%@)</source>
+        <target state="needs-review-translation">Tradus: %lld din %lld (%@)</target>
+        <note>Translation pack sheet: how much of the app the pack covers; arguments are counts and a percentage</note>
+      </trans-unit>
+      <trans-unit id="Translation Pack Added" xml:space="preserve">
+        <source>Translation Pack Added</source>
+        <target state="needs-review-translation">Pachet de traducere adăugat</target>
+        <note>Title after a translation pack is installed</note>
+      </trans-unit>
+      <trans-unit id="Translation Pack Removed" xml:space="preserve">
+        <source>Translation Pack Removed</source>
+        <target state="needs-review-translation">Pachet de traducere eliminat</target>
+        <note>Title after the translation pack is removed</note>
+      </trans-unit>
+      <trans-unit id="Translators: open a .vmaxlang pack from %@ to see Voxel Max in your wording, even in a language Voxel Max doesn’t ship yet. The pack stays until you remove it." xml:space="preserve">
+        <source>Translators: open a .vmaxlang pack from %@ to see Voxel Max in your wording, even in a language Voxel Max doesn’t ship yet. The pack stays until you remove it.</source>
+        <target state="needs-review-translation">Pentru traducători: deschideți un pachet .vmaxlang de la %@ pentru a vedea Voxel Max cu textele dumneavoastră, chiar și într-o limbă pe care Voxel Max nu o include încă. Pachetul rămâne până când îl eliminați.</target>
+        <note>Settings footer under Preview a Translation; the argument is the translations repository web address</note>
+      </trans-unit>
       <trans-unit id="Transparent, translucent objects (Help, Object Capture)" xml:space="preserve">
         <source>Transparent, translucent objects</source>
         <target state="translated">Obiecte transparente, translucide</target>
@@ -12805,6 +13030,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>USDZ</source>
         <target state="translated">USDZ</target>
         <note>Display name for the USDZ export format.</note>
+      </trans-unit>
+      <trans-unit id="Unable to Compress Project" xml:space="preserve">
+        <source>Unable to Compress Project</source>
+        <target state="needs-review-translation">Nu se poate comprima proiectul</target>
+        <note>Title of an alert when a project can’t be compressed into an archive.</note>
       </trans-unit>
       <trans-unit id="Unable to Delete Scene" xml:space="preserve">
         <source>Unable to Delete Scene</source>
@@ -13082,6 +13312,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <target state="translated">Voxel Max nu poate deschide acest tip de fișier.</target>
         <note>Import error dialog: the chosen file’s format isn’t one Voxel Max can import</note>
       </trans-unit>
+      <trans-unit id="Voxel Max closed unexpectedly while using a translation pack, so the pack was removed." xml:space="preserve">
+        <source>Voxel Max closed unexpectedly while using a translation pack, so the pack was removed.</source>
+        <target state="needs-review-translation">Voxel Max s-a închis în mod neașteptat în timp ce folosea un pachet de traducere, așa că pachetul a fost eliminat.</target>
+        <note>Shown at launch after a crash while a translation pack was active</note>
+      </trans-unit>
       <trans-unit id="Voxel Max couldn’t access this file." xml:space="preserve">
         <source>Voxel Max couldn’t access this file.</source>
         <target state="translated">Voxel Max nu a putut accesa acest fișier.</target>
@@ -13111,6 +13346,21 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>Voxel Max couldn’t run the animation in this glTF file.</source>
         <target state="translated">Voxel Max nu a putut rula animația din acest fișier glTF.</target>
         <note>Import error dialog: the animation program inside a glTF file failed to start or run</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t write the compressed copy. Check that there’s enough free space, then try again." xml:space="preserve">
+        <source>Voxel Max couldn’t write the compressed copy. Check that there’s enough free space, then try again.</source>
+        <target state="needs-review-translation">Voxel Max nu a putut scrie copia comprimată. Verificați dacă există suficient spațiu liber, apoi încercați din nou.</target>
+        <note>Message of the alert shown when a project can’t be compressed into an archive.</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max follows your Mac’s language. To choose another, open Language &amp; Region in System Settings and choose Voxel Max under Applications." xml:space="preserve">
+        <source>Voxel Max follows your Mac’s language. To choose another, open Language &amp; Region in System Settings and choose Voxel Max under Applications.</source>
+        <target state="translated">Voxel Max folosește limba Mac-ului. Pentru altă limbă, deschideți Limbă și regiune din Configurări sistem și alegeți Voxel Max la Aplicații.</target>
+        <note>Settings footer under Language on Mac: how to choose the app language in System Settings</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max follows your device’s language. To choose another, open Voxel Max in the Settings app." xml:space="preserve">
+        <source>Voxel Max follows your device’s language. To choose another, open Voxel Max in the Settings app.</source>
+        <target state="translated">Voxel Max folosește limba dispozitivului. Pentru altă limbă, deschideți Voxel Max în aplicația Configurări.</target>
+        <note>Settings footer under Language on iPhone and iPad: how to choose the app language in the Settings app</note>
       </trans-unit>
       <trans-unit id="Voxel Max needs access to the VoxEdit project folder." xml:space="preserve">
         <source>Voxel Max needs access to the VoxEdit project folder.</source>
@@ -13659,6 +13909,11 @@ detalii fără a-l întoarce sau „Întoarceți obiectul oricum”.</target>
         <source>z-axis orientation</source>
         <target state="translated">orientarea axei z</target>
         <note>Qubicle file header field</note>
+      </trans-unit>
+      <trans-unit id="“%@” isn’t a language code Voxel Max can read. Use a code like pl, pt-BR or zh-Hans." xml:space="preserve">
+        <source>“%@” isn’t a language code Voxel Max can read. Use a code like pl, pt-BR or zh-Hans.</source>
+        <target state="needs-review-translation">„%@” nu este un cod de limbă pe care Voxel Max îl poate citi. Folosiți un cod precum pl, pt-BR sau zh-Hans.</target>
+        <note>Translation preview: the file names a malformed language code; the argument is that code</note>
       </trans-unit>
       <trans-unit id="“%@” isn’t in the ZIP file." xml:space="preserve">
         <source>“%@” isn’t in the ZIP file.</source>
@@ -21744,29 +21999,37 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
         <source>A ray-traced octopus animation made in Voxel Max</source>
         <target state="translated">O animație cu o caracatiță, randată cu raytracing și creată în Voxel Max</target>
       </trans-unit>
-      <trans-unit id="WHATSNEW_TIMELINE_TITLE" xml:space="preserve">
-        <source>Animation Timeline</source>
-        <target state="translated">Cronologia animației</target>
+      <trans-unit id="WHATSNEW_LANGUAGES_TITLE" xml:space="preserve">
+        <source>In Your Language</source>
+        <target state="translated">În limba dumneavoastră</target>
       </trans-unit>
-      <trans-unit id="WHATSNEW_TIMELINE_SUBTITLE" xml:space="preserve">
-        <source>Pose, keyframe and record live.</source>
-        <target state="translated">Poziționați, adăugați cadre cheie și înregistrați în timp real.</target>
+      <trans-unit id="WHATSNEW_LANGUAGES_SUBTITLE" xml:space="preserve">
+        <source>Nine new languages, from menus to tips.</source>
+        <target state="translated">Nouă limbi noi, de la meniuri la sfaturi.</target>
       </trans-unit>
-      <trans-unit id="WHATSNEW_POSING_TITLE" xml:space="preserve">
-        <source>Inverse Kinematics</source>
-        <target state="translated">Cinematică inversă</target>
+      <trans-unit id="WHATSNEW_SAVES_TITLE" xml:space="preserve">
+        <source>Faster Saves</source>
+        <target state="translated">Salvare mai rapidă</target>
       </trans-unit>
-      <trans-unit id="WHATSNEW_POSING_SUBTITLE" xml:space="preserve">
-        <source>Hands and feet stay planted.</source>
-        <target state="translated">Mâinile și picioarele rămân fixate.</target>
+      <trans-unit id="WHATSNEW_SAVES_SUBTITLE" xml:space="preserve">
+        <source>Smaller scenes. Update Voxel Max on all your devices.</source>
+        <target state="translated">Scene mai mici. Actualizați Voxel Max pe toate dispozitivele.</target>
       </trans-unit>
-      <trans-unit id="WHATSNEW_SCENES_TITLE" xml:space="preserve">
-        <source>Animated Scenes</source>
-        <target state="translated">Scene animate</target>
+      <trans-unit id="WHATSNEW_MODELS_TITLE" xml:space="preserve">
+        <source>More 3D Models</source>
+        <target state="translated">Mai multe modele 3D</target>
       </trans-unit>
-      <trans-unit id="WHATSNEW_SCENES_SUBTITLE" xml:space="preserve">
-        <source>Open one in New Scene. It plays.</source>
-        <target state="translated">Deschideți una din „Scenă nouă”. Se redă singură.</target>
+      <trans-unit id="WHATSNEW_MODELS_SUBTITLE" xml:space="preserve">
+        <source>Including glowing ones, voxelized much faster.</source>
+        <target state="translated">Inclusiv cele care emit lumină, voxelizate mult mai rapid.</target>
+      </trans-unit>
+      <trans-unit id="WHATSNEW_EDITING_TITLE" xml:space="preserve">
+        <source>Many Improvements</source>
+        <target state="needs-review-translation">Numeroase îmbunătățiri</target>
+      </trans-unit>
+      <trans-unit id="WHATSNEW_EDITING_SUBTITLE" xml:space="preserve">
+        <source>Fresh Outline previews and clear names for copies.</source>
+        <target state="translated">Previzualizări actualizate și nume clare pentru copii.</target>
       </trans-unit>
     </body>
   </file>

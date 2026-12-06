@@ -204,6 +204,11 @@
         <source>Image Files</source>
         <target state="translated">이미지 파일</target>
       </trans-unit>
+      <trans-unit id="Voxel Max Translation Pack" xml:space="preserve">
+        <source>Voxel Max Translation Pack</source>
+        <target state="needs-review-translation">Voxel Max 번역 팩</target>
+        <note>Document type name for a translation pack file (.vmaxlang)</note>
+      </trans-unit>
     </body>
   </file>
   <file original="App" source-language="en" target-language="ko" datatype="plaintext">
@@ -253,6 +258,16 @@
       <trans-unit id="%@ %@%@, %@, %@%@%@" xml:space="preserve">
         <source>%@ %@%@, %@, %@%@%@</source>
         <target state="translated">%@ %@%@, %@, %@%@%@</target>
+      </trans-unit>
+      <trans-unit id="%@ (Preview)" xml:space="preserve">
+        <source>%@ (Preview)</source>
+        <target state="needs-review-translation">%@(미리보기)</target>
+        <note>Settings value for Language while a translation is previewed, as in “Polski (Preview)”</note>
+      </trans-unit>
+      <trans-unit id="%@ (System)" xml:space="preserve">
+        <source>%@ (System)</source>
+        <target state="translated">%@(시스템)</target>
+        <note>Settings value for Language when Voxel Max follows the system language, as in “English (System)”</note>
       </trans-unit>
       <trans-unit id="%@ - %@" xml:space="preserve">
         <source>%1$@ - %2$@</source>
@@ -6800,6 +6815,11 @@
         <target state="translated">물갈퀴막-치마 서쪽</target>
         <note>Name of a part, group or clip in the bundled scenes; numbers after it are kept. Context: Animated Scenes: Tidepool Octopus Box › web-skirt</note>
       </trans-unit>
+      <trans-unit id="By %@" xml:space="preserve">
+        <source>By %@</source>
+        <target state="needs-review-translation">제작자: %@</target>
+        <note>Translation pack sheet: who made the pack; the argument is a list of names</note>
+      </trans-unit>
       <trans-unit id="Bézier" xml:space="preserve">
         <source>Bézier</source>
         <target state="translated">베지어</target>
@@ -6889,6 +6909,11 @@
         <source>Can‘t find your object. It should be larger than 3 in (8 cm) in each dimension.</source>
         <target state="translated">피사체를 찾을 수 없습니다. 각 변의 길이가 3인치(8 cm)보다 커야 합니다.</target>
         <note>Feedback message when detection has failed.</note>
+      </trans-unit>
+      <trans-unit id="Can’t Preview This File" xml:space="preserve">
+        <source>Can’t Preview This File</source>
+        <target state="needs-review-translation">이 파일을 미리 볼 수 없음</target>
+        <note>Translation preview: title when a file can't be loaded</note>
       </trans-unit>
       <trans-unit id="Capture Help (Help, Object Capture)" xml:space="preserve">
         <source>Capture Help</source>
@@ -7021,6 +7046,11 @@
       <trans-unit id="Child particle %@ needs an unambiguous packaged emitter in its owner's particles directory." xml:space="preserve">
         <source>Child particle %@ needs an unambiguous packaged emitter in its owner's particles directory.</source>
         <target state="translated">하위 파티클 %@에는 소유자의 파티클 디렉토리에 명확한 패키지 이미터가 필요합니다.</target>
+      </trans-unit>
+      <trans-unit id="Choose Folder" xml:space="preserve">
+        <source>Choose Folder</source>
+        <target state="translated">폴더 선택</target>
+        <note>Title and button of the notice asking for the folder that holds a model’s separate data files.</note>
       </trans-unit>
       <trans-unit id="Choose Object" xml:space="preserve">
         <source>Choose Object</source>
@@ -7191,6 +7221,21 @@ Select it in the scene or the Asset Manager.</source>
       <trans-unit id="Close Editor" xml:space="preserve">
         <source>Close Editor</source>
         <target state="translated">편집기 닫기</target>
+      </trans-unit>
+      <trans-unit id="Close and reopen Voxel Max to apply this change." xml:space="preserve">
+        <source>Close and reopen Voxel Max to apply this change.</source>
+        <target state="needs-review-translation">이 변경 사항을 적용하려면 Voxel Max를 닫았다가 다시 여십시오.</target>
+        <note>iPhone and iPad: a translation preview option takes effect after reopening the app</note>
+      </trans-unit>
+      <trans-unit id="Close and reopen Voxel Max to show its own text again." xml:space="preserve">
+        <source>Close and reopen Voxel Max to show its own text again.</source>
+        <target state="needs-review-translation">원래 텍스트로 되돌리려면 Voxel Max를 닫았다가 다시 여십시오.</target>
+        <note>iPhone and iPad: removing the translation pack takes effect after reopening the app</note>
+      </trans-unit>
+      <trans-unit id="Close and reopen Voxel Max to use %@." xml:space="preserve">
+        <source>Close and reopen Voxel Max to use %@.</source>
+        <target state="needs-review-translation">%@을(를) 사용하려면 Voxel Max를 닫았다가 다시 여십시오.</target>
+        <note>iPhone and iPad: the translation pack takes effect after reopening the app; the argument is the language name</note>
       </trans-unit>
       <trans-unit id="Close animation editor" xml:space="preserve">
         <source>Close animation editor</source>
@@ -8108,6 +8153,11 @@ Select it in the scene or the Asset Manager.</source>
         <target state="translated">예상 남은 시간: %@</target>
         <note>Estimated processing time it takes to reconstruct the object.</note>
       </trans-unit>
+      <trans-unit id="Every phrase in this pack passed the checks." xml:space="preserve">
+        <source>Every phrase in this pack passed the checks.</source>
+        <target state="needs-review-translation">이 팩의 모든 텍스트가 검사를 통과했습니다.</target>
+        <note>Translation preview issues list: no problems</note>
+      </trans-unit>
       <trans-unit id="Execute ${command}" xml:space="preserve">
         <source>Execute ${command}</source>
         <target state="translated">${command} 실행</target>
@@ -8478,6 +8528,11 @@ final model may have missing areas.</source>
         <source>GenAI VMAX Scene</source>
         <target state="translated">생성형 AI VMAX 장면</target>
       </trans-unit>
+      <trans-unit id="General" xml:space="preserve">
+        <source>General</source>
+        <target state="translated">일반</target>
+        <note>Settings section title: the first section, holding the app language</note>
+      </trans-unit>
       <trans-unit id="Generated native glTF geometry contains a zero direction" xml:space="preserve">
         <source>Generated native glTF geometry contains a zero direction</source>
         <target state="translated">생성된 네이티브 glTF 지오메트리에 길이가 0인 방향이 있습니다</target>
@@ -8649,6 +8704,11 @@ final model may have missing areas.</source>
         <source>Hierarchy %lld points, properties %lld points</source>
         <target state="translated">계층 구조 %1$lld포인트, 속성 %2$lld포인트</target>
       </trans-unit>
+      <trans-unit id="Highlight Untranslated" xml:space="preserve">
+        <source>Highlight Untranslated</source>
+        <target state="needs-review-translation">번역되지 않은 텍스트 강조</target>
+        <note>Banner menu toggle: mark text that still shows the shipped wording</note>
+      </trans-unit>
       <trans-unit id="Hinge" xml:space="preserve">
         <source>Hinge</source>
         <target state="translated">경첩</target>
@@ -8748,6 +8808,11 @@ final model may have missing areas.</source>
         <source>Import Without These Animations</source>
         <target state="translated">이 애니메이션을 제외하고 가져오기</target>
         <note>Title of an alert that appears when the user tries to import an animation that has a name that is already in use.</note>
+      </trans-unit>
+      <trans-unit id="Import a .glb File Instead" xml:space="preserve">
+        <source>Import a .glb File Instead</source>
+        <target state="translated">대신 .glb 파일 가져오기</target>
+        <note>Title of the notice shown when a .gltf file’s separate data files can’t be read.</note>
       </trans-unit>
       <trans-unit id="Import to Foundry" xml:space="preserve">
         <source>Import to Foundry</source>
@@ -9204,10 +9269,20 @@ final model may have missing areas.</source>
         <source>Keys mode</source>
         <target state="translated">키 프레임 모드</target>
       </trans-unit>
+      <trans-unit id="Language" xml:space="preserve">
+        <source>Language</source>
+        <target state="translated">언어</target>
+        <note>Settings row title: the language Voxel Max is shown in</note>
+      </trans-unit>
       <trans-unit id="Last Opened" xml:space="preserve">
         <source>Last Opened</source>
         <target state="translated">최근 사용일</target>
         <note>The title of the last opened sort order.</note>
+      </trans-unit>
+      <trans-unit id="Later" xml:space="preserve">
+        <source>Later</source>
+        <target state="needs-review-translation">나중에</target>
+        <note>Button that postpones a relaunch</note>
       </trans-unit>
       <trans-unit id="Later 1 Frame" xml:space="preserve">
         <source>Later 1 Frame</source>
@@ -9216,6 +9291,11 @@ final model may have missing areas.</source>
       <trans-unit id="Later 10 Frames" xml:space="preserve">
         <source>Later 10 Frames</source>
         <target state="translated">10프레임 뒤로</target>
+      </trans-unit>
+      <trans-unit id="Layout stays left-to-right in preview." xml:space="preserve">
+        <source>Layout stays left-to-right in preview.</source>
+        <target state="needs-review-translation">미리보기에서는 레이아웃이 왼쪽에서 오른쪽으로 유지됩니다.</target>
+        <note>Translation pack sheet: right-to-left languages show their text, but the layout is not mirrored</note>
       </trans-unit>
       <trans-unit id="Leave blank, or enter a whole number from 0 to 1000" xml:space="preserve">
         <source>Leave blank, or enter a whole number from 0 to 1000</source>
@@ -9240,6 +9320,11 @@ final model may have missing areas.</source>
       <trans-unit id="Limb End" xml:space="preserve">
         <source>Limb End</source>
         <target state="translated">팔다리 끝</target>
+      </trans-unit>
+      <trans-unit id="Line breaks differ from the English." xml:space="preserve">
+        <source>Line breaks differ from the English.</source>
+        <target state="needs-review-translation">줄 바꿈이 영어와 다릅니다.</target>
+        <note>Translation preview: why a translated string was skipped</note>
       </trans-unit>
       <trans-unit id="Linear" xml:space="preserve">
         <source>Linear</source>
@@ -9334,6 +9419,11 @@ final model may have missing areas.</source>
         <source>MOVE PLAYHEAD</source>
         <target state="translated">재생헤드 이동</target>
       </trans-unit>
+      <trans-unit id="Made for Voxel Max %@. Phrases added since then show the shipped text." xml:space="preserve">
+        <source>Made for Voxel Max %@. Phrases added since then show the shipped text.</source>
+        <target state="needs-review-translation">Voxel Max %@용으로 만들어졌습니다. 그 이후에 추가된 텍스트는 기본 문구로 표시됩니다.</target>
+        <note>Translation pack sheet: the pack is older than the app; the argument is a version number</note>
+      </trans-unit>
       <trans-unit id="MagicaVoxel" xml:space="preserve">
         <source>MagicaVoxel</source>
         <target state="translated">MagicaVoxel</target>
@@ -9397,6 +9487,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="Markers" xml:space="preserve">
         <source>Markers</source>
         <target state="translated">마커</target>
+      </trans-unit>
+      <trans-unit id="Markup tags differ from the English." xml:space="preserve">
+        <source>Markup tags differ from the English.</source>
+        <target state="needs-review-translation">마크업 태그가 영어와 다릅니다.</target>
+        <note>Translation preview: why a translated string was skipped</note>
       </trans-unit>
       <trans-unit id="Max" xml:space="preserve">
         <source>Max</source>
@@ -10046,6 +10141,11 @@ Create an animation, then set poses over time.</source>
         <target state="translated">지정한 모드에서 장면 열기</target>
         <note>Title of the intent to open a scene in a specific mode.</note>
       </trans-unit>
+      <trans-unit id="Open System Settings › General › Language &amp; Region, then choose Voxel Max under Applications." xml:space="preserve">
+        <source>Open System Settings › General › Language &amp; Region, then choose Voxel Max under Applications.</source>
+        <target state="translated">시스템 설정 › 일반 › 언어 및 지역을 열고 앱에서 Voxel Max를 선택하십시오.</target>
+        <note>Settings footer under Language on Mac when System Settings could not be opened</note>
+      </trans-unit>
       <trans-unit id="Open Voxel Max and try again." xml:space="preserve">
         <source>Open Voxel Max and try again.</source>
         <target state="translated">Voxel Max를 열고 다시 시도하십시오.</target>
@@ -10403,6 +10503,11 @@ Create an animation, then set poses over time.</source>
         <source>Placed</source>
         <target state="translated">배치됨</target>
       </trans-unit>
+      <trans-unit id="Placeholders differ from the English." xml:space="preserve">
+        <source>Placeholders differ from the English.</source>
+        <target state="needs-review-translation">자리 표시자가 영어와 다릅니다.</target>
+        <note>Translation preview: why a translated string was skipped</note>
+      </trans-unit>
       <trans-unit id="Plants" xml:space="preserve">
         <source>Plants</source>
         <target state="translated">식물</target>
@@ -10605,6 +10710,11 @@ Create an animation, then set poses over time.</source>
         <source>Preview</source>
         <target state="translated">미리보기</target>
       </trans-unit>
+      <trans-unit id="Preview %@ Translation?" xml:space="preserve">
+        <source>Preview %@ Translation?</source>
+        <target state="needs-review-translation">‘%@’ 번역을 미리 보겠습니까?</target>
+        <note>Translation pack sheet title; the argument is the language name, as in “Polski · Polish”</note>
+      </trans-unit>
       <trans-unit id="Preview Range" xml:space="preserve">
         <source>Preview Range</source>
         <target state="translated">미리보기 범위</target>
@@ -10612,6 +10722,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="Preview Whole Animation" xml:space="preserve">
         <source>Preview Whole Animation</source>
         <target state="translated">전체 애니메이션 미리보기</target>
+      </trans-unit>
+      <trans-unit id="Preview a Translation…" xml:space="preserve">
+        <source>Preview a Translation…</source>
+        <target state="needs-review-translation">번역 미리보기…</target>
+        <note>Settings button: load a translation pack to see the app in that wording</note>
       </trans-unit>
       <trans-unit id="Preview animation" xml:space="preserve">
         <source>Preview animation</source>
@@ -10629,6 +10744,11 @@ Create an animation, then set poses over time.</source>
         <source>Preview unavailable</source>
         <target state="translated">미리보기를 사용할 수 없음</target>
         <note>A description of a preview that is unavailable.</note>
+      </trans-unit>
+      <trans-unit id="Previewing %@" xml:space="preserve">
+        <source>Previewing %@</source>
+        <target state="needs-review-translation">미리보기 중: %@</target>
+        <note>Banner shown on every screen while a translation is previewed; the argument is the language name in that language</note>
       </trans-unit>
       <trans-unit id="Previous Key" xml:space="preserve">
         <source>Previous Key</source>
@@ -10833,6 +10953,26 @@ Create an animation, then set poses over time.</source>
         <target state="translated">기준: %@</target>
         <note>Properties values are relative to this parent</note>
       </trans-unit>
+      <trans-unit id="Relaunch Now" xml:space="preserve">
+        <source>Relaunch Now</source>
+        <target state="needs-review-translation">지금 다시 실행</target>
+        <note>Button that quits and reopens Voxel Max on Mac</note>
+      </trans-unit>
+      <trans-unit id="Relaunch Voxel Max to apply this change." xml:space="preserve">
+        <source>Relaunch Voxel Max to apply this change.</source>
+        <target state="needs-review-translation">이 변경 사항을 적용하려면 Voxel Max를 다시 실행하십시오.</target>
+        <note>Mac: a translation preview option takes effect after a relaunch</note>
+      </trans-unit>
+      <trans-unit id="Relaunch Voxel Max to show its own text again." xml:space="preserve">
+        <source>Relaunch Voxel Max to show its own text again.</source>
+        <target state="needs-review-translation">원래 텍스트로 되돌리려면 Voxel Max를 다시 실행하십시오.</target>
+        <note>Mac: removing the translation pack takes effect after a relaunch</note>
+      </trans-unit>
+      <trans-unit id="Relaunch Voxel Max to use %@." xml:space="preserve">
+        <source>Relaunch Voxel Max to use %@.</source>
+        <target state="needs-review-translation">%@을(를) 사용하려면 Voxel Max를 다시 실행하십시오.</target>
+        <note>Mac: the translation pack takes effect after a relaunch; the argument is the language name</note>
+      </trans-unit>
       <trans-unit id="Remove %@ key at frame %@" xml:space="preserve">
         <source>Remove %@ key at frame %@</source>
         <target state="translated">프레임 %2$@의 %1$@ 키 프레임 제거</target>
@@ -10849,6 +10989,11 @@ Create an animation, then set poses over time.</source>
         <source>Remove Download</source>
         <target state="translated">다운로드 제거</target>
         <note>A button that removes a download from the list of downloads.</note>
+      </trans-unit>
+      <trans-unit id="Remove Translation Pack" xml:space="preserve">
+        <source>Remove Translation Pack</source>
+        <target state="needs-review-translation">번역 팩 제거</target>
+        <note>Settings and banner menu item: remove the installed translation pack</note>
       </trans-unit>
       <trans-unit id="Remove from Recents" xml:space="preserve">
         <source>Remove from Recents</source>
@@ -11605,6 +11750,11 @@ Create an animation, then set poses over time.</source>
         <source>Show Animation Properties</source>
         <target state="translated">애니메이션 속성 보기</target>
       </trans-unit>
+      <trans-unit id="Show Issues" xml:space="preserve">
+        <source>Show Issues</source>
+        <target state="needs-review-translation">문제 보기</target>
+        <note>Banner menu item: list the strings skipped from the translation pack</note>
+      </trans-unit>
       <trans-unit id="Show Menu" xml:space="preserve">
         <source>Show Menu</source>
         <target state="translated">메뉴 보기</target>
@@ -11634,6 +11784,11 @@ Create an animation, then set poses over time.</source>
         <source>Showing %@ of %@ nearby markers</source>
         <target state="translated">주변 마커 %2$@개 중 %1$@개 표시</target>
       </trans-unit>
+      <trans-unit id="Shows %@ the next time Voxel Max opens." xml:space="preserve">
+        <source>Shows %@ the next time Voxel Max opens.</source>
+        <target state="needs-review-translation">다음에 Voxel Max를 열 때 %@(으)로 표시됩니다.</target>
+        <note>Settings footer when a translation pack is installed but not active yet; the argument is the language name</note>
+      </trans-unit>
       <trans-unit id="Shows all transform channels at frame %@" xml:space="preserve">
         <source>Shows all transform channels at frame %@</source>
         <target state="translated">프레임 %@의 모든 변형 채널을 표시합니다</target>
@@ -11649,6 +11804,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="Shows or hides this channel's values and makes it the one the stage handles and diamond act on" xml:space="preserve">
         <source>Shows or hides this channel's values and makes it the one the stage handles and diamond act on</source>
         <target state="translated">이 채널의 값을 표시하거나 가리고, 스테이지 핸들과 다이아몬드가 이 채널에 작용하도록 합니다</target>
+      </trans-unit>
+      <trans-unit id="Shows preview options" xml:space="preserve">
+        <source>Shows preview options</source>
+        <target state="needs-review-translation">미리보기 옵션을 표시합니다</target>
+        <note>VoiceOver hint for the translation preview banner</note>
       </trans-unit>
       <trans-unit id="Shows the parts list" xml:space="preserve">
         <source>Shows the parts list</source>
@@ -11678,6 +11838,11 @@ Create an animation, then set poses over time.</source>
         <source>Skip</source>
         <target state="translated">건너뛰기</target>
         <note>Title for skip button on the review screen.</note>
+      </trans-unit>
+      <trans-unit id="Skipped because they would break the app: %lld. Choose Show Issues in the banner to see them." xml:space="preserve">
+        <source>Skipped because they would break the app: %lld. Choose Show Issues in the banner to see them.</source>
+        <target state="needs-review-translation">앱에 문제를 일으킬 수 있어 제외됨: %lld. 배너에서 ‘문제 보기’를 선택하여 확인하십시오.</target>
+        <note>Translation pack sheet: strings that failed the checks; the argument is their number</note>
       </trans-unit>
       <trans-unit id="Smooth" xml:space="preserve">
         <source>Smooth</source>
@@ -12223,6 +12388,11 @@ Create an animation, then set poses over time.</source>
         <source>The selection changed, overlaps another key, or cannot fit in the animation.</source>
         <target state="translated">선택 항목이 변경되었거나, 다른 키 프레임과 겹치거나, 애니메이션 범위에 맞지 않습니다.</target>
       </trans-unit>
+      <trans-unit id="The translation pack can’t be read anymore, so it was removed." xml:space="preserve">
+        <source>The translation pack can’t be read anymore, so it was removed.</source>
+        <target state="needs-review-translation">번역 팩을 더 이상 읽을 수 없어 제거되었습니다.</target>
+        <note>Shown at launch when the stored translation pack is damaged or unreadable</note>
+      </trans-unit>
       <trans-unit id="The whole selection must fit at unoccupied key times." xml:space="preserve">
         <source>The whole selection must fit at unoccupied key times.</source>
         <target state="translated">선택 항목 전체가 비어 있는 키 프레임 시간에 들어가야 합니다.</target>
@@ -12235,6 +12405,11 @@ Create an animation, then set poses over time.</source>
         <source>Thin structures</source>
         <target state="translated">얇은 구조물</target>
         <note>Second set of tips for the Supported Objects page in the object Capture Help screen.</note>
+      </trans-unit>
+      <trans-unit id="This .gltf file keeps its model data in separate files that Voxel Max can’t open. Export the model as a single .glb file, then import that file." xml:space="preserve">
+        <source>This .gltf file keeps its model data in separate files that Voxel Max can’t open. Export the model as a single .glb file, then import that file.</source>
+        <target state="translated">이 .gltf 파일은 Voxel Max가 열 수 없는 별도의 파일에 모델 데이터를 저장합니다. 모델을 하나의 .glb 파일로 내보낸 다음 해당 파일을 가져오십시오.</target>
+        <note>Import notice when a .gltf file’s separate data files can’t be read.</note>
       </trans-unit>
       <trans-unit id="This Pose" xml:space="preserve">
         <source>This Pose</source>
@@ -12268,6 +12443,11 @@ Create an animation, then set poses over time.</source>
         <source>This document's animations were made in a newer version of Voxel Max. They are kept as they are; update to play or edit them.</source>
         <target state="translated">이 문서의 애니메이션은 최신 버전의 Voxel Max에서 만들어졌습니다. 애니메이션은 그대로 유지됩니다. 재생하거나 편집하려면 업데이트하십시오.</target>
       </trans-unit>
+      <trans-unit id="This file has no translated phrases Voxel Max can show." xml:space="preserve">
+        <source>This file has no translated phrases Voxel Max can show.</source>
+        <target state="needs-review-translation">이 파일에는 Voxel Max에서 표시할 수 있는 번역된 텍스트가 없습니다.</target>
+        <note>Translation preview: every string was empty, skipped or not previewable</note>
+      </trans-unit>
       <trans-unit id="This glTF file is damaged or incomplete." xml:space="preserve">
         <source>This glTF file is damaged or incomplete.</source>
         <target state="translated">이 glTF 파일이 손상되었거나 불완전합니다.</target>
@@ -12282,6 +12462,11 @@ Create an animation, then set poses over time.</source>
         <source>This glTF scene requires an animation execution capability that this importer does not implement: %@.</source>
         <target state="translated">이 glTF 장면에는 이 가져오기 도구에서 구현하지 않는 애니메이션 실행 기능이 필요합니다: %@.</target>
       </trans-unit>
+      <trans-unit id="This isn’t a Voxel Max translation pack. Choose a .vmaxlang or .xliff file from the translations repository." xml:space="preserve">
+        <source>This isn’t a Voxel Max translation pack. Choose a .vmaxlang or .xliff file from the translations repository.</source>
+        <target state="needs-review-translation">Voxel Max 번역 팩이 아닙니다. 번역 저장소에서 .vmaxlang 또는 .xliff 파일을 선택하십시오.</target>
+        <note>Translation preview: the chosen file could not be read</note>
+      </trans-unit>
       <trans-unit id="This limb's joints are not set, so its parts may separate when it bends. To set them, open %@'s menu in the Scene outline and choose Set Joint Pivots of Group. Keys already on the limb will then turn about the new joints." xml:space="preserve">
         <source>This limb's joints are not set, so its parts may separate when it bends. To set them, open %@'s menu in the Scene outline and choose Set Joint Pivots of Group. Keys already on the limb will then turn about the new joints.</source>
         <target state="translated">이 팔다리의 관절이 설정되지 않아 구부러질 때 파트가 분리될 수 있습니다. 관절을 설정하려면 장면 계층 구조에서 %@의 메뉴를 열고 ‘그룹 관절 피벗 설정’을 선택하십시오. 그러면 팔다리에 이미 있는 키 프레임이 새 관절을 중심으로 회전합니다.</target>
@@ -12290,6 +12475,21 @@ Create an animation, then set poses over time.</source>
         <source>This limb's joints could not be found, so its parts may separate when it bends. Set each part's pivot where it meets its parent, or try Set Joint Pivots of Group from %@'s menu in the Scene outline.</source>
         <target state="translated">이 팔다리의 관절을 찾을 수 없어 구부러질 때 파트가 분리될 수 있습니다. 각 파트의 피벗을 상위 항목과 만나는 지점에 설정하거나, 장면 계층 구조에서 %@의 메뉴에 있는 ‘그룹 관절 피벗 설정’을 사용해 보십시오.</target>
       </trans-unit>
+      <trans-unit id="This model keeps its data in separate files. Choose the folder that holds it." xml:space="preserve">
+        <source>This model keeps its data in separate files. Choose the folder that holds it.</source>
+        <target state="translated">이 모델은 데이터를 별도의 파일에 저장합니다. 해당 파일이 들어 있는 폴더를 선택하십시오.</target>
+        <note>Notice shown when a model such as a .gltf needs its folder to read its separate data files.</note>
+      </trans-unit>
+      <trans-unit id="This pack can’t be opened safely. Download it again from the translations repository." xml:space="preserve">
+        <source>This pack can’t be opened safely. Download it again from the translations repository.</source>
+        <target state="needs-review-translation">이 팩을 안전하게 열 수 없습니다. 번역 저장소에서 다시 다운로드하십시오.</target>
+        <note>Translation preview: the zip was malformed, too large or held unexpected paths</note>
+      </trans-unit>
+      <trans-unit id="This pack’s manifest is missing or doesn’t match its translation file." xml:space="preserve">
+        <source>This pack’s manifest is missing or doesn’t match its translation file.</source>
+        <target state="needs-review-translation">이 팩의 매니페스트가 없거나 번역 파일과 일치하지 않습니다.</target>
+        <note>Translation preview: manifest.json missing, unreadable or naming another language</note>
+      </trans-unit>
       <trans-unit id="This part" xml:space="preserve">
         <source>This part</source>
         <target state="translated">이 파트</target>
@@ -12297,6 +12497,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="This part belongs to the limb that starts at %@. Select %@ and turn IK on there to bend the whole limb." xml:space="preserve">
         <source>This part belongs to the limb that starts at %@. Select %@ and turn IK on there to bend the whole limb.</source>
         <target state="translated">이 파트는 %1$@에서 시작하는 팔다리에 속합니다. 팔다리 전체를 굽히려면 %2$@을(를) 선택하고 IK를 켜십시오.</target>
+      </trans-unit>
+      <trans-unit id="This plural has no “other” form." xml:space="preserve">
+        <source>This plural has no “other” form.</source>
+        <target state="needs-review-translation">이 복수형에는 ‘other’ 형태가 없습니다.</target>
+        <note>Translation preview: why a plural string was skipped</note>
       </trans-unit>
       <trans-unit id="This pose only." xml:space="preserve">
         <source>This pose only.</source>
@@ -12414,6 +12619,26 @@ Create an animation, then set poses over time.</source>
         <target state="translated">상위 항목</target>
         <note>Gizmo transform space aligned to the selection parent</note>
       </trans-unit>
+      <trans-unit id="Translated: %lld of %lld (%@)" xml:space="preserve">
+        <source>Translated: %lld of %lld (%@)</source>
+        <target state="needs-review-translation">번역됨: %lld/%lld(%@)</target>
+        <note>Translation pack sheet: how much of the app the pack covers; arguments are counts and a percentage</note>
+      </trans-unit>
+      <trans-unit id="Translation Pack Added" xml:space="preserve">
+        <source>Translation Pack Added</source>
+        <target state="needs-review-translation">번역 팩 추가됨</target>
+        <note>Title after a translation pack is installed</note>
+      </trans-unit>
+      <trans-unit id="Translation Pack Removed" xml:space="preserve">
+        <source>Translation Pack Removed</source>
+        <target state="needs-review-translation">번역 팩 제거됨</target>
+        <note>Title after the translation pack is removed</note>
+      </trans-unit>
+      <trans-unit id="Translators: open a .vmaxlang pack from %@ to see Voxel Max in your wording, even in a language Voxel Max doesn’t ship yet. The pack stays until you remove it." xml:space="preserve">
+        <source>Translators: open a .vmaxlang pack from %@ to see Voxel Max in your wording, even in a language Voxel Max doesn’t ship yet. The pack stays until you remove it.</source>
+        <target state="needs-review-translation">번역자용: %@에서 .vmaxlang 팩을 열면 Voxel Max가 아직 지원하지 않는 언어로도 직접 번역한 문구로 Voxel Max를 볼 수 있습니다. 팩은 제거할 때까지 유지됩니다.</target>
+        <note>Settings footer under Preview a Translation; the argument is the translations repository web address</note>
+      </trans-unit>
       <trans-unit id="Transparent, translucent objects (Help, Object Capture)" xml:space="preserve">
         <source>Transparent, translucent objects</source>
         <target state="translated">투명하거나 반투명한 물체</target>
@@ -12517,6 +12742,11 @@ Create an animation, then set poses over time.</source>
         <source>USDZ</source>
         <target state="translated">USDZ</target>
         <note>Display name for the USDZ export format.</note>
+      </trans-unit>
+      <trans-unit id="Unable to Compress Project" xml:space="preserve">
+        <source>Unable to Compress Project</source>
+        <target state="needs-review-translation">프로젝트를 압축할 수 없음</target>
+        <note>Title of an alert when a project can’t be compressed into an archive.</note>
       </trans-unit>
       <trans-unit id="Unable to Delete Scene" xml:space="preserve">
         <source>Unable to Delete Scene</source>
@@ -12794,6 +13024,11 @@ Create an animation, then set poses over time.</source>
         <target state="translated">Voxel Max에서 이 유형의 파일을 열 수 없습니다.</target>
         <note>Import error dialog: the chosen file’s format isn’t one Voxel Max can import</note>
       </trans-unit>
+      <trans-unit id="Voxel Max closed unexpectedly while using a translation pack, so the pack was removed." xml:space="preserve">
+        <source>Voxel Max closed unexpectedly while using a translation pack, so the pack was removed.</source>
+        <target state="needs-review-translation">번역 팩을 사용하는 중에 Voxel Max가 예기치 않게 종료되어 팩이 제거되었습니다.</target>
+        <note>Shown at launch after a crash while a translation pack was active</note>
+      </trans-unit>
       <trans-unit id="Voxel Max couldn’t access this file." xml:space="preserve">
         <source>Voxel Max couldn’t access this file.</source>
         <target state="translated">Voxel Max에서 이 파일에 접근할 수 없습니다.</target>
@@ -12823,6 +13058,21 @@ Create an animation, then set poses over time.</source>
         <source>Voxel Max couldn’t run the animation in this glTF file.</source>
         <target state="translated">Voxel Max에서 이 glTF 파일의 애니메이션을 실행할 수 없습니다.</target>
         <note>Import error dialog: the animation program inside a glTF file failed to start or run</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max couldn’t write the compressed copy. Check that there’s enough free space, then try again." xml:space="preserve">
+        <source>Voxel Max couldn’t write the compressed copy. Check that there’s enough free space, then try again.</source>
+        <target state="needs-review-translation">Voxel Max에서 압축된 사본을 쓸 수 없습니다. 여유 공간이 충분한지 확인한 다음 다시 시도하십시오.</target>
+        <note>Message of the alert shown when a project can’t be compressed into an archive.</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max follows your Mac’s language. To choose another, open Language &amp; Region in System Settings and choose Voxel Max under Applications." xml:space="preserve">
+        <source>Voxel Max follows your Mac’s language. To choose another, open Language &amp; Region in System Settings and choose Voxel Max under Applications.</source>
+        <target state="translated">Voxel Max는 Mac의 언어를 따릅니다. 다른 언어를 선택하려면 시스템 설정에서 언어 및 지역을 열고 앱에서 Voxel Max를 선택하십시오.</target>
+        <note>Settings footer under Language on Mac: how to choose the app language in System Settings</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max follows your device’s language. To choose another, open Voxel Max in the Settings app." xml:space="preserve">
+        <source>Voxel Max follows your device’s language. To choose another, open Voxel Max in the Settings app.</source>
+        <target state="translated">Voxel Max는 기기의 언어를 따릅니다. 다른 언어를 선택하려면 설정 앱에서 Voxel Max를 여십시오.</target>
+        <note>Settings footer under Language on iPhone and iPad: how to choose the app language in the Settings app</note>
       </trans-unit>
       <trans-unit id="Voxel Max needs access to the VoxEdit project folder." xml:space="preserve">
         <source>Voxel Max needs access to the VoxEdit project folder.</source>
@@ -13371,6 +13621,11 @@ detail without flipping, or Flip Object Anyway.</source>
         <source>z-axis orientation</source>
         <target state="translated">Z축 방향</target>
         <note>Qubicle file header field</note>
+      </trans-unit>
+      <trans-unit id="“%@” isn’t a language code Voxel Max can read. Use a code like pl, pt-BR or zh-Hans." xml:space="preserve">
+        <source>“%@” isn’t a language code Voxel Max can read. Use a code like pl, pt-BR or zh-Hans.</source>
+        <target state="needs-review-translation">‘%@’은(는) Voxel Max가 읽을 수 있는 언어 코드가 아닙니다. pl, pt-BR 또는 zh-Hans와 같은 코드를 사용하십시오.</target>
+        <note>Translation preview: the file names a malformed language code; the argument is that code</note>
       </trans-unit>
       <trans-unit id="“%@” isn’t in the ZIP file." xml:space="preserve">
         <source>“%@” isn’t in the ZIP file.</source>
@@ -21456,29 +21711,37 @@ These files could not be recovered: %@</source>
         <source>A ray-traced octopus animation made in Voxel Max</source>
         <target state="translated">Voxel Max에서 레이 트레이싱으로 만든 문어 애니메이션</target>
       </trans-unit>
-      <trans-unit id="WHATSNEW_TIMELINE_TITLE" xml:space="preserve">
-        <source>Animation Timeline</source>
-        <target state="translated">애니메이션 타임라인</target>
+      <trans-unit id="WHATSNEW_LANGUAGES_TITLE" xml:space="preserve">
+        <source>In Your Language</source>
+        <target state="translated">내 언어로</target>
       </trans-unit>
-      <trans-unit id="WHATSNEW_TIMELINE_SUBTITLE" xml:space="preserve">
-        <source>Pose, keyframe and record live.</source>
-        <target state="translated">포즈를 잡고 키 프레임을 추가하고 실시간으로 기록합니다.</target>
+      <trans-unit id="WHATSNEW_LANGUAGES_SUBTITLE" xml:space="preserve">
+        <source>Nine new languages, from menus to tips.</source>
+        <target state="translated">메뉴부터 팁까지, 9개 언어를 새로 지원합니다.</target>
       </trans-unit>
-      <trans-unit id="WHATSNEW_POSING_TITLE" xml:space="preserve">
-        <source>Inverse Kinematics</source>
-        <target state="translated">역운동학</target>
+      <trans-unit id="WHATSNEW_SAVES_TITLE" xml:space="preserve">
+        <source>Faster Saves</source>
+        <target state="translated">더 빠른 저장</target>
       </trans-unit>
-      <trans-unit id="WHATSNEW_POSING_SUBTITLE" xml:space="preserve">
-        <source>Hands and feet stay planted.</source>
-        <target state="translated">손과 발이 제자리에 고정됩니다.</target>
+      <trans-unit id="WHATSNEW_SAVES_SUBTITLE" xml:space="preserve">
+        <source>Smaller scenes. Update Voxel Max on all your devices.</source>
+        <target state="translated">장면이 더 작아졌습니다. 모든 기기에서 Voxel Max를 업데이트하십시오.</target>
       </trans-unit>
-      <trans-unit id="WHATSNEW_SCENES_TITLE" xml:space="preserve">
-        <source>Animated Scenes</source>
-        <target state="translated">애니메이션 장면</target>
+      <trans-unit id="WHATSNEW_MODELS_TITLE" xml:space="preserve">
+        <source>More 3D Models</source>
+        <target state="translated">더 많은 3D 모델</target>
       </trans-unit>
-      <trans-unit id="WHATSNEW_SCENES_SUBTITLE" xml:space="preserve">
-        <source>Open one in New Scene. It plays.</source>
-        <target state="translated">‘새로운 장면’에서 하나를 열면 바로 재생됩니다.</target>
+      <trans-unit id="WHATSNEW_MODELS_SUBTITLE" xml:space="preserve">
+        <source>Including glowing ones, voxelized much faster.</source>
+        <target state="translated">발광하는 모델도 지원하며 훨씬 빠르게 복셀로 변환합니다.</target>
+      </trans-unit>
+      <trans-unit id="WHATSNEW_EDITING_TITLE" xml:space="preserve">
+        <source>Many Improvements</source>
+        <target state="needs-review-translation">다양한 개선 사항</target>
+      </trans-unit>
+      <trans-unit id="WHATSNEW_EDITING_SUBTITLE" xml:space="preserve">
+        <source>Fresh Outline previews and clear names for copies.</source>
+        <target state="translated">항상 최신 미리보기, 알기 쉬운 사본 이름.</target>
       </trans-unit>
     </body>
   </file>
