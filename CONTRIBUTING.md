@@ -90,6 +90,8 @@ Then:
 
 Every pull request builds a translation pack for each language, so you can see your wording on your own device before it ships.
 
+Previewing needs Voxel Max 1.5.60 or later.
+
 1. In the checks list at the bottom of your pull request, choose **Details** next to **Check and build translation packs**.
 2. Choose **Summary** in the sidebar, then download **translation-packs** from **Artifacts** at the bottom of the page. You need to be signed in to GitHub.
 3. Unzip it. It holds one `<code>.vmaxlang` file per language.
