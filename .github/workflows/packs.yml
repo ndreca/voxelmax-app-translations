@@ -1,0 +1,38 @@
+name: Check and build translation packs
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  packs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check translations
+        run: python3 tools/check.py
+      - name: Build packs
+        run: |
+          for file in languages/*.xliff; do
+            python3 tools/build_pack.py "$(basename "$file" .xliff)" --out dist
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: translation-packs
+          path: dist/*.vmaxlang
+          if-no-files-found: error
+      - name: Explain how to preview
+        run: |
+          {
+            echo "### Preview this translation in Voxel Max"
+            echo
+            echo "Download **translation-packs** from the Artifacts list at the bottom of [this run's summary](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}) and unzip it. Send \`<language>.vmaxlang\` to your iPhone, iPad or Mac with AirDrop, Files or Mail, open it, and choose **Preview**. See [CONTRIBUTING.md](${{ github.server_url }}/${{ github.repository }}/blob/main/CONTRIBUTING.md#see-your-translation-in-the-app) for details."
+          } >> "$GITHUB_STEP_SUMMARY"

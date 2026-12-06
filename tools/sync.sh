@@ -6,7 +6,10 @@ CMD=$1; APP=${2:A}
 [ -n "$CMD" ] && [ -d "$APP/scripts/l10n" ] || usage
 case $CMD in
   export)
-    zsh $APP/scripts/l10n/sync_repo.sh $REPO ${@:3} ;;
+    zsh $APP/scripts/l10n/sync_repo.sh $REPO ${@:3}
+    VERSION=$(sed -n 's/^MARKETING_VERSION *= *//p' $APP/Config.xcconfig)
+    COMMIT=$(git -C $APP rev-parse --short=9 HEAD)
+    print "{\n  \"appVersion\": \"$VERSION\",\n  \"appCommit\": \"$COMMIT\"\n}" > $REPO/source.json ;;
   import)
     FILE=${3:?$(usage)}
     ARGS=()

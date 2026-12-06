@@ -1,2 +1,4 @@
 .DS_Store
 *.import.json
+dist/
+__pycache__/
