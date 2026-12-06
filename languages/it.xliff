@@ -9528,6 +9528,11 @@ nel modello finale potrebbero mancare alcune parti.</target>
         <target state="needs-review-translation">Creato per Voxel Max %@. I testi aggiunti in seguito appaiono nella versione originale.</target>
         <note>Translation pack sheet: the pack is older than the app; the argument is a version number</note>
       </trans-unit>
+      <trans-unit id="Made with a Newer Voxel Max" xml:space="preserve">
+        <source>Made with a Newer Voxel Max</source>
+        <target state="needs-review-translation">Creata con una versione più recente di Voxel Max</target>
+        <note>Title of the notice shown when a scene was saved by a newer version of Voxel Max than the one installed.</note>
+      </trans-unit>
       <trans-unit id="MagicaVoxel" xml:space="preserve">
         <source>MagicaVoxel</source>
         <target state="translated">MagicaVoxel</target>
@@ -13076,6 +13081,11 @@ Crea un’animazione, quindi imposta le pose nel tempo.</target>
       <trans-unit id="Untitled" xml:space="preserve">
         <source>Untitled</source>
         <target state="translated">Senza titolo</target>
+      </trans-unit>
+      <trans-unit id="Update Voxel Max to open this scene." xml:space="preserve">
+        <source>Update Voxel Max to open this scene.</source>
+        <target state="needs-review-translation">Aggiorna Voxel Max per aprire questa scena.</target>
+        <note>Message shown when a scene was saved by a newer version of Voxel Max than the one installed.</note>
       </trans-unit>
       <trans-unit id="Uploading to iCloud, %lld percent" xml:space="preserve">
         <source>Uploading to iCloud, %lld percent</source>
