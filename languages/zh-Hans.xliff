@@ -21606,6 +21606,26 @@ These files could not be recovered: %@</source>
         <source>Show the intro slides</source>
         <target state="translated">显示入门幻灯片</target>
       </trans-unit>
+      <trans-unit id="HELP_GETTING_STARTED" xml:space="preserve">
+        <source>Getting Started</source>
+        <target state="translated">入门</target>
+      </trans-unit>
+      <trans-unit id="HELP_USER_MANUAL" xml:space="preserve">
+        <source>User Manual</source>
+        <target state="translated">用户手册</target>
+      </trans-unit>
+      <trans-unit id="HELP_FIRST_ANIMATION" xml:space="preserve">
+        <source>Your First Animation</source>
+        <target state="translated">制作第一个动画</target>
+      </trans-unit>
+      <trans-unit id="HELP_FOUNDRY" xml:space="preserve">
+        <source>Foundry</source>
+        <target state="translated">Foundry</target>
+      </trans-unit>
+      <trans-unit id="HELP_WHATS_NEW" xml:space="preserve">
+        <source>What’s New</source>
+        <target state="translated">新功能</target>
+      </trans-unit>
       <trans-unit id="SOCIAL_FEATURES" xml:space="preserve">
         <source>Features</source>
         <target state="translated">功能</target>

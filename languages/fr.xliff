@@ -21750,6 +21750,26 @@ Ces fichiers n’ont pas pu être récupérés : %@</target>
         <source>Show the intro slides</source>
         <target state="translated">Afficher les diapositives d’introduction</target>
       </trans-unit>
+      <trans-unit id="HELP_GETTING_STARTED" xml:space="preserve">
+        <source>Getting Started</source>
+        <target state="translated">Premiers pas</target>
+      </trans-unit>
+      <trans-unit id="HELP_USER_MANUAL" xml:space="preserve">
+        <source>User Manual</source>
+        <target state="translated">Manuel d’utilisation</target>
+      </trans-unit>
+      <trans-unit id="HELP_FIRST_ANIMATION" xml:space="preserve">
+        <source>Your First Animation</source>
+        <target state="translated">Votre première animation</target>
+      </trans-unit>
+      <trans-unit id="HELP_FOUNDRY" xml:space="preserve">
+        <source>Foundry</source>
+        <target state="translated">Foundry</target>
+      </trans-unit>
+      <trans-unit id="HELP_WHATS_NEW" xml:space="preserve">
+        <source>What’s New</source>
+        <target state="translated">Nouveautés</target>
+      </trans-unit>
       <trans-unit id="SOCIAL_FEATURES" xml:space="preserve">
         <source>Features</source>
         <target state="translated">Fonctionnalités</target>

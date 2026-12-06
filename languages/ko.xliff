@@ -21606,6 +21606,26 @@ These files could not be recovered: %@</source>
         <source>Show the intro slides</source>
         <target state="translated">소개 슬라이드를 표시합니다</target>
       </trans-unit>
+      <trans-unit id="HELP_GETTING_STARTED" xml:space="preserve">
+        <source>Getting Started</source>
+        <target state="translated">시작하기</target>
+      </trans-unit>
+      <trans-unit id="HELP_USER_MANUAL" xml:space="preserve">
+        <source>User Manual</source>
+        <target state="translated">사용 설명서</target>
+      </trans-unit>
+      <trans-unit id="HELP_FIRST_ANIMATION" xml:space="preserve">
+        <source>Your First Animation</source>
+        <target state="translated">첫 애니메이션 만들기</target>
+      </trans-unit>
+      <trans-unit id="HELP_FOUNDRY" xml:space="preserve">
+        <source>Foundry</source>
+        <target state="translated">Foundry</target>
+      </trans-unit>
+      <trans-unit id="HELP_WHATS_NEW" xml:space="preserve">
+        <source>What’s New</source>
+        <target state="translated">새로운 기능</target>
+      </trans-unit>
       <trans-unit id="SOCIAL_FEATURES" xml:space="preserve">
         <source>Features</source>
         <target state="translated">기능</target>

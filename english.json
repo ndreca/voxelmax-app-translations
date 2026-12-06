@@ -5037,6 +5037,11 @@
   "VOXELS_ONLY_CONSTRAINTS.tooltip": "When enabled, draws only over existing voxels"
  },
  "SettingsHelp": {
+  "HELP_FIRST_ANIMATION": "Your First Animation",
+  "HELP_FOUNDRY": "Foundry",
+  "HELP_GETTING_STARTED": "Getting Started",
+  "HELP_USER_MANUAL": "User Manual",
+  "HELP_WHATS_NEW": "What’s New",
   "INTRO_SLIDES_SUBTITLE": "Show the intro slides",
   "INTRO_SLIDES_TITLE": "Intro Slides",
   "SOCIAL_CONTACT_US": "Contact Us",
