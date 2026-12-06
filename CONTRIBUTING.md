@@ -134,7 +134,7 @@ Assisted-by: <tool name>
 4. Translate in further pull requests, a section at a time, and preview each with a pack.
 5. Before the language ships, every screen is checked on iPhone, iPad and Mac so no text is cut off.
 
-Polish is started: `languages/pl.xliff` has five strings translated, and `glossary/pl.md` and `style/pl.md` are stubs waiting for a Polish speaker.
+Polish is started: `languages/pl.xliff` translates the translation preview itself (its banner, menu, sheet and messages) and the main Settings headings, so a Polish pack demonstrates the preview, and `glossary/pl.md` and `style/pl.md` are stubs waiting for a Polish speaker.
 
 ## What we can't accept
 

@@ -261,7 +261,7 @@
       </trans-unit>
       <trans-unit id="%@ (Preview)" xml:space="preserve">
         <source>%@ (Preview)</source>
-        <target state="new" />
+        <target state="needs-review-translation">%@ (podgląd)</target>
         <note>Settings value for Language while a translation is previewed, as in “Polski (Preview)”</note>
       </trans-unit>
       <trans-unit id="%@ (System)" xml:space="preserve">
@@ -7030,7 +7030,7 @@
       </trans-unit>
       <trans-unit id="By %@" xml:space="preserve">
         <source>By %@</source>
-        <target state="new" />
+        <target state="needs-review-translation">Autor: %@</target>
         <note>Translation pack sheet: who made the pack; the argument is a list of names</note>
       </trans-unit>
       <trans-unit id="Bézier" xml:space="preserve">
@@ -7125,7 +7125,7 @@
       </trans-unit>
       <trans-unit id="Can’t Preview This File" xml:space="preserve">
         <source>Can’t Preview This File</source>
-        <target state="new" />
+        <target state="needs-review-translation">Nie można wyświetlić podglądu tego pliku</target>
         <note>Translation preview: title when a file can't be loaded</note>
       </trans-unit>
       <trans-unit id="Capture Help (Help, Object Capture)" xml:space="preserve">
@@ -7436,17 +7436,17 @@ Select it in the scene or the Asset Manager.</source>
       </trans-unit>
       <trans-unit id="Close and reopen Voxel Max to apply this change." xml:space="preserve">
         <source>Close and reopen Voxel Max to apply this change.</source>
-        <target state="new" />
+        <target state="needs-review-translation">Zamknij i ponownie otwórz Voxel Max, aby zastosować tę zmianę.</target>
         <note>iPhone and iPad: a translation preview option takes effect after reopening the app</note>
       </trans-unit>
       <trans-unit id="Close and reopen Voxel Max to show its own text again." xml:space="preserve">
         <source>Close and reopen Voxel Max to show its own text again.</source>
-        <target state="new" />
+        <target state="needs-review-translation">Zamknij i ponownie otwórz Voxel Max, aby przywrócić jego oryginalne teksty.</target>
         <note>iPhone and iPad: removing the translation pack takes effect after reopening the app</note>
       </trans-unit>
       <trans-unit id="Close and reopen Voxel Max to use %@." xml:space="preserve">
         <source>Close and reopen Voxel Max to use %@.</source>
-        <target state="new" />
+        <target state="needs-review-translation">Zamknij i ponownie otwórz Voxel Max, aby używać języka: %@.</target>
         <note>iPhone and iPad: the translation pack takes effect after reopening the app; the argument is the language name</note>
       </trans-unit>
       <trans-unit id="Close animation editor" xml:space="preserve">
@@ -8466,7 +8466,7 @@ Select it in the scene or the Asset Manager.</source>
       </trans-unit>
       <trans-unit id="Every phrase in this pack passed the checks." xml:space="preserve">
         <source>Every phrase in this pack passed the checks.</source>
-        <target state="new" />
+        <target state="needs-review-translation">Wszystkie frazy w tym pakiecie przeszły kontrolę.</target>
         <note>Translation preview issues list: no problems</note>
       </trans-unit>
       <trans-unit id="Execute ${command}" xml:space="preserve">
@@ -8839,7 +8839,7 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="General" xml:space="preserve">
         <source>General</source>
-        <target state="new" />
+        <target state="needs-review-translation">Ogólne</target>
         <note>Settings section title: the first section, holding the app language</note>
       </trans-unit>
       <trans-unit id="Generated native glTF geometry contains a zero direction" xml:space="preserve">
@@ -8965,7 +8965,7 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="Help" xml:space="preserve">
         <source>Help</source>
-        <target state="new" />
+        <target state="needs-review-translation">Pomoc</target>
         <note>A button that opens a help sheet.</note>
       </trans-unit>
       <trans-unit id="Help (Object Capture)" xml:space="preserve">
@@ -9015,7 +9015,7 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="Highlight Untranslated" xml:space="preserve">
         <source>Highlight Untranslated</source>
-        <target state="new" />
+        <target state="needs-review-translation">Wyróżnij nieprzetłumaczone</target>
         <note>Banner menu toggle: mark text that still shows the shipped wording</note>
       </trans-unit>
       <trans-unit id="Hinge" xml:space="preserve">
@@ -9580,7 +9580,7 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="Language" xml:space="preserve">
         <source>Language</source>
-        <target state="new" />
+        <target state="needs-review-translation">Język</target>
         <note>Settings row title: the language Voxel Max is shown in</note>
       </trans-unit>
       <trans-unit id="Last Opened" xml:space="preserve">
@@ -9590,7 +9590,7 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="Later" xml:space="preserve">
         <source>Later</source>
-        <target state="new" />
+        <target state="needs-review-translation">Później</target>
         <note>Button that postpones a relaunch</note>
       </trans-unit>
       <trans-unit id="Later 1 Frame" xml:space="preserve">
@@ -9603,7 +9603,7 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="Layout stays left-to-right in preview." xml:space="preserve">
         <source>Layout stays left-to-right in preview.</source>
-        <target state="new" />
+        <target state="needs-review-translation">W podglądzie układ pozostaje od lewej do prawej.</target>
         <note>Translation pack sheet: right-to-left languages show their text, but the layout is not mirrored</note>
       </trans-unit>
       <trans-unit id="Leave blank, or enter a whole number from 0 to 1000" xml:space="preserve">
@@ -9730,7 +9730,7 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="Made for Voxel Max %@. Phrases added since then show the shipped text." xml:space="preserve">
         <source>Made for Voxel Max %@. Phrases added since then show the shipped text.</source>
-        <target state="new" />
+        <target state="needs-review-translation">Przygotowano dla Voxel Max %@. Frazy dodane później są wyświetlane w oryginalnej wersji.</target>
         <note>Translation pack sheet: the pack is older than the app; the argument is a version number</note>
       </trans-unit>
       <trans-unit id="MagicaVoxel" xml:space="preserve">
@@ -10418,7 +10418,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="OK" xml:space="preserve">
         <source>OK</source>
-        <target state="new" />
+        <target state="needs-review-translation">OK</target>
       </trans-unit>
       <trans-unit id="OKTitle" xml:space="preserve">
         <source>OK</source>
@@ -11112,11 +11112,11 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Preview" xml:space="preserve">
         <source>Preview</source>
-        <target state="new" />
+        <target state="needs-review-translation">Podgląd</target>
       </trans-unit>
       <trans-unit id="Preview %@ Translation?" xml:space="preserve">
         <source>Preview %@ Translation?</source>
-        <target state="new" />
+        <target state="needs-review-translation">Wyświetlić podgląd tłumaczenia: %@?</target>
         <note>Translation pack sheet title; the argument is the language name, as in “Polski · Polish”</note>
       </trans-unit>
       <trans-unit id="Preview Range" xml:space="preserve">
@@ -11129,7 +11129,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Preview a Translation…" xml:space="preserve">
         <source>Preview a Translation…</source>
-        <target state="new" />
+        <target state="needs-review-translation">Podgląd tłumaczenia…</target>
         <note>Settings button: load a translation pack to see the app in that wording</note>
       </trans-unit>
       <trans-unit id="Preview animation" xml:space="preserve">
@@ -11151,7 +11151,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Previewing %@" xml:space="preserve">
         <source>Previewing %@</source>
-        <target state="new" />
+        <target state="needs-review-translation">Podgląd: %@</target>
         <note>Banner shown on every screen while a translation is previewed; the argument is the language name in that language</note>
       </trans-unit>
       <trans-unit id="Previous Key" xml:space="preserve">
@@ -11359,22 +11359,22 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Relaunch Now" xml:space="preserve">
         <source>Relaunch Now</source>
-        <target state="new" />
+        <target state="needs-review-translation">Uruchom ponownie teraz</target>
         <note>Button that quits and reopens Voxel Max on Mac</note>
       </trans-unit>
       <trans-unit id="Relaunch Voxel Max to apply this change." xml:space="preserve">
         <source>Relaunch Voxel Max to apply this change.</source>
-        <target state="new" />
+        <target state="needs-review-translation">Uruchom ponownie Voxel Max, aby zastosować tę zmianę.</target>
         <note>Mac: a translation preview option takes effect after a relaunch</note>
       </trans-unit>
       <trans-unit id="Relaunch Voxel Max to show its own text again." xml:space="preserve">
         <source>Relaunch Voxel Max to show its own text again.</source>
-        <target state="new" />
+        <target state="needs-review-translation">Uruchom ponownie Voxel Max, aby przywrócić jego oryginalne teksty.</target>
         <note>Mac: removing the translation pack takes effect after a relaunch</note>
       </trans-unit>
       <trans-unit id="Relaunch Voxel Max to use %@." xml:space="preserve">
         <source>Relaunch Voxel Max to use %@.</source>
-        <target state="new" />
+        <target state="needs-review-translation">Uruchom ponownie Voxel Max, aby używać języka: %@.</target>
         <note>Mac: the translation pack takes effect after a relaunch; the argument is the language name</note>
       </trans-unit>
       <trans-unit id="Remove %@ key at frame %@" xml:space="preserve">
@@ -11396,7 +11396,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Remove Translation Pack" xml:space="preserve">
         <source>Remove Translation Pack</source>
-        <target state="new" />
+        <target state="needs-review-translation">Usuń pakiet tłumaczenia</target>
         <note>Settings and banner menu item: remove the installed translation pack</note>
       </trans-unit>
       <trans-unit id="Remove from Recents" xml:space="preserve">
@@ -12180,7 +12180,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Show Issues" xml:space="preserve">
         <source>Show Issues</source>
-        <target state="new" />
+        <target state="needs-review-translation">Pokaż problemy</target>
         <note>Banner menu item: list the strings skipped from the translation pack</note>
       </trans-unit>
       <trans-unit id="Show Menu" xml:space="preserve">
@@ -12235,7 +12235,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Shows preview options" xml:space="preserve">
         <source>Shows preview options</source>
-        <target state="new" />
+        <target state="needs-review-translation">Pokazuje opcje podglądu</target>
         <note>VoiceOver hint for the translation preview banner</note>
       </trans-unit>
       <trans-unit id="Shows the parts list" xml:space="preserve">
@@ -12269,7 +12269,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Skipped because they would break the app: %lld. Choose Show Issues in the banner to see them." xml:space="preserve">
         <source>Skipped because they would break the app: %lld. Choose Show Issues in the banner to see them.</source>
-        <target state="new" />
+        <target state="needs-review-translation">Pominięte, ponieważ uszkodziłyby aplikację: %lld. Aby je zobaczyć, wybierz Pokaż problemy na banerze.</target>
         <note>Translation pack sheet: strings that failed the checks; the argument is their number</note>
       </trans-unit>
       <trans-unit id="Smooth" xml:space="preserve">
@@ -12817,7 +12817,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="The translation pack can’t be read anymore, so it was removed." xml:space="preserve">
         <source>The translation pack can’t be read anymore, so it was removed.</source>
-        <target state="new" />
+        <target state="needs-review-translation">Nie można już odczytać pakietu tłumaczenia, więc został usunięty.</target>
         <note>Shown at launch when the stored translation pack is damaged or unreadable</note>
       </trans-unit>
       <trans-unit id="The whole selection must fit at unoccupied key times." xml:space="preserve">
@@ -12872,7 +12872,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="This file has no translated phrases Voxel Max can show." xml:space="preserve">
         <source>This file has no translated phrases Voxel Max can show.</source>
-        <target state="new" />
+        <target state="needs-review-translation">Ten plik nie zawiera przetłumaczonych fraz, które Voxel Max może wyświetlić.</target>
         <note>Translation preview: every string was empty, skipped or not previewable</note>
       </trans-unit>
       <trans-unit id="This glTF file is damaged or incomplete." xml:space="preserve">
@@ -12891,7 +12891,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="This isn’t a Voxel Max translation pack. Choose a .vmaxlang or .xliff file from the translations repository." xml:space="preserve">
         <source>This isn’t a Voxel Max translation pack. Choose a .vmaxlang or .xliff file from the translations repository.</source>
-        <target state="new" />
+        <target state="needs-review-translation">To nie jest pakiet tłumaczenia Voxel Max. Wybierz plik .vmaxlang lub .xliff z repozytorium tłumaczeń.</target>
         <note>Translation preview: the chosen file could not be read</note>
       </trans-unit>
       <trans-unit id="This limb's joints are not set, so its parts may separate when it bends. To set them, open %@'s menu in the Scene outline and choose Set Joint Pivots of Group. Keys already on the limb will then turn about the new joints." xml:space="preserve">
@@ -12909,12 +12909,12 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="This pack can’t be opened safely. Download it again from the translations repository." xml:space="preserve">
         <source>This pack can’t be opened safely. Download it again from the translations repository.</source>
-        <target state="new" />
+        <target state="needs-review-translation">Tego pakietu nie można bezpiecznie otworzyć. Pobierz go ponownie z repozytorium tłumaczeń.</target>
         <note>Translation preview: the zip was malformed, too large or held unexpected paths</note>
       </trans-unit>
       <trans-unit id="This pack’s manifest is missing or doesn’t match its translation file." xml:space="preserve">
         <source>This pack’s manifest is missing or doesn’t match its translation file.</source>
-        <target state="new" />
+        <target state="needs-review-translation">Brakuje manifestu tego pakietu lub nie pasuje on do pliku tłumaczenia.</target>
         <note>Translation preview: manifest.json missing, unreadable or naming another language</note>
       </trans-unit>
       <trans-unit id="This part" xml:space="preserve">
@@ -13048,22 +13048,22 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Translated: %lld of %lld (%@)" xml:space="preserve">
         <source>Translated: %lld of %lld (%@)</source>
-        <target state="new" />
+        <target state="needs-review-translation">Przetłumaczono: %lld z %lld (%@)</target>
         <note>Translation pack sheet: how much of the app the pack covers; arguments are counts and a percentage</note>
       </trans-unit>
       <trans-unit id="Translation Pack Added" xml:space="preserve">
         <source>Translation Pack Added</source>
-        <target state="new" />
+        <target state="needs-review-translation">Dodano pakiet tłumaczenia</target>
         <note>Title after a translation pack is installed</note>
       </trans-unit>
       <trans-unit id="Translation Pack Removed" xml:space="preserve">
         <source>Translation Pack Removed</source>
-        <target state="new" />
+        <target state="needs-review-translation">Usunięto pakiet tłumaczenia</target>
         <note>Title after the translation pack is removed</note>
       </trans-unit>
       <trans-unit id="Translators: open a .vmaxlang pack from %@ to see Voxel Max in your wording, even in a language Voxel Max doesn’t ship yet. The pack stays until you remove it." xml:space="preserve">
         <source>Translators: open a .vmaxlang pack from %@ to see Voxel Max in your wording, even in a language Voxel Max doesn’t ship yet. The pack stays until you remove it.</source>
-        <target state="new" />
+        <target state="needs-review-translation">Tłumacze: otwórz pakiet .vmaxlang z %@, aby zobaczyć Voxel Max we własnym tłumaczeniu, także w języku, którego Voxel Max jeszcze nie obsługuje. Pakiet pozostaje, dopóki go nie usuniesz.</target>
         <note>Settings footer under Preview a Translation; the argument is the translations repository web address</note>
       </trans-unit>
       <trans-unit id="Transparent, translucent objects (Help, Object Capture)" xml:space="preserve">
@@ -13453,7 +13453,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Voxel Max closed unexpectedly while using a translation pack, so the pack was removed." xml:space="preserve">
         <source>Voxel Max closed unexpectedly while using a translation pack, so the pack was removed.</source>
-        <target state="new" />
+        <target state="needs-review-translation">Voxel Max nieoczekiwanie się zamknął podczas używania pakietu tłumaczenia, więc pakiet został usunięty.</target>
         <note>Shown at launch after a crash while a translation pack was active</note>
       </trans-unit>
       <trans-unit id="Voxel Max couldn’t access this file." xml:space="preserve">
@@ -21076,7 +21076,7 @@ These files could not be recovered: %@</source>
     <body>
       <trans-unit id="ACCESSIBILITY" xml:space="preserve">
         <source>Accessibility</source>
-        <target state="new" />
+        <target state="needs-review-translation">Dostępność</target>
       </trans-unit>
       <trans-unit id="ACKNOWLEDGEMENTS" xml:space="preserve">
         <source>Acknowledgements</source>
@@ -21108,7 +21108,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="APPEARANCE" xml:space="preserve">
         <source>Appearance</source>
-        <target state="new" />
+        <target state="needs-review-translation">Wygląd</target>
       </trans-unit>
       <trans-unit id="APPEARANCE_AUTO" xml:space="preserve">
         <source>Auto</source>
@@ -21216,7 +21216,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="EDITOR" xml:space="preserve">
         <source>Editor View</source>
-        <target state="new" />
+        <target state="needs-review-translation">Widok edytora</target>
       </trans-unit>
       <trans-unit id="EXPORT_SPIN_DIRECTION" xml:space="preserve">
         <source>Spin Direction</source>
@@ -21484,7 +21484,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="EXPORT" xml:space="preserve">
         <source>Export</source>
-        <target state="new" />
+        <target state="needs-review-translation">Eksport</target>
       </trans-unit>
       <trans-unit id="IMPORT_REPLICATE_TOKEN" xml:space="preserve">
         <source>Replicate AI Token</source>
@@ -21580,7 +21580,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="LIGHTING" xml:space="preserve">
         <source>Lighting</source>
-        <target state="new" />
+        <target state="needs-review-translation">Oświetlenie</target>
       </trans-unit>
       <trans-unit id="LIGHTING_BLINN" xml:space="preserve">
         <source>Blinn</source>
@@ -21656,7 +21656,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="PRESENTER" xml:space="preserve">
         <source>Presenter View</source>
-        <target state="new" />
+        <target state="needs-review-translation">Widok prezentacji</target>
       </trans-unit>
       <trans-unit id="PRESENTER_EDR" xml:space="preserve">
         <source>Extended Dynamic Range</source>
@@ -21732,7 +21732,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="RENDERING" xml:space="preserve">
         <source>Rendering</source>
-        <target state="new" />
+        <target state="needs-review-translation">Renderowanie</target>
       </trans-unit>
       <trans-unit id="RENDER_STYLE" xml:space="preserve">
         <source>Render Style</source>
@@ -21804,7 +21804,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="SHADOWS" xml:space="preserve">
         <source>Shadows</source>
-        <target state="new" />
+        <target state="needs-review-translation">Cienie</target>
       </trans-unit>
       <trans-unit id="SHADOWS_HARD" xml:space="preserve">
         <source>Hard</source>
@@ -21880,7 +21880,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="TROUBLESHOOTING" xml:space="preserve">
         <source>Troubleshooting</source>
-        <target state="new" />
+        <target state="needs-review-translation">Rozwiązywanie problemów</target>
       </trans-unit>
       <trans-unit id="UNDO_REDO_RESTORE_VIEW_ORIGIN" xml:space="preserve">
         <source>Undo/Redo Restore View Origin</source>
@@ -22000,11 +22000,11 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="ACKNOWLEDGEMENTS" xml:space="preserve">
         <source>Acknowledgements</source>
-        <target state="new" />
+        <target state="needs-review-translation">Podziękowania</target>
       </trans-unit>
       <trans-unit id="PRIVACY_POLICY" xml:space="preserve">
         <source>Privacy Policy</source>
-        <target state="new" />
+        <target state="needs-review-translation">Polityka prywatności</target>
       </trans-unit>
     </body>
   </file>
