@@ -26,7 +26,11 @@ description: Check a translation change, commit it with a DCO sign-off and an As
    git commit -s -m "<Language>: <what changed>" -m "Assisted-by: <tool name>"
    ```
    The sign-off must match the commit author. Never use an identity that isn't the contributor's.
-6. Push and open the pull request:
+6. If the contributor can't push to `ndreca/voxelmax-app-translations` (most can't), fork first. This makes the fork `origin` and the original `upstream`:
+   ```sh
+   gh repo fork --remote
+   ```
+   Then push and open the pull request:
    ```sh
    git push -u origin HEAD
    gh pr create --fill

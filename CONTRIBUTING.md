@@ -75,6 +75,8 @@ A pull request check fails if a commit lacks a matching sign-off. To fix your la
 
 ## Open a pull request
 
+Fork the repository on GitHub (or run `gh repo fork --remote`), push your branch to your fork, and open the pull request from there. Editing a file on github.com forks it for you.
+
 Keep one language per pull request. In the description, say in one line per string what was wrong and what it says now. The template lists the rest.
 
 Then:
@@ -88,8 +90,8 @@ Then:
 
 Every pull request builds a translation pack for each language, so you can see your wording on your own device before it ships.
 
-1. On your pull request, open the **Checks** tab and choose **Check and build translation packs**.
-2. Open **Summary** and download **translation-packs** from the Artifacts list at the bottom of the page.
+1. In the checks list at the bottom of your pull request, choose **Details** next to **Check and build translation packs**.
+2. Choose **Summary** in the sidebar, then download **translation-packs** from **Artifacts** at the bottom of the page. You need to be signed in to GitHub.
 3. Unzip it. It holds one `<code>.vmaxlang` file per language.
 4. Send `<code>.vmaxlang` to your iPhone, iPad or Mac with AirDrop, Files or Mail.
 5. Open the file. Voxel Max asks "Preview Polski · Polish Translation?" (with your language's name). Choose **Preview**.
