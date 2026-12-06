@@ -1,6 +1,6 @@
 # Translation pack format (.vmaxlang)
 
-A translation pack lets Voxel Max preview one language from this repository without a new build of the app. `tools/build_pack.py <code>` writes it to `dist/<code>.vmaxlang`. Voxel Max 1.5.60 and later can open packs.
+A translation pack lets Voxel Max preview one language from this repository without a new build of the app. `tools/build_pack.py <code>` writes it to `dist/<code>.vmaxlang`. Voxel Max 1.5.59 and later can open packs.
 
 ## Layout
 
