@@ -5,6 +5,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from english import english_for, load as load_english
 from placeholders import placeholders_match, self_test
 
 NS = {"x": "urn:oasis:names:tc:xliff:document:1.2"}
@@ -13,9 +14,9 @@ PROTECTED = ["Voxel Max", "Foundry", "MagicaVoxel", "Qubicle", "VoxEdit", "Block
 CEDILLA = re.compile("[şţŞŢ]")
 
 
-def check(source, target, lang):
+def check(source, target, lang, english=None):
     problems = []
-    if not placeholders_match(source, target):
+    if not placeholders_match(source if english is None else english, target):
         problems.append("placeholders differ from the English")
     if sorted(MARKUP.findall(source)) != sorted(MARKUP.findall(target)):
         problems.append("markup tags differ from the English")
@@ -44,6 +45,7 @@ def main(paths):
         return 1
     failures = 0
     notes = 0
+    reference = load_english()
     files = [Path(p) for p in paths] or sorted(Path(__file__).resolve().parents[1].joinpath("languages").glob("*.xliff"))
     for path in files:
         root = ET.parse(path).getroot()
@@ -53,9 +55,20 @@ def main(paths):
                 source = unit.find("x:source", NS).text or ""
                 target_node = unit.find("x:target", NS)
                 target = target_node.text if target_node is not None else None
+                english = None
+                if reference is not None:
+                    english = english_for(reference, file.get("original"), unit.get("id"))
+                    if english is None:
+                        failures += 1
+                        print(f"{path.name}: {file.get('original')} › {unit.get('id')}: not a string in the app; remove this unit")
+                        continue
+                    if source != english and "|==|plural." not in unit.get("id"):
+                        failures += 1
+                        print(f"{path.name}: {file.get('original')} › {unit.get('id')}: the English <source> was changed; keep it as exported")
+                        continue
                 if not target:
                     continue
-                for problem in check(source, target, lang):
+                for problem in check(source, target, lang, english):
                     failures += 1
                     print(f"{path.name}: {file.get('original')} › {unit.get('id')}: {problem}")
                 for warning in warnings(source, target):

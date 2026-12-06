@@ -2,8 +2,9 @@ import json
 import re
 from pathlib import Path
 
-PLACEHOLDER = re.compile(r"%(?:\d+\$)?[-+0#]*\d*(?:\.\d+)?(?:lld|llu|ld|lu|hhd|d|i|u|x|X|f|g|e|@|s|c|%)|%#@[A-Za-z0-9_]+@")
-SPECIFIER = re.compile(r"^%(?:(\d+)\$)?[-+0#]*\d*(?:\.\d+)?(.+)$")
+CONVERSION = re.compile(r"%(?:(\d+)\$)?([-+ 0#']*)(\d+|\*)?(?:\.(\d+|\*))?(hh|h|ll|l|q|L|z|t|j)?([@dDiuUxXoOfFeEgGaAcCsSpn%])|%#@[A-Za-z0-9_]+@")
+INTEGERS = {"d", "i", "u"}
+DECIMALS = {"f", "g", "e"}
 VECTORS = Path(__file__).resolve().with_name("placeholder_vectors.json")
 
 
@@ -12,21 +13,39 @@ def signature(text):
     variables = []
     following = 1
     explicit = implicit = False
-    for token in PLACEHOLDER.findall(text):
-        if token == "%%":
-            continue
+    for match in CONVERSION.finditer(text):
+        token = match.group(0)
         if token.startswith("%#@"):
             variables.append(token)
             continue
-        match = SPECIFIER.match(token)
-        if match.group(1) and int(match.group(1)) > 0:
+        position, flags, width, precision, length, kind = match.groups()
+        length = length or ""
+        if flags or width is not None:
+            return None
+        if kind == "%":
+            if position or precision is not None or length:
+                return None
+            continue
+        if kind == "@":
+            allowed = not length and precision is None
+        elif kind in INTEGERS:
+            allowed = length in ("", "l", "ll") and precision is None
+        elif kind in DECIMALS:
+            allowed = not length and (precision is None or precision.isdigit())
+        else:
+            allowed = False
+        if not allowed:
+            return None
+        if position is not None:
+            if int(position) <= 0:
+                return None
             explicit = True
-            index = int(match.group(1))
+            index = int(position)
         else:
             implicit = True
             index = following
             following += 1
-        kind = match.group(2)
+        kind = length + kind
         if arguments.get(index, kind) != kind:
             return None
         arguments[index] = kind
@@ -36,8 +55,10 @@ def signature(text):
 
 
 def placeholders_match(source, target):
-    a, b = signature(source), signature(target)
-    return a is not None and b is not None and a == b
+    expected = signature(source)
+    if expected is None:
+        return True
+    return signature(target) == expected
 
 
 def self_test():

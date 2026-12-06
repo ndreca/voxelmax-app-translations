@@ -1,11 +1,128 @@
 [
-  {"source": "%@%lld animations", "target": "%@%lld animacji", "valid": true, "why": "same order"},
-  {"source": "%lld keys · %@", "target": "%2$@ · %1$lld kluczy", "valid": true, "why": "a correct reorder"},
-  {"source": "%@%lld animations", "target": "%1$lld animacji %2$@", "valid": false, "why": "positions swap the types"},
-  {"source": "%@ and %@", "target": "%2$@ i %3$@", "valid": false, "why": "position 3 does not exist"},
-  {"source": "%@ and %lld", "target": "%1$@ i %lld", "valid": false, "why": "mixes numbered and unnumbered"},
-  {"source": "Broken %@", "target": "Zepsute %d", "valid": false, "why": "different type"},
-  {"source": "%lld of %lld", "target": "%1$lld z %1$lld", "valid": false, "why": "drops an argument"},
-  {"source": "100%% done %@", "target": "%@ gotowe w 100%%", "valid": true, "why": "literal percent is not an argument"},
-  {"source": "%#@frames@", "target": "%#@frames@", "valid": true, "why": "plural variable kept"}
+  {
+    "source": "%@%lld animations",
+    "target": "%@%lld animacji",
+    "valid": true,
+    "why": "same order"
+  },
+  {
+    "source": "%lld keys · %@",
+    "target": "%2$@ · %1$lld kluczy",
+    "valid": true,
+    "why": "a correct reorder"
+  },
+  {
+    "source": "%@%lld animations",
+    "target": "%1$lld animacji %2$@",
+    "valid": false,
+    "why": "positions swap the types"
+  },
+  {
+    "source": "%@ and %@",
+    "target": "%2$@ i %3$@",
+    "valid": false,
+    "why": "position 3 does not exist"
+  },
+  {
+    "source": "%@ and %lld",
+    "target": "%1$@ i %lld",
+    "valid": false,
+    "why": "mixes numbered and unnumbered"
+  },
+  {
+    "source": "Broken %@",
+    "target": "Zepsute %d",
+    "valid": false,
+    "why": "different type"
+  },
+  {
+    "source": "%lld of %lld",
+    "target": "%1$lld z %1$lld",
+    "valid": false,
+    "why": "drops an argument"
+  },
+  {
+    "source": "100%% done %@",
+    "target": "%@ gotowe w 100%%",
+    "valid": true,
+    "why": "literal percent is not an argument"
+  },
+  {
+    "source": "%#@frames@",
+    "target": "%#@frames@",
+    "valid": true,
+    "why": "plural variable kept"
+  },
+  {
+    "source": "%lldf",
+    "target": "%lldf %1$S",
+    "valid": false,
+    "why": "%S is not a conversion the app uses (UTF-16 pointer)"
+  },
+  {
+    "source": "%lldf",
+    "target": "%@f",
+    "valid": false,
+    "why": "the app's English passes an integer; %@ would read it as an object"
+  },
+  {
+    "source": "%@",
+    "target": "%@ %n",
+    "valid": false,
+    "why": "%n writes to memory"
+  },
+  {
+    "source": "%@",
+    "target": "%p %@",
+    "valid": false,
+    "why": "%p is not allowed"
+  },
+  {
+    "source": "%@",
+    "target": "%c %@",
+    "valid": false,
+    "why": "%c is not allowed"
+  },
+  {
+    "source": "%lld",
+    "target": "%qd",
+    "valid": false,
+    "why": "q length modifier is not allowed"
+  },
+  {
+    "source": "%@",
+    "target": "%*d %@",
+    "valid": false,
+    "why": "* width reads an extra argument"
+  },
+  {
+    "source": "%lld %%",
+    "target": "% d%%",
+    "valid": false,
+    "why": "'% d' is a space-flag conversion, not a literal percent"
+  },
+  {
+    "source": "%.2f mm",
+    "target": "%.1f mm",
+    "valid": true,
+    "why": "precision may change"
+  },
+  {
+    "source": "%lu items",
+    "target": "%lu elementów",
+    "valid": true,
+    "why": "unsigned long kept"
+  },
+  {
+    "source": "100.0%",
+    "target": "100,0%",
+    "valid": true,
+    "why": "a trailing percent sign is text"
+  },
+  {
+    "source": "stretched to 50% of the brush size",
+    "target": "50 % de la taille du pinceau",
+    "valid": true,
+    "why": "the English is not a format string, so the app never formats it"
+  }
 ]

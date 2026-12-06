@@ -10,7 +10,8 @@ case $CMD in
     perl -pi -e 's#Localization/(glossary|style)/#$1/#g' $REPO/glossary/*.md $REPO/style/*.md
     VERSION=$(sed -n 's/^MARKETING_VERSION *= *//p' $APP/Config.xcconfig)
     COMMIT=$(git -C $APP rev-parse --short=9 HEAD)
-    print "{\n  \"appVersion\": \"$VERSION\",\n  \"appCommit\": \"$COMMIT\"\n}" > $REPO/source.json ;;
+    print "{\n  \"appVersion\": \"$VERSION\",\n  \"appCommit\": \"$COMMIT\"\n}" > $REPO/source.json
+    python3 $REPO/tools/english.py ;;
   import)
     FILE=${3:?$(usage)}
     ARGS=()
