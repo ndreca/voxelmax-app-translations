@@ -128,7 +128,7 @@ Assisted-by: <tool name>
 
 ## Add a language
 
-1. Open a [New language](https://github.com/ndreca/voxelmax-app-translations/issues/new?template=new-language.yml) issue with the language, its code, and who will translate and review.
+1. Open a [New language request](https://github.com/ndreca/voxelmax-app-translations/issues/new?template=new-language.yml) issue with the language, its code, and who will translate and review.
 2. Create the catalogue: `python3 tools/new_language.py <code>`. It writes `languages/<code>.xliff` with every English string, empty targets and your language's plural forms. If the code is unknown, add it to `tools/languages.py` first.
 3. First pull request: the catalogue plus `glossary/<code>.md` and `style/<code>.md`, following the existing ones. A second speaker of the language approves the glossary and style guide before the full translation starts.
 4. Translate in further pull requests, a section at a time, and preview each with a pack.
