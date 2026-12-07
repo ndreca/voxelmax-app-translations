@@ -14078,6 +14078,24 @@ detail without flipping, or Flip Object Anyway.</source>
   </file>
   <file original="Actions" source-language="en" target-language="ko" datatype="plaintext">
     <body>
+      <trans-unit id="Alert.Document.ReadOnly.Discard" xml:space="preserve">
+        <source>Discard Changes</source>
+        <target state="needs-review-translation">변경 사항 버리기</target>
+      </trans-unit>
+      <trans-unit id="Alert.Document.ReadOnly.Message" xml:space="preserve">
+        <source>“%1$@” is read-only, so your changes can’t be saved to it.
+Save them as a copy in %2$@, discard them, or keep editing.</source>
+        <target state="needs-review-translation">‘%1$@’은(는) 읽기 전용이므로 변경 사항을 저장할 수 없습니다.
+변경 사항을 %2$@에 사본으로 저장하거나, 버리거나, 계속 편집하십시오.</target>
+      </trans-unit>
+      <trans-unit id="Alert.Document.ReadOnly.SaveCopy" xml:space="preserve">
+        <source>Save a Copy</source>
+        <target state="needs-review-translation">사본 저장</target>
+      </trans-unit>
+      <trans-unit id="Alert.Document.ReadOnly.Title" xml:space="preserve">
+        <source>Read-Only Scene</source>
+        <target state="needs-review-translation">읽기 전용 장면</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.DeleteMarker" xml:space="preserve">
         <source>Delete Selected Marker</source>
         <target state="translated">선택한 마커 삭제</target>

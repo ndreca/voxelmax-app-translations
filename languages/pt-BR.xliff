@@ -14222,6 +14222,24 @@ detalhes sem virar o objeto ou em “Virar o objeto mesmo assim”.</target>
   </file>
   <file original="Actions" source-language="en" target-language="pt-BR" datatype="plaintext">
     <body>
+      <trans-unit id="Alert.Document.ReadOnly.Discard" xml:space="preserve">
+        <source>Discard Changes</source>
+        <target state="needs-review-translation">Descartar Alterações</target>
+      </trans-unit>
+      <trans-unit id="Alert.Document.ReadOnly.Message" xml:space="preserve">
+        <source>“%1$@” is read-only, so your changes can’t be saved to it.
+Save them as a copy in %2$@, discard them, or keep editing.</source>
+        <target state="needs-review-translation">“%1$@” é somente leitura, por isso não é possível salvar as alterações nela.
+Salve-as como cópia em %2$@, descarte-as ou continue editando.</target>
+      </trans-unit>
+      <trans-unit id="Alert.Document.ReadOnly.SaveCopy" xml:space="preserve">
+        <source>Save a Copy</source>
+        <target state="needs-review-translation">Salvar uma Cópia</target>
+      </trans-unit>
+      <trans-unit id="Alert.Document.ReadOnly.Title" xml:space="preserve">
+        <source>Read-Only Scene</source>
+        <target state="needs-review-translation">Cena somente leitura</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.DeleteMarker" xml:space="preserve">
         <source>Delete Selected Marker</source>
         <target state="translated">Apagar marcador selecionado</target>

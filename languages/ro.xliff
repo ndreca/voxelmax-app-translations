@@ -14366,6 +14366,24 @@ detalii fără a-l întoarce sau „Întoarceți obiectul oricum”.</target>
   </file>
   <file original="Actions" source-language="en" target-language="ro" datatype="plaintext">
     <body>
+      <trans-unit id="Alert.Document.ReadOnly.Discard" xml:space="preserve">
+        <source>Discard Changes</source>
+        <target state="needs-review-translation">Renunțați la modificări</target>
+      </trans-unit>
+      <trans-unit id="Alert.Document.ReadOnly.Message" xml:space="preserve">
+        <source>“%1$@” is read-only, so your changes can’t be saved to it.
+Save them as a copy in %2$@, discard them, or keep editing.</source>
+        <target state="needs-review-translation">Scena „%1$@” este doar în citire, așa că modificările nu pot fi salvate în ea.
+Salvați-le ca o copie în %2$@, renunțați la ele sau continuați editarea.</target>
+      </trans-unit>
+      <trans-unit id="Alert.Document.ReadOnly.SaveCopy" xml:space="preserve">
+        <source>Save a Copy</source>
+        <target state="needs-review-translation">Salvați o copie</target>
+      </trans-unit>
+      <trans-unit id="Alert.Document.ReadOnly.Title" xml:space="preserve">
+        <source>Read-Only Scene</source>
+        <target state="needs-review-translation">Scenă doar în citire</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.DeleteMarker" xml:space="preserve">
         <source>Delete Selected Marker</source>
         <target state="translated">Ștergeți marcajul selectat</target>
