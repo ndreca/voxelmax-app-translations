@@ -206,7 +206,7 @@
       </trans-unit>
       <trans-unit id="Voxel Max Translation Pack" xml:space="preserve">
         <source>Voxel Max Translation Pack</source>
-        <target state="needs-review-translation">Voxel Max翻訳パック</target>
+        <target state="signed-off">Voxel Max翻訳パック</target>
         <note>Document type name for a translation pack file (.vmaxlang)</note>
       </trans-unit>
     </body>
@@ -261,7 +261,7 @@
       </trans-unit>
       <trans-unit id="%@ (Preview)" xml:space="preserve">
         <source>%@ (Preview)</source>
-        <target state="needs-review-translation">%@（プレビュー）</target>
+        <target state="signed-off">%@（プレビュー）</target>
         <note>Settings value for Language while a translation is previewed, as in “Polski (Preview)”</note>
       </trans-unit>
       <trans-unit id="%@ (System)" xml:space="preserve">
@@ -6817,7 +6817,7 @@
       </trans-unit>
       <trans-unit id="By %@" xml:space="preserve">
         <source>By %@</source>
-        <target state="needs-review-translation">作成者：%@</target>
+        <target state="signed-off">作成者：%@</target>
         <note>Translation pack sheet: who made the pack; the argument is a list of names</note>
       </trans-unit>
       <trans-unit id="Bézier" xml:space="preserve">
@@ -6912,7 +6912,7 @@
       </trans-unit>
       <trans-unit id="Can’t Preview This File" xml:space="preserve">
         <source>Can’t Preview This File</source>
-        <target state="needs-review-translation">このファイルをプレビューできません</target>
+        <target state="signed-off">このファイルをプレビューできません</target>
         <note>Translation preview: title when a file can't be loaded</note>
       </trans-unit>
       <trans-unit id="Capture Help (Help, Object Capture)" xml:space="preserve">
@@ -7224,17 +7224,17 @@ Select it in the scene or the Asset Manager.</source>
       </trans-unit>
       <trans-unit id="Close and reopen Voxel Max to apply this change." xml:space="preserve">
         <source>Close and reopen Voxel Max to apply this change.</source>
-        <target state="needs-review-translation">この変更を適用するには、Voxel Maxを閉じてもう一度開いてください。</target>
+        <target state="signed-off">この変更を適用するには、Voxel Maxを閉じてもう一度開いてください。</target>
         <note>iPhone and iPad: a translation preview option takes effect after reopening the app</note>
       </trans-unit>
       <trans-unit id="Close and reopen Voxel Max to show its own text again." xml:space="preserve">
         <source>Close and reopen Voxel Max to show its own text again.</source>
-        <target state="needs-review-translation">元の表示に戻すには、Voxel Maxを閉じてもう一度開いてください。</target>
+        <target state="signed-off">元の表示に戻すには、Voxel Maxを閉じてもう一度開いてください。</target>
         <note>iPhone and iPad: removing the translation pack takes effect after reopening the app</note>
       </trans-unit>
       <trans-unit id="Close and reopen Voxel Max to use %@." xml:space="preserve">
         <source>Close and reopen Voxel Max to use %@.</source>
-        <target state="needs-review-translation">%@を使用するには、Voxel Maxを閉じてもう一度開いてください。</target>
+        <target state="signed-off">%@を使用するには、Voxel Maxを閉じてもう一度開いてください。</target>
         <note>iPhone and iPad: the translation pack takes effect after reopening the app; the argument is the language name</note>
       </trans-unit>
       <trans-unit id="Close animation editor" xml:space="preserve">
@@ -8155,7 +8155,7 @@ Select it in the scene or the Asset Manager.</source>
       </trans-unit>
       <trans-unit id="Every phrase in this pack passed the checks." xml:space="preserve">
         <source>Every phrase in this pack passed the checks.</source>
-        <target state="needs-review-translation">このパックのすべてのテキストがチェックに合格しました。</target>
+        <target state="signed-off">このパックのすべてのテキストがチェックに合格しました。</target>
         <note>Translation preview issues list: no problems</note>
       </trans-unit>
       <trans-unit id="Execute ${command}" xml:space="preserve">
@@ -8706,7 +8706,7 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="Highlight Untranslated" xml:space="preserve">
         <source>Highlight Untranslated</source>
-        <target state="needs-review-translation">未翻訳を強調表示</target>
+        <target state="signed-off">未翻訳を強調表示</target>
         <note>Banner menu toggle: mark text that still shows the shipped wording</note>
       </trans-unit>
       <trans-unit id="Hinge" xml:space="preserve">
@@ -9281,7 +9281,7 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="Later" xml:space="preserve">
         <source>Later</source>
-        <target state="needs-review-translation">後で</target>
+        <target state="signed-off">後で</target>
         <note>Button that postpones a relaunch</note>
       </trans-unit>
       <trans-unit id="Later 1 Frame" xml:space="preserve">
@@ -9294,7 +9294,7 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="Layout stays left-to-right in preview." xml:space="preserve">
         <source>Layout stays left-to-right in preview.</source>
-        <target state="needs-review-translation">プレビューではレイアウトは左から右のままです。</target>
+        <target state="signed-off">プレビューではレイアウトは左から右のままです。</target>
         <note>Translation pack sheet: right-to-left languages show their text, but the layout is not mirrored</note>
       </trans-unit>
       <trans-unit id="Leave blank, or enter a whole number from 0 to 1000" xml:space="preserve">
@@ -9323,7 +9323,7 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="Line breaks differ from the English." xml:space="preserve">
         <source>Line breaks differ from the English.</source>
-        <target state="needs-review-translation">改行が英語と異なります。</target>
+        <target state="signed-off">改行が英語と異なります。</target>
         <note>Translation preview: why a translated string was skipped</note>
       </trans-unit>
       <trans-unit id="Linear" xml:space="preserve">
@@ -9421,12 +9421,12 @@ final model may have missing areas.</source>
       </trans-unit>
       <trans-unit id="Made for Voxel Max %@. Phrases added since then show the shipped text." xml:space="preserve">
         <source>Made for Voxel Max %@. Phrases added since then show the shipped text.</source>
-        <target state="needs-review-translation">Voxel Max %@用に作成されています。それ以降に追加されたテキストは標準の表示になります。</target>
+        <target state="signed-off">Voxel Max %@用に作成されています。それ以降に追加されたテキストは標準の表示になります。</target>
         <note>Translation pack sheet: the pack is older than the app; the argument is a version number</note>
       </trans-unit>
       <trans-unit id="Made with a Newer Voxel Max" xml:space="preserve">
         <source>Made with a Newer Voxel Max</source>
-        <target state="needs-review-translation">新しいバージョンのVoxel Maxで作成</target>
+        <target state="signed-off">新しいバージョンのVoxel Maxで作成</target>
         <note>Title of the notice shown when a scene was saved by a newer version of Voxel Max than the one installed.</note>
       </trans-unit>
       <trans-unit id="MagicaVoxel" xml:space="preserve">
@@ -9495,7 +9495,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Markup tags differ from the English." xml:space="preserve">
         <source>Markup tags differ from the English.</source>
-        <target state="needs-review-translation">マークアップタグが英語と異なります。</target>
+        <target state="signed-off">マークアップタグが英語と異なります。</target>
         <note>Translation preview: why a translated string was skipped</note>
       </trans-unit>
       <trans-unit id="Max" xml:space="preserve">
@@ -10510,7 +10510,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Placeholders differ from the English." xml:space="preserve">
         <source>Placeholders differ from the English.</source>
-        <target state="needs-review-translation">プレースホルダが英語と異なります。</target>
+        <target state="signed-off">プレースホルダが英語と異なります。</target>
         <note>Translation preview: why a translated string was skipped</note>
       </trans-unit>
       <trans-unit id="Plants" xml:space="preserve">
@@ -10717,7 +10717,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Preview %@ Translation?" xml:space="preserve">
         <source>Preview %@ Translation?</source>
-        <target state="needs-review-translation">翻訳「%@」をプレビューしますか？</target>
+        <target state="signed-off">%@の翻訳をプレビューしますか？</target>
         <note>Translation pack sheet title; the argument is the language name, as in “Polski · Polish”</note>
       </trans-unit>
       <trans-unit id="Preview Range" xml:space="preserve">
@@ -10730,7 +10730,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Preview a Translation…" xml:space="preserve">
         <source>Preview a Translation…</source>
-        <target state="needs-review-translation">翻訳をプレビュー…</target>
+        <target state="signed-off">翻訳をプレビュー…</target>
         <note>Settings button: load a translation pack to see the app in that wording</note>
       </trans-unit>
       <trans-unit id="Preview animation" xml:space="preserve">
@@ -10752,7 +10752,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Previewing %@" xml:space="preserve">
         <source>Previewing %@</source>
-        <target state="needs-review-translation">プレビュー中：%@</target>
+        <target state="signed-off">プレビュー中：%@</target>
         <note>Banner shown on every screen while a translation is previewed; the argument is the language name in that language</note>
       </trans-unit>
       <trans-unit id="Previous Key" xml:space="preserve">
@@ -10960,22 +10960,22 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Relaunch Now" xml:space="preserve">
         <source>Relaunch Now</source>
-        <target state="needs-review-translation">今すぐ再起動</target>
+        <target state="signed-off">今すぐ再起動</target>
         <note>Button that quits and reopens Voxel Max on Mac</note>
       </trans-unit>
       <trans-unit id="Relaunch Voxel Max to apply this change." xml:space="preserve">
         <source>Relaunch Voxel Max to apply this change.</source>
-        <target state="needs-review-translation">この変更を適用するには、Voxel Maxを再起動してください。</target>
+        <target state="signed-off">この変更を適用するには、Voxel Maxを再起動してください。</target>
         <note>Mac: a translation preview option takes effect after a relaunch</note>
       </trans-unit>
       <trans-unit id="Relaunch Voxel Max to show its own text again." xml:space="preserve">
         <source>Relaunch Voxel Max to show its own text again.</source>
-        <target state="needs-review-translation">元の表示に戻すには、Voxel Maxを再起動してください。</target>
+        <target state="signed-off">元の表示に戻すには、Voxel Maxを再起動してください。</target>
         <note>Mac: removing the translation pack takes effect after a relaunch</note>
       </trans-unit>
       <trans-unit id="Relaunch Voxel Max to use %@." xml:space="preserve">
         <source>Relaunch Voxel Max to use %@.</source>
-        <target state="needs-review-translation">%@を使用するには、Voxel Maxを再起動してください。</target>
+        <target state="signed-off">%@を使用するには、Voxel Maxを再起動してください。</target>
         <note>Mac: the translation pack takes effect after a relaunch; the argument is the language name</note>
       </trans-unit>
       <trans-unit id="Remove %@ key at frame %@" xml:space="preserve">
@@ -10997,7 +10997,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Remove Translation Pack" xml:space="preserve">
         <source>Remove Translation Pack</source>
-        <target state="needs-review-translation">翻訳パックを削除</target>
+        <target state="signed-off">翻訳パックを削除</target>
         <note>Settings and banner menu item: remove the installed translation pack</note>
       </trans-unit>
       <trans-unit id="Remove from Recents" xml:space="preserve">
@@ -11757,7 +11757,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Show Issues" xml:space="preserve">
         <source>Show Issues</source>
-        <target state="needs-review-translation">問題を表示</target>
+        <target state="signed-off">問題を表示</target>
         <note>Banner menu item: list the strings skipped from the translation pack</note>
       </trans-unit>
       <trans-unit id="Show Menu" xml:space="preserve">
@@ -11791,7 +11791,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Shows %@ the next time Voxel Max opens." xml:space="preserve">
         <source>Shows %@ the next time Voxel Max opens.</source>
-        <target state="needs-review-translation">次にVoxel Maxを開いたときに%@で表示されます。</target>
+        <target state="signed-off">次にVoxel Maxを開いたときに%@で表示されます。</target>
         <note>Settings footer when a translation pack is installed but not active yet; the argument is the language name</note>
       </trans-unit>
       <trans-unit id="Shows all transform channels at frame %@" xml:space="preserve">
@@ -11812,7 +11812,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Shows preview options" xml:space="preserve">
         <source>Shows preview options</source>
-        <target state="needs-review-translation">プレビューのオプションを表示します</target>
+        <target state="signed-off">プレビューのオプションを表示します</target>
         <note>VoiceOver hint for the translation preview banner</note>
       </trans-unit>
       <trans-unit id="Shows the parts list" xml:space="preserve">
@@ -11846,7 +11846,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Skipped because they would break the app: %lld. Choose Show Issues in the banner to see them." xml:space="preserve">
         <source>Skipped because they would break the app: %lld. Choose Show Issues in the banner to see them.</source>
-        <target state="needs-review-translation">アプリの動作を妨げるため除外：%lld。バナーの「問題を表示」で確認できます。</target>
+        <target state="signed-off">アプリの動作に支障をきたすため%lld件がスキップされました。バナーの「問題を表示」で確認できます。</target>
         <note>Translation pack sheet: strings that failed the checks; the argument is their number</note>
       </trans-unit>
       <trans-unit id="Smooth" xml:space="preserve">
@@ -12395,7 +12395,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="The translation pack can’t be read anymore, so it was removed." xml:space="preserve">
         <source>The translation pack can’t be read anymore, so it was removed.</source>
-        <target state="needs-review-translation">翻訳パックを読み込めなくなったため、削除しました。</target>
+        <target state="signed-off">翻訳パックを読み込めなくなったため、削除しました。</target>
         <note>Shown at launch when the stored translation pack is damaged or unreadable</note>
       </trans-unit>
       <trans-unit id="The whole selection must fit at unoccupied key times." xml:space="preserve">
@@ -12450,7 +12450,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="This file has no translated phrases Voxel Max can show." xml:space="preserve">
         <source>This file has no translated phrases Voxel Max can show.</source>
-        <target state="needs-review-translation">このファイルには、Voxel Maxで表示できる翻訳済みテキストがありません。</target>
+        <target state="signed-off">このファイルには、Voxel Maxで表示できる翻訳済みテキストがありません。</target>
         <note>Translation preview: every string was empty, skipped or not previewable</note>
       </trans-unit>
       <trans-unit id="This glTF file is damaged or incomplete." xml:space="preserve">
@@ -12469,7 +12469,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="This isn’t a Voxel Max translation pack. Choose a .vmaxlang or .xliff file from the translations repository." xml:space="preserve">
         <source>This isn’t a Voxel Max translation pack. Choose a .vmaxlang or .xliff file from the translations repository.</source>
-        <target state="needs-review-translation">これはVoxel Maxの翻訳パックではありません。翻訳リポジトリの.vmaxlangまたは.xliffファイルを選択してください。</target>
+        <target state="signed-off">これはVoxel Maxの翻訳パックではありません。翻訳リポジトリの.vmaxlangまたは.xliffファイルを選択してください。</target>
         <note>Translation preview: the chosen file could not be read</note>
       </trans-unit>
       <trans-unit id="This limb's joints are not set, so its parts may separate when it bends. To set them, open %@'s menu in the Scene outline and choose Set Joint Pivots of Group. Keys already on the limb will then turn about the new joints." xml:space="preserve">
@@ -12487,12 +12487,12 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="This pack can’t be opened safely. Download it again from the translations repository." xml:space="preserve">
         <source>This pack can’t be opened safely. Download it again from the translations repository.</source>
-        <target state="needs-review-translation">このパックは安全に開けません。翻訳リポジトリからもう一度ダウンロードしてください。</target>
+        <target state="signed-off">このパックは安全に開けません。翻訳リポジトリからもう一度ダウンロードしてください。</target>
         <note>Translation preview: the zip was malformed, too large or held unexpected paths</note>
       </trans-unit>
       <trans-unit id="This pack’s manifest is missing or doesn’t match its translation file." xml:space="preserve">
         <source>This pack’s manifest is missing or doesn’t match its translation file.</source>
-        <target state="needs-review-translation">このパックのマニフェストがないか、翻訳ファイルと一致しません。</target>
+        <target state="signed-off">このパックのマニフェストがないか、翻訳ファイルと一致しません。</target>
         <note>Translation preview: manifest.json missing, unreadable or naming another language</note>
       </trans-unit>
       <trans-unit id="This part" xml:space="preserve">
@@ -12505,7 +12505,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="This plural has no “other” form." xml:space="preserve">
         <source>This plural has no “other” form.</source>
-        <target state="needs-review-translation">この複数形には「other」の形がありません。</target>
+        <target state="signed-off">この複数形には「other」の形がありません。</target>
         <note>Translation preview: why a plural string was skipped</note>
       </trans-unit>
       <trans-unit id="This pose only." xml:space="preserve">
@@ -12626,22 +12626,22 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Translated: %lld of %lld (%@)" xml:space="preserve">
         <source>Translated: %lld of %lld (%@)</source>
-        <target state="needs-review-translation">翻訳済み：%lld／%lld（%@）</target>
+        <target state="signed-off">翻訳済み：%lld／%lld（%@）</target>
         <note>Translation pack sheet: how much of the app the pack covers; arguments are counts and a percentage</note>
       </trans-unit>
       <trans-unit id="Translation Pack Added" xml:space="preserve">
         <source>Translation Pack Added</source>
-        <target state="needs-review-translation">翻訳パックを追加しました</target>
+        <target state="signed-off">翻訳パックを追加しました</target>
         <note>Title after a translation pack is installed</note>
       </trans-unit>
       <trans-unit id="Translation Pack Removed" xml:space="preserve">
         <source>Translation Pack Removed</source>
-        <target state="needs-review-translation">翻訳パックを削除しました</target>
+        <target state="signed-off">翻訳パックを削除しました</target>
         <note>Title after the translation pack is removed</note>
       </trans-unit>
       <trans-unit id="Translators: open a .vmaxlang pack from %@ to see Voxel Max in your wording, even in a language Voxel Max doesn’t ship yet. The pack stays until you remove it." xml:space="preserve">
         <source>Translators: open a .vmaxlang pack from %@ to see Voxel Max in your wording, even in a language Voxel Max doesn’t ship yet. The pack stays until you remove it.</source>
-        <target state="needs-review-translation">翻訳者の方へ：%@ の.vmaxlangパックを開くと、Voxel Maxがまだ対応していない言語でも、ご自身の訳文でVoxel Maxを確認できます。パックは削除するまで有効です。</target>
+        <target state="signed-off">翻訳者の方へ：%@の.vmaxlangパックを開くと、Voxel Maxがまだ対応していない言語でも、ご自身の訳文でVoxel Maxを確認できます。パックは削除するまで有効です。</target>
         <note>Settings footer under Preview a Translation; the argument is the translations repository web address</note>
       </trans-unit>
       <trans-unit id="Transparent, translucent objects (Help, Object Capture)" xml:space="preserve">
@@ -12750,7 +12750,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Unable to Compress Project" xml:space="preserve">
         <source>Unable to Compress Project</source>
-        <target state="needs-review-translation">プロジェクトを圧縮できません</target>
+        <target state="signed-off">プロジェクトを圧縮できません</target>
         <note>Title of an alert when a project can’t be compressed into an archive.</note>
       </trans-unit>
       <trans-unit id="Unable to Delete Scene" xml:space="preserve">
@@ -12940,7 +12940,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Update Voxel Max to open this scene." xml:space="preserve">
         <source>Update Voxel Max to open this scene.</source>
-        <target state="needs-review-translation">このシーンを開くには、Voxel Maxをアップデートしてください。</target>
+        <target state="signed-off">このシーンを開くには、Voxel Maxをアップデートしてください。</target>
         <note>Message shown when a scene was saved by a newer version of Voxel Max than the one installed.</note>
       </trans-unit>
       <trans-unit id="Uploading to iCloud, %lld percent" xml:space="preserve">
@@ -13041,7 +13041,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Voxel Max closed unexpectedly while using a translation pack, so the pack was removed." xml:space="preserve">
         <source>Voxel Max closed unexpectedly while using a translation pack, so the pack was removed.</source>
-        <target state="needs-review-translation">翻訳パックの使用中にVoxel Maxが予期せず終了したため、パックを削除しました。</target>
+        <target state="signed-off">翻訳パックの使用中にVoxel Maxが予期せず終了したため、パックを削除しました。</target>
         <note>Shown at launch after a crash while a translation pack was active</note>
       </trans-unit>
       <trans-unit id="Voxel Max couldn’t access this file." xml:space="preserve">
@@ -13076,7 +13076,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Voxel Max couldn’t write the compressed copy. Check that there’s enough free space, then try again." xml:space="preserve">
         <source>Voxel Max couldn’t write the compressed copy. Check that there’s enough free space, then try again.</source>
-        <target state="needs-review-translation">Voxel Maxは圧縮したコピーを書き込めませんでした。十分な空き容量があることを確認してから、もう一度お試しください。</target>
+        <target state="signed-off">Voxel Maxで圧縮したコピーを書き込めませんでした。十分な空き容量があることを確認してから、もう一度お試しください。</target>
         <note>Message of the alert shown when a project can’t be compressed into an archive.</note>
       </trans-unit>
       <trans-unit id="Voxel Max follows your Mac’s language. To choose another, open Language &amp; Region in System Settings and choose Voxel Max under Applications." xml:space="preserve">
@@ -13639,7 +13639,7 @@ detail without flipping, or Flip Object Anyway.</source>
       </trans-unit>
       <trans-unit id="“%@” isn’t a language code Voxel Max can read. Use a code like pl, pt-BR or zh-Hans." xml:space="preserve">
         <source>“%@” isn’t a language code Voxel Max can read. Use a code like pl, pt-BR or zh-Hans.</source>
-        <target state="needs-review-translation">「%@」はVoxel Maxが読み取れる言語コードではありません。pl、pt-BR、zh-Hansのようなコードを使用してください。</target>
+        <target state="signed-off">「%@」はVoxel Maxが読み取れる言語コードではありません。pl、pt-BR、zh-Hansのようなコードを使用してください。</target>
         <note>Translation preview: the file names a malformed language code; the argument is that code</note>
       </trans-unit>
       <trans-unit id="“%@” isn’t in the ZIP file." xml:space="preserve">
@@ -21772,7 +21772,7 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="WHATSNEW_EDITING_TITLE" xml:space="preserve">
         <source>Many Improvements</source>
-        <target state="needs-review-translation">多数の改善</target>
+        <target state="signed-off">多数の改善</target>
       </trans-unit>
       <trans-unit id="WHATSNEW_EDITING_SUBTITLE" xml:space="preserve">
         <source>Fresh Outline previews and clear names for copies.</source>
