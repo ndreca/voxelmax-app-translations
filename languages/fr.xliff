@@ -14222,6 +14222,24 @@ sans le retourner, ou « Retourner quand même ».</target>
   </file>
   <file original="Actions" source-language="en" target-language="fr" datatype="plaintext">
     <body>
+      <trans-unit id="Alert.Document.ReadOnly.Discard" xml:space="preserve">
+        <source>Discard Changes</source>
+        <target state="needs-review-translation">Supprimer les modifications</target>
+      </trans-unit>
+      <trans-unit id="Alert.Document.ReadOnly.Message" xml:space="preserve">
+        <source>“%1$@” is read-only, so your changes can’t be saved to it.
+Save them as a copy in %2$@, discard them, or keep editing.</source>
+        <target state="needs-review-translation">« %1$@ » est en lecture seule : vos modifications ne peuvent pas y être enregistrées.
+Enregistrez-les sous forme de copie dans %2$@, supprimez-les ou continuez la modification.</target>
+      </trans-unit>
+      <trans-unit id="Alert.Document.ReadOnly.SaveCopy" xml:space="preserve">
+        <source>Save a Copy</source>
+        <target state="needs-review-translation">Enregistrer une copie</target>
+      </trans-unit>
+      <trans-unit id="Alert.Document.ReadOnly.Title" xml:space="preserve">
+        <source>Read-Only Scene</source>
+        <target state="needs-review-translation">Scène en lecture seule</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.DeleteMarker" xml:space="preserve">
         <source>Delete Selected Marker</source>
         <target state="translated">Supprimer le marqueur sélectionné</target>

@@ -14222,6 +14222,24 @@ Details zu erfassen, oder auf „Objekt trotzdem umdrehen“.</target>
   </file>
   <file original="Actions" source-language="en" target-language="de" datatype="plaintext">
     <body>
+      <trans-unit id="Alert.Document.ReadOnly.Discard" xml:space="preserve">
+        <source>Discard Changes</source>
+        <target state="needs-review-translation">Änderungen verwerfen</target>
+      </trans-unit>
+      <trans-unit id="Alert.Document.ReadOnly.Message" xml:space="preserve">
+        <source>“%1$@” is read-only, so your changes can’t be saved to it.
+Save them as a copy in %2$@, discard them, or keep editing.</source>
+        <target state="needs-review-translation">„%1$@“ ist schreibgeschützt, deine Änderungen können darin nicht gesichert werden.
+Sichere sie als Kopie in %2$@, verwirf sie oder bearbeite weiter.</target>
+      </trans-unit>
+      <trans-unit id="Alert.Document.ReadOnly.SaveCopy" xml:space="preserve">
+        <source>Save a Copy</source>
+        <target state="needs-review-translation">Kopie sichern</target>
+      </trans-unit>
+      <trans-unit id="Alert.Document.ReadOnly.Title" xml:space="preserve">
+        <source>Read-Only Scene</source>
+        <target state="needs-review-translation">Schreibgeschützte Szene</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.DeleteMarker" xml:space="preserve">
         <source>Delete Selected Marker</source>
         <target state="translated">Ausgewählten Marker löschen</target>
