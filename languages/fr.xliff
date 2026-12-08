@@ -20789,12 +20789,12 @@ Ces fichiers n’ont pas pu être récupérés : %@</target>
         <target state="translated" />
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.MetalRenderer.Disabled" xml:space="preserve">
-        <source />
-        <target state="translated" />
+        <source>💡The editor and Presenter draw with the standard SceneKit renderer.</source>
+        <target state="needs-review-translation">💡L’éditeur et le mode présentation utilisent le moteur de rendu standard SceneKit.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.MetalRenderer.Enabled" xml:space="preserve">
-        <source />
-        <target state="translated" />
+        <source>💡The editor and Presenter draw with the experimental Metal renderer.</source>
+        <target state="needs-review-translation">💡L’éditeur et le mode présentation utilisent le moteur de rendu expérimental Metal.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Foundry.Help" xml:space="preserve">
         <source />
