@@ -20789,12 +20789,12 @@ Diese Dateien konnten nicht wiederhergestellt werden: %@</target>
         <target state="translated" />
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.MetalRenderer.Disabled" xml:space="preserve">
-        <source />
-        <target state="translated" />
+        <source>💡The editor and Presenter draw with the standard SceneKit renderer.</source>
+        <target state="needs-review-translation">💡Der Editor und der Präsentationsmodus verwenden den standardmäßigen SceneKit-Renderer.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.MetalRenderer.Enabled" xml:space="preserve">
-        <source />
-        <target state="translated" />
+        <source>💡The editor and Presenter draw with the experimental Metal renderer.</source>
+        <target state="needs-review-translation">💡Der Editor und der Präsentationsmodus verwenden den experimentellen Metal-Renderer.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Foundry.Help" xml:space="preserve">
         <source />

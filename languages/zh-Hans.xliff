@@ -20645,12 +20645,12 @@ These files could not be recovered: %@</source>
         <target state="translated" />
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.MetalRenderer.Disabled" xml:space="preserve">
-        <source />
-        <target state="translated" />
+        <source>💡The editor and Presenter draw with the standard SceneKit renderer.</source>
+        <target state="needs-review-translation">💡编辑器和演示模式使用标准 SceneKit 渲染器进行绘制。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.MetalRenderer.Enabled" xml:space="preserve">
-        <source />
-        <target state="translated" />
+        <source>💡The editor and Presenter draw with the experimental Metal renderer.</source>
+        <target state="needs-review-translation">💡编辑器和演示模式使用实验性 Metal 渲染器进行绘制。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Foundry.Help" xml:space="preserve">
         <source />
