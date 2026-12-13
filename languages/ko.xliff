@@ -14100,6 +14100,18 @@ Save them as a copy in %2$@, discard them, or keep editing.</source>
         <source>Delete Selected Marker</source>
         <target state="translated">선택한 마커 삭제</target>
       </trans-unit>
+      <trans-unit id="VXSimpleAction.Camera.RendererMode.Everywhere" xml:space="preserve">
+        <source>Everywhere</source>
+        <target state="needs-review-translation">전체</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.Camera.RendererMode.Off" xml:space="preserve">
+        <source>Off</source>
+        <target state="needs-review-translation">끔</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.Camera.RendererMode.PresenterAndExports" xml:space="preserve">
+        <source>Presenter &amp; Exports</source>
+        <target state="needs-review-translation">발표자 모드 및 내보내기</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.DeleteMarker" xml:space="preserve">
         <source>Remove the selected animation marker.</source>
         <target state="translated">선택한 애니메이션 마커를 제거합니다.</target>
@@ -18950,6 +18962,18 @@ These files could not be recovered: %@</source>
         <source>Stretch Z - Off</source>
         <target state="translated">Z축 늘이기 - 끔</target>
       </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.Everywhere" xml:space="preserve">
+        <source>💡The editor, the Presenter and exports draw with the experimental Metal renderer.</source>
+        <target state="needs-review-translation">💡편집기, 발표자 모드, 내보내기에서 실험용 Metal 렌더러로 그립니다.</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.Off" xml:space="preserve">
+        <source>💡The editor, the Presenter and exports draw with the classic renderer.</source>
+        <target state="needs-review-translation">💡편집기, 발표자 모드, 내보내기에서 기존 렌더러로 그립니다.</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.PresenterAndExports" xml:space="preserve">
+        <source>💡The Presenter and picture and video exports draw with the experimental Metal renderer. The editor keeps the classic renderer.</source>
+        <target state="needs-review-translation">💡발표자 모드와 이미지 및 비디오 내보내기에서 실험용 Metal 렌더러로 그립니다. 편집기는 기존 렌더러를 유지합니다.</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.Toolbar.Toggle" xml:space="preserve">
         <source>Toggle Toolbar</source>
         <target state="translated">도구 막대 보기/가리기</target>
@@ -21363,6 +21387,22 @@ These files could not be recovered: %@</source>
       <trans-unit id="EXPERIMENTAL_RENDERER" xml:space="preserve">
         <source>Experimental Renderer</source>
         <target state="translated">실험용 렌더러</target>
+      </trans-unit>
+      <trans-unit id="EXPERIMENTAL_RENDERER_OFF" xml:space="preserve">
+        <source>Off</source>
+        <target state="needs-review-translation">끔</target>
+      </trans-unit>
+      <trans-unit id="EXPERIMENTAL_RENDERER_PRESENTER_EXPORTS" xml:space="preserve">
+        <source>Presenter &amp; Exports</source>
+        <target state="needs-review-translation">발표자 모드 및 내보내기</target>
+      </trans-unit>
+      <trans-unit id="EXPERIMENTAL_RENDERER_EVERYWHERE" xml:space="preserve">
+        <source>Everywhere</source>
+        <target state="needs-review-translation">전체</target>
+      </trans-unit>
+      <trans-unit id="EXPERIMENTAL_RENDERER_SUBTITLE" xml:space="preserve">
+        <source>Off uses the classic renderer. Presenter &amp; Exports keeps the classic renderer while you edit.</source>
+        <target state="needs-review-translation">‘끔’은 기존 렌더러를 사용합니다. ‘발표자 모드 및 내보내기’는 편집하는 동안 기존 렌더러를 유지합니다.</target>
       </trans-unit>
       <trans-unit id="PRESENTER_RAYTRACING" xml:space="preserve">
         <source>Raytracing</source>

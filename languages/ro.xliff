@@ -14388,6 +14388,18 @@ Salvați-le ca o copie în %2$@, renunțați la ele sau continuați editarea.</t
         <source>Delete Selected Marker</source>
         <target state="translated">Ștergeți marcajul selectat</target>
       </trans-unit>
+      <trans-unit id="VXSimpleAction.Camera.RendererMode.Everywhere" xml:space="preserve">
+        <source>Everywhere</source>
+        <target state="needs-review-translation">Peste tot</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.Camera.RendererMode.Off" xml:space="preserve">
+        <source>Off</source>
+        <target state="needs-review-translation">Dezactivat</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.Camera.RendererMode.PresenterAndExports" xml:space="preserve">
+        <source>Presenter &amp; Exports</source>
+        <target state="needs-review-translation">Prezentator și exporturi</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.DeleteMarker" xml:space="preserve">
         <source>Remove the selected animation marker.</source>
         <target state="translated">Eliminați marcajul de animație selectat.</target>
@@ -19238,6 +19250,18 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
         <source>Stretch Z - Off</source>
         <target state="translated">Întindere Z - Dezactivată</target>
       </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.Everywhere" xml:space="preserve">
+        <source>💡The editor, the Presenter and exports draw with the experimental Metal renderer.</source>
+        <target state="needs-review-translation">💡Editorul, Prezentatorul și exporturile folosesc motorul de randare experimental Metal.</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.Off" xml:space="preserve">
+        <source>💡The editor, the Presenter and exports draw with the classic renderer.</source>
+        <target state="needs-review-translation">💡Editorul, Prezentatorul și exporturile folosesc motorul de randare clasic.</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.PresenterAndExports" xml:space="preserve">
+        <source>💡The Presenter and picture and video exports draw with the experimental Metal renderer. The editor keeps the classic renderer.</source>
+        <target state="needs-review-translation">💡Prezentatorul și exporturile de imagini și videoclipuri folosesc motorul de randare experimental Metal. Editorul păstrează motorul de randare clasic.</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.Toolbar.Toggle" xml:space="preserve">
         <source>Toggle Toolbar</source>
         <target state="translated">Comutați bara de instrumente</target>
@@ -21651,6 +21675,22 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       <trans-unit id="EXPERIMENTAL_RENDERER" xml:space="preserve">
         <source>Experimental Renderer</source>
         <target state="translated">Motor de randare experimental</target>
+      </trans-unit>
+      <trans-unit id="EXPERIMENTAL_RENDERER_OFF" xml:space="preserve">
+        <source>Off</source>
+        <target state="needs-review-translation">Dezactivat</target>
+      </trans-unit>
+      <trans-unit id="EXPERIMENTAL_RENDERER_PRESENTER_EXPORTS" xml:space="preserve">
+        <source>Presenter &amp; Exports</source>
+        <target state="needs-review-translation">Prezentator și exporturi</target>
+      </trans-unit>
+      <trans-unit id="EXPERIMENTAL_RENDERER_EVERYWHERE" xml:space="preserve">
+        <source>Everywhere</source>
+        <target state="needs-review-translation">Peste tot</target>
+      </trans-unit>
+      <trans-unit id="EXPERIMENTAL_RENDERER_SUBTITLE" xml:space="preserve">
+        <source>Off uses the classic renderer. Presenter &amp; Exports keeps the classic renderer while you edit.</source>
+        <target state="needs-review-translation">„Dezactivat” folosește motorul de randare clasic. „Prezentator și exporturi” păstrează motorul de randare clasic cât timp editați.</target>
       </trans-unit>
       <trans-unit id="PRESENTER_RAYTRACING" xml:space="preserve">
         <source>Raytracing</source>
