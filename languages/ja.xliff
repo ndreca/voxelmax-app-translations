@@ -14100,6 +14100,18 @@ Save them as a copy in %2$@, discard them, or keep editing.</source>
         <source>Delete Selected Marker</source>
         <target state="translated">選択したマーカーを削除</target>
       </trans-unit>
+      <trans-unit id="VXSimpleAction.Camera.RendererMode.Everywhere" xml:space="preserve">
+        <source>Everywhere</source>
+        <target state="needs-review-translation">すべて</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.Camera.RendererMode.Off" xml:space="preserve">
+        <source>Off</source>
+        <target state="needs-review-translation">オフ</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.Camera.RendererMode.PresenterAndExports" xml:space="preserve">
+        <source>Presenter &amp; Exports</source>
+        <target state="needs-review-translation">プレゼンターと書き出し</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.DeleteMarker" xml:space="preserve">
         <source>Remove the selected animation marker.</source>
         <target state="translated">選択したアニメーションマーカーを削除します。</target>
@@ -18950,6 +18962,18 @@ These files could not be recovered: %@</source>
         <source>Stretch Z - Off</source>
         <target state="translated">Z方向にストレッチ - オフ</target>
       </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.Everywhere" xml:space="preserve">
+        <source>💡The editor, the Presenter and exports draw with the experimental Metal renderer.</source>
+        <target state="needs-review-translation">💡エディタ、プレゼンター、書き出しは、実験的なMetalレンダラで描画します。</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.Off" xml:space="preserve">
+        <source>💡The editor, the Presenter and exports draw with the classic renderer.</source>
+        <target state="needs-review-translation">💡エディタ、プレゼンター、書き出しは、従来のレンダラで描画します。</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.PresenterAndExports" xml:space="preserve">
+        <source>💡The Presenter and picture and video exports draw with the experimental Metal renderer. The editor keeps the classic renderer.</source>
+        <target state="needs-review-translation">💡プレゼンターと画像・ビデオの書き出しは、実験的なMetalレンダラで描画します。エディタは従来のレンダラのままです。</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.Toolbar.Toggle" xml:space="preserve">
         <source>Toggle Toolbar</source>
         <target state="translated">ツールバーの表示／非表示</target>
@@ -21363,6 +21387,22 @@ These files could not be recovered: %@</source>
       <trans-unit id="EXPERIMENTAL_RENDERER" xml:space="preserve">
         <source>Experimental Renderer</source>
         <target state="translated">実験的なレンダラ</target>
+      </trans-unit>
+      <trans-unit id="EXPERIMENTAL_RENDERER_OFF" xml:space="preserve">
+        <source>Off</source>
+        <target state="needs-review-translation">オフ</target>
+      </trans-unit>
+      <trans-unit id="EXPERIMENTAL_RENDERER_PRESENTER_EXPORTS" xml:space="preserve">
+        <source>Presenter &amp; Exports</source>
+        <target state="needs-review-translation">プレゼンターと書き出し</target>
+      </trans-unit>
+      <trans-unit id="EXPERIMENTAL_RENDERER_EVERYWHERE" xml:space="preserve">
+        <source>Everywhere</source>
+        <target state="needs-review-translation">すべて</target>
+      </trans-unit>
+      <trans-unit id="EXPERIMENTAL_RENDERER_SUBTITLE" xml:space="preserve">
+        <source>Off uses the classic renderer. Presenter &amp; Exports keeps the classic renderer while you edit.</source>
+        <target state="needs-review-translation">「オフ」では従来のレンダラを使います。「プレゼンターと書き出し」では、編集中は従来のレンダラを使います。</target>
       </trans-unit>
       <trans-unit id="PRESENTER_RAYTRACING" xml:space="preserve">
         <source>Raytracing</source>
