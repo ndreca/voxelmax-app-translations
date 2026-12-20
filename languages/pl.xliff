@@ -14508,6 +14508,10 @@ detail without flipping, or Flip Object Anyway.</source>
         <source>Discard Changes</source>
         <target state="new" />
       </trans-unit>
+      <trans-unit id="Alert.Document.ReadOnly.Duplicate" xml:space="preserve">
+        <source>Edit a copy with ☰ → %@</source>
+        <target state="new" />
+      </trans-unit>
       <trans-unit id="Alert.Document.ReadOnly.Message" xml:space="preserve">
         <source>“%1$@” is read-only, so your changes can’t be saved to it.
 Save them as a copy in %2$@, discard them, or keep editing.</source>
