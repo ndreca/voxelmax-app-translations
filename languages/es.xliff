@@ -14226,6 +14226,10 @@ detalles sin voltearlo o elige “Voltear el objeto de todos modos”.</target>
         <source>Discard Changes</source>
         <target state="needs-review-translation">Descartar cambios</target>
       </trans-unit>
+      <trans-unit id="Alert.Document.ReadOnly.Duplicate" xml:space="preserve">
+        <source>Edit a copy with ☰ → %@</source>
+        <target state="needs-review-translation">Edita una copia con ☰ → “%@”</target>
+      </trans-unit>
       <trans-unit id="Alert.Document.ReadOnly.Message" xml:space="preserve">
         <source>“%1$@” is read-only, so your changes can’t be saved to it.
 Save them as a copy in %2$@, discard them, or keep editing.</source>
