@@ -12841,10 +12841,6 @@ Create an animation, then set poses over time.</source>
         <source>Unable to save palette changes</source>
         <target state="translated">팔레트 변경 사항을 저장할 수 없음</target>
       </trans-unit>
-      <trans-unit id="Unable to save palette changes before opening the editor" xml:space="preserve">
-        <source>Unable to save palette changes before opening the editor</source>
-        <target state="translated">편집기를 열기 전에 팔레트 변경 사항을 저장할 수 없음</target>
-      </trans-unit>
       <trans-unit id="Unavailable" xml:space="preserve">
         <source>Unavailable</source>
         <target state="translated">사용할 수 없음</target>
@@ -17555,16 +17551,16 @@ These files could not be recovered: %@</source>
         <target state="translated">확대 시 포커스 - 켬</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Camera.MetalRenderer" xml:space="preserve">
-        <source>Experimental Renderer</source>
-        <target state="translated">실험용 렌더러</target>
+        <source>Enhanced Renderer</source>
+        <target state="needs-review-translation">향상된 렌더러</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Camera.MetalRenderer.Disabled" xml:space="preserve">
-        <source>Experimental Renderer - Off</source>
-        <target state="translated">실험용 렌더러 - 끔</target>
+        <source>Enhanced Renderer - Off</source>
+        <target state="needs-review-translation">향상된 렌더러 - 끔</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Camera.MetalRenderer.Enabled" xml:space="preserve">
-        <source>Experimental Renderer - On</source>
-        <target state="translated">실험용 렌더러 - 켬</target>
+        <source>Enhanced Renderer - On</source>
+        <target state="needs-review-translation">향상된 렌더러 - 켬</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Camera.MotionBlur" xml:space="preserve">
         <source>Motion Blur</source>
@@ -18967,16 +18963,16 @@ These files could not be recovered: %@</source>
         <target state="translated">Z축 늘이기 - 끔</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.Everywhere" xml:space="preserve">
-        <source>💡The editor, the Presenter and exports draw with the experimental Metal renderer.</source>
-        <target state="needs-review-translation">💡편집기, 발표자 모드, 내보내기에서 실험용 Metal 렌더러로 그립니다.</target>
+        <source>💡The editor, the Presenter and exports draw with the enhanced Metal renderer.</source>
+        <target state="needs-review-translation">💡편집기, 발표자 모드, 내보내기에서 향상된 Metal 렌더러로 그립니다.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.Off" xml:space="preserve">
         <source>💡The editor, the Presenter and exports draw with the classic renderer.</source>
         <target state="needs-review-translation">💡편집기, 발표자 모드, 내보내기에서 기존 렌더러로 그립니다.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.PresenterAndExports" xml:space="preserve">
-        <source>💡The Presenter and picture and video exports draw with the experimental Metal renderer. The editor keeps the classic renderer.</source>
-        <target state="needs-review-translation">💡발표자 모드와 이미지 및 비디오 내보내기에서 실험용 Metal 렌더러로 그립니다. 편집기는 기존 렌더러를 유지합니다.</target>
+        <source>💡The Presenter and picture and video exports draw with the enhanced Metal renderer. The editor keeps the classic renderer.</source>
+        <target state="needs-review-translation">💡발표자 모드와 이미지 및 비디오 내보내기에서 향상된 Metal 렌더러로 그립니다. 편집기는 기존 렌더러를 유지합니다.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Toolbar.Toggle" xml:space="preserve">
         <source>Toggle Toolbar</source>
@@ -20677,8 +20673,8 @@ These files could not be recovered: %@</source>
         <target state="needs-review-translation">💡편집기와 발표자 모드에서 표준 SceneKit 렌더러로 그립니다.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.MetalRenderer.Enabled" xml:space="preserve">
-        <source>💡The editor and Presenter draw with the experimental Metal renderer.</source>
-        <target state="needs-review-translation">💡편집기와 발표자 모드에서 실험용 Metal 렌더러로 그립니다.</target>
+        <source>💡The editor and Presenter draw with the enhanced Metal renderer.</source>
+        <target state="needs-review-translation">💡편집기와 발표자 모드에서 향상된 Metal 렌더러로 그립니다.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Foundry.Help" xml:space="preserve">
         <source />
@@ -21389,8 +21385,8 @@ These files could not be recovered: %@</source>
         <target state="translated">기본 및 보조</target>
       </trans-unit>
       <trans-unit id="EXPERIMENTAL_RENDERER" xml:space="preserve">
-        <source>Experimental Renderer</source>
-        <target state="translated">실험용 렌더러</target>
+        <source>Enhanced Renderer</source>
+        <target state="needs-review-translation">향상된 렌더러</target>
       </trans-unit>
       <trans-unit id="EXPERIMENTAL_RENDERER_OFF" xml:space="preserve">
         <source>Off</source>

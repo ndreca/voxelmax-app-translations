@@ -527,7 +527,7 @@ Animation “Key/Keyframe” is always “quadro principal” (plural “quadros
 | Settings (macOS System Settings) | Ajustes do Sistema |
 | Shadows - Hard / Soft / Off | Sombras - Nítidas / Suaves / Desativadas |
 | Shadow Sharpness / Motion Blur / Vignette (renderer settings) | Nitidez das sombras / Desfoque de movimento / Vinheta |
-| Camera Discrete Navigation / Experimental Renderer | Navegação da câmera em etapas / Renderizador experimental |
+| Camera Discrete Navigation / Enhanced Renderer | Navegação da câmera em etapas / Renderizador aprimorado |
 | Spin Direction (export settings) | Direção do giro (values Sentido horário / Sentido anti-horário) |
 | Control Cube Style - Colored / Edges / Gray | Estilo do cubo de visualização - Colorido / Arestas / Cinza |
 | Gestures - Camera / Double Tap / Long Press (settings sections) | Gestos - Câmera / Toque duplo / Pressionar e manter |
