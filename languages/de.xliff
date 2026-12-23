@@ -12985,10 +12985,6 @@ Erstelle eine Animation und lege im Zeitverlauf Posen fest.</target>
         <source>Unable to save palette changes</source>
         <target state="translated">Palettenänderungen konnten nicht gesichert werden</target>
       </trans-unit>
-      <trans-unit id="Unable to save palette changes before opening the editor" xml:space="preserve">
-        <source>Unable to save palette changes before opening the editor</source>
-        <target state="translated">Palettenänderungen konnten vor dem Öffnen des Editors nicht gesichert werden</target>
-      </trans-unit>
       <trans-unit id="Unavailable" xml:space="preserve">
         <source>Unavailable</source>
         <target state="translated">Nicht verfügbar</target>
@@ -17699,16 +17695,16 @@ Diese Dateien konnten nicht wiederhergestellt werden: %@</target>
         <target state="translated">Beim Zoomen fokussieren - Ein</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Camera.MetalRenderer" xml:space="preserve">
-        <source>Experimental Renderer</source>
-        <target state="translated">Experimenteller Renderer</target>
+        <source>Enhanced Renderer</source>
+        <target state="needs-review-translation">Verbesserter Renderer</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Camera.MetalRenderer.Disabled" xml:space="preserve">
-        <source>Experimental Renderer - Off</source>
-        <target state="translated">Experimenteller Renderer - Aus</target>
+        <source>Enhanced Renderer - Off</source>
+        <target state="needs-review-translation">Verbesserter Renderer - Aus</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Camera.MetalRenderer.Enabled" xml:space="preserve">
-        <source>Experimental Renderer - On</source>
-        <target state="translated">Experimenteller Renderer - Ein</target>
+        <source>Enhanced Renderer - On</source>
+        <target state="needs-review-translation">Verbesserter Renderer - Ein</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Camera.MotionBlur" xml:space="preserve">
         <source>Motion Blur</source>
@@ -19111,16 +19107,16 @@ Diese Dateien konnten nicht wiederhergestellt werden: %@</target>
         <target state="translated">Z-Dehnung - Aus</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.Everywhere" xml:space="preserve">
-        <source>💡The editor, the Presenter and exports draw with the experimental Metal renderer.</source>
-        <target state="needs-review-translation">💡Der Editor, der Präsentationsmodus und Exporte verwenden den experimentellen Metal-Renderer.</target>
+        <source>💡The editor, the Presenter and exports draw with the enhanced Metal renderer.</source>
+        <target state="needs-review-translation">💡Der Editor, der Präsentationsmodus und Exporte verwenden den verbesserten Metal-Renderer.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.Off" xml:space="preserve">
         <source>💡The editor, the Presenter and exports draw with the classic renderer.</source>
         <target state="needs-review-translation">💡Der Editor, der Präsentationsmodus und Exporte verwenden den klassischen Renderer.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.PresenterAndExports" xml:space="preserve">
-        <source>💡The Presenter and picture and video exports draw with the experimental Metal renderer. The editor keeps the classic renderer.</source>
-        <target state="needs-review-translation">💡Der Präsentationsmodus sowie Bild- und Videoexporte verwenden den experimentellen Metal-Renderer. Der Editor behält den klassischen Renderer bei.</target>
+        <source>💡The Presenter and picture and video exports draw with the enhanced Metal renderer. The editor keeps the classic renderer.</source>
+        <target state="needs-review-translation">💡Der Präsentationsmodus sowie Bild- und Videoexporte verwenden den verbesserten Metal-Renderer. Der Editor behält den klassischen Renderer bei.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Toolbar.Toggle" xml:space="preserve">
         <source>Toggle Toolbar</source>
@@ -20821,8 +20817,8 @@ Diese Dateien konnten nicht wiederhergestellt werden: %@</target>
         <target state="needs-review-translation">💡Der Editor und der Präsentationsmodus verwenden den standardmäßigen SceneKit-Renderer.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.MetalRenderer.Enabled" xml:space="preserve">
-        <source>💡The editor and Presenter draw with the experimental Metal renderer.</source>
-        <target state="needs-review-translation">💡Der Editor und der Präsentationsmodus verwenden den experimentellen Metal-Renderer.</target>
+        <source>💡The editor and Presenter draw with the enhanced Metal renderer.</source>
+        <target state="needs-review-translation">💡Der Editor und der Präsentationsmodus verwenden den verbesserten Metal-Renderer.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Foundry.Help" xml:space="preserve">
         <source />
@@ -21533,8 +21529,8 @@ Diese Dateien konnten nicht wiederhergestellt werden: %@</target>
         <target state="translated">Primär und sekundär</target>
       </trans-unit>
       <trans-unit id="EXPERIMENTAL_RENDERER" xml:space="preserve">
-        <source>Experimental Renderer</source>
-        <target state="translated">Experimenteller Renderer</target>
+        <source>Enhanced Renderer</source>
+        <target state="needs-review-translation">Verbesserter Renderer</target>
       </trans-unit>
       <trans-unit id="EXPERIMENTAL_RENDERER_OFF" xml:space="preserve">
         <source>Off</source>

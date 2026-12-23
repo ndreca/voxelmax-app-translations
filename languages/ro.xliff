@@ -13129,10 +13129,6 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>Unable to save palette changes</source>
         <target state="translated">Nu se pot salva modificările paletei</target>
       </trans-unit>
-      <trans-unit id="Unable to save palette changes before opening the editor" xml:space="preserve">
-        <source>Unable to save palette changes before opening the editor</source>
-        <target state="translated">Nu se pot salva modificările paletei înainte de deschiderea editorului</target>
-      </trans-unit>
       <trans-unit id="Unavailable" xml:space="preserve">
         <source>Unavailable</source>
         <target state="translated">Indisponibil</target>
@@ -17843,16 +17839,16 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
         <target state="translated">Focalizare la zoom - Activată</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Camera.MetalRenderer" xml:space="preserve">
-        <source>Experimental Renderer</source>
-        <target state="translated">Motor de randare experimental</target>
+        <source>Enhanced Renderer</source>
+        <target state="needs-review-translation">Motor de randare îmbunătățit</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Camera.MetalRenderer.Disabled" xml:space="preserve">
-        <source>Experimental Renderer - Off</source>
-        <target state="translated">Motor de randare experimental - Dezactivat</target>
+        <source>Enhanced Renderer - Off</source>
+        <target state="needs-review-translation">Motor de randare îmbunătățit - Dezactivat</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Camera.MetalRenderer.Enabled" xml:space="preserve">
-        <source>Experimental Renderer - On</source>
-        <target state="translated">Motor de randare experimental - Activat</target>
+        <source>Enhanced Renderer - On</source>
+        <target state="needs-review-translation">Motor de randare îmbunătățit - Activat</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Camera.MotionBlur" xml:space="preserve">
         <source>Motion Blur</source>
@@ -19255,16 +19251,16 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
         <target state="translated">Întindere Z - Dezactivată</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.Everywhere" xml:space="preserve">
-        <source>💡The editor, the Presenter and exports draw with the experimental Metal renderer.</source>
-        <target state="needs-review-translation">💡Editorul, Prezentatorul și exporturile folosesc motorul de randare experimental Metal.</target>
+        <source>💡The editor, the Presenter and exports draw with the enhanced Metal renderer.</source>
+        <target state="needs-review-translation">💡Editorul, Prezentatorul și exporturile folosesc motorul de randare Metal îmbunătățit.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.Off" xml:space="preserve">
         <source>💡The editor, the Presenter and exports draw with the classic renderer.</source>
         <target state="needs-review-translation">💡Editorul, Prezentatorul și exporturile folosesc motorul de randare clasic.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.PresenterAndExports" xml:space="preserve">
-        <source>💡The Presenter and picture and video exports draw with the experimental Metal renderer. The editor keeps the classic renderer.</source>
-        <target state="needs-review-translation">💡Prezentatorul și exporturile de imagini și videoclipuri folosesc motorul de randare experimental Metal. Editorul păstrează motorul de randare clasic.</target>
+        <source>💡The Presenter and picture and video exports draw with the enhanced Metal renderer. The editor keeps the classic renderer.</source>
+        <target state="needs-review-translation">💡Prezentatorul și exporturile de imagini și videoclipuri folosesc motorul de randare Metal îmbunătățit. Editorul păstrează motorul de randare clasic.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Toolbar.Toggle" xml:space="preserve">
         <source>Toggle Toolbar</source>
@@ -20965,8 +20961,8 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
         <target state="needs-review-translation">💡Editorul și Prezentatorul folosesc motorul de randare standard SceneKit.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.MetalRenderer.Enabled" xml:space="preserve">
-        <source>💡The editor and Presenter draw with the experimental Metal renderer.</source>
-        <target state="needs-review-translation">💡Editorul și Prezentatorul folosesc motorul de randare experimental Metal.</target>
+        <source>💡The editor and Presenter draw with the enhanced Metal renderer.</source>
+        <target state="needs-review-translation">💡Editorul și Prezentatorul folosesc motorul de randare Metal îmbunătățit.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Foundry.Help" xml:space="preserve">
         <source />
@@ -21677,8 +21673,8 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
         <target state="translated">Principale și secundare</target>
       </trans-unit>
       <trans-unit id="EXPERIMENTAL_RENDERER" xml:space="preserve">
-        <source>Experimental Renderer</source>
-        <target state="translated">Motor de randare experimental</target>
+        <source>Enhanced Renderer</source>
+        <target state="needs-review-translation">Motor de randare îmbunătățit</target>
       </trans-unit>
       <trans-unit id="EXPERIMENTAL_RENDERER_OFF" xml:space="preserve">
         <source>Off</source>

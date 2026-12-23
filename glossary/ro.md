@@ -532,7 +532,7 @@ Where a row lists two forms, the first is the command (button, menu item), the s
 | Projection - Orthographic / Perspective | Proiecție - Ortografică / Perspectivă |
 | Roll (camera) | Ruliu |
 | Discrete Navigation (camera) | Navigare în pași |
-| Experimental Renderer | Motor de randare experimental |
+| Enhanced Renderer | Motor de randare îmbunătățit |
 | Render Mode | Mod de randare |
 | Replay (Presenter) | Reluare |
 | 360 Spin / 360 Spin CCW | Rotire 360° / Rotire 360° antiorară |

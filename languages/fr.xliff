@@ -12985,10 +12985,6 @@ Créez une animation et définissez des poses au fil du temps.</target>
         <source>Unable to save palette changes</source>
         <target state="translated">Impossible d’enregistrer les modifications de la palette</target>
       </trans-unit>
-      <trans-unit id="Unable to save palette changes before opening the editor" xml:space="preserve">
-        <source>Unable to save palette changes before opening the editor</source>
-        <target state="translated">Impossible d’enregistrer les modifications de la palette avant d’ouvrir l’éditeur</target>
-      </trans-unit>
       <trans-unit id="Unavailable" xml:space="preserve">
         <source>Unavailable</source>
         <target state="translated">Indisponible</target>
@@ -17699,16 +17695,16 @@ Ces fichiers n’ont pas pu être récupérés : %@</target>
         <target state="translated">Mise au point au zoom - Activée</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Camera.MetalRenderer" xml:space="preserve">
-        <source>Experimental Renderer</source>
-        <target state="translated">Moteur de rendu expérimental</target>
+        <source>Enhanced Renderer</source>
+        <target state="needs-review-translation">Moteur de rendu amélioré</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Camera.MetalRenderer.Disabled" xml:space="preserve">
-        <source>Experimental Renderer - Off</source>
-        <target state="translated">Moteur de rendu expérimental - Désactivé</target>
+        <source>Enhanced Renderer - Off</source>
+        <target state="needs-review-translation">Moteur de rendu amélioré - Désactivé</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Camera.MetalRenderer.Enabled" xml:space="preserve">
-        <source>Experimental Renderer - On</source>
-        <target state="translated">Moteur de rendu expérimental - Activé</target>
+        <source>Enhanced Renderer - On</source>
+        <target state="needs-review-translation">Moteur de rendu amélioré - Activé</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Camera.MotionBlur" xml:space="preserve">
         <source>Motion Blur</source>
@@ -19111,16 +19107,16 @@ Ces fichiers n’ont pas pu être récupérés : %@</target>
         <target state="translated">Étirement sur Z - Désactivé</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.Everywhere" xml:space="preserve">
-        <source>💡The editor, the Presenter and exports draw with the experimental Metal renderer.</source>
-        <target state="needs-review-translation">💡L’éditeur, le mode présentation et les exports utilisent le moteur de rendu expérimental Metal.</target>
+        <source>💡The editor, the Presenter and exports draw with the enhanced Metal renderer.</source>
+        <target state="needs-review-translation">💡L’éditeur, le mode présentation et les exports utilisent le moteur de rendu Metal amélioré.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.Off" xml:space="preserve">
         <source>💡The editor, the Presenter and exports draw with the classic renderer.</source>
         <target state="needs-review-translation">💡L’éditeur, le mode présentation et les exports utilisent le moteur de rendu classique.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.PresenterAndExports" xml:space="preserve">
-        <source>💡The Presenter and picture and video exports draw with the experimental Metal renderer. The editor keeps the classic renderer.</source>
-        <target state="needs-review-translation">💡Le mode présentation et les exports d’images et de vidéos utilisent le moteur de rendu expérimental Metal. L’éditeur conserve le moteur de rendu classique.</target>
+        <source>💡The Presenter and picture and video exports draw with the enhanced Metal renderer. The editor keeps the classic renderer.</source>
+        <target state="needs-review-translation">💡Le mode présentation et les exports d’images et de vidéos utilisent le moteur de rendu Metal amélioré. L’éditeur conserve le moteur de rendu classique.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Toolbar.Toggle" xml:space="preserve">
         <source>Toggle Toolbar</source>
@@ -20821,8 +20817,8 @@ Ces fichiers n’ont pas pu être récupérés : %@</target>
         <target state="needs-review-translation">💡L’éditeur et le mode présentation utilisent le moteur de rendu standard SceneKit.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.MetalRenderer.Enabled" xml:space="preserve">
-        <source>💡The editor and Presenter draw with the experimental Metal renderer.</source>
-        <target state="needs-review-translation">💡L’éditeur et le mode présentation utilisent le moteur de rendu expérimental Metal.</target>
+        <source>💡The editor and Presenter draw with the enhanced Metal renderer.</source>
+        <target state="needs-review-translation">💡L’éditeur et le mode présentation utilisent le moteur de rendu Metal amélioré.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Foundry.Help" xml:space="preserve">
         <source />
@@ -21533,8 +21529,8 @@ Ces fichiers n’ont pas pu être récupérés : %@</target>
         <target state="translated">Principales et secondaires</target>
       </trans-unit>
       <trans-unit id="EXPERIMENTAL_RENDERER" xml:space="preserve">
-        <source>Experimental Renderer</source>
-        <target state="translated">Moteur de rendu expérimental</target>
+        <source>Enhanced Renderer</source>
+        <target state="needs-review-translation">Moteur de rendu amélioré</target>
       </trans-unit>
       <trans-unit id="EXPERIMENTAL_RENDERER_OFF" xml:space="preserve">
         <source>Off</source>
