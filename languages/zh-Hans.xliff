@@ -12841,10 +12841,6 @@ Create an animation, then set poses over time.</source>
         <source>Unable to save palette changes</source>
         <target state="translated">无法存储调色板更改</target>
       </trans-unit>
-      <trans-unit id="Unable to save palette changes before opening the editor" xml:space="preserve">
-        <source>Unable to save palette changes before opening the editor</source>
-        <target state="translated">无法在打开编辑器前存储调色板更改</target>
-      </trans-unit>
       <trans-unit id="Unavailable" xml:space="preserve">
         <source>Unavailable</source>
         <target state="translated">不可用</target>
@@ -17555,16 +17551,16 @@ These files could not be recovered: %@</source>
         <target state="translated">缩放时聚焦 - 打开</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Camera.MetalRenderer" xml:space="preserve">
-        <source>Experimental Renderer</source>
-        <target state="translated">实验性渲染器</target>
+        <source>Enhanced Renderer</source>
+        <target state="needs-review-translation">增强渲染器</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Camera.MetalRenderer.Disabled" xml:space="preserve">
-        <source>Experimental Renderer - Off</source>
-        <target state="translated">实验性渲染器 - 关闭</target>
+        <source>Enhanced Renderer - Off</source>
+        <target state="needs-review-translation">增强渲染器 - 关闭</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Camera.MetalRenderer.Enabled" xml:space="preserve">
-        <source>Experimental Renderer - On</source>
-        <target state="translated">实验性渲染器 - 打开</target>
+        <source>Enhanced Renderer - On</source>
+        <target state="needs-review-translation">增强渲染器 - 打开</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Camera.MotionBlur" xml:space="preserve">
         <source>Motion Blur</source>
@@ -18967,16 +18963,16 @@ These files could not be recovered: %@</source>
         <target state="translated">沿 Z 轴拉伸 - 关闭</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.Everywhere" xml:space="preserve">
-        <source>💡The editor, the Presenter and exports draw with the experimental Metal renderer.</source>
-        <target state="needs-review-translation">💡编辑器、演示模式和导出使用实验性 Metal 渲染器进行绘制。</target>
+        <source>💡The editor, the Presenter and exports draw with the enhanced Metal renderer.</source>
+        <target state="needs-review-translation">💡编辑器、演示模式和导出使用增强 Metal 渲染器进行绘制。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.Off" xml:space="preserve">
         <source>💡The editor, the Presenter and exports draw with the classic renderer.</source>
         <target state="needs-review-translation">💡编辑器、演示模式和导出使用经典渲染器进行绘制。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.RendererMode.PresenterAndExports" xml:space="preserve">
-        <source>💡The Presenter and picture and video exports draw with the experimental Metal renderer. The editor keeps the classic renderer.</source>
-        <target state="needs-review-translation">💡演示模式以及图像和视频导出使用实验性 Metal 渲染器进行绘制。编辑器保留经典渲染器。</target>
+        <source>💡The Presenter and picture and video exports draw with the enhanced Metal renderer. The editor keeps the classic renderer.</source>
+        <target state="needs-review-translation">💡演示模式以及图像和视频导出使用增强 Metal 渲染器进行绘制。编辑器保留经典渲染器。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Toolbar.Toggle" xml:space="preserve">
         <source>Toggle Toolbar</source>
@@ -20677,8 +20673,8 @@ These files could not be recovered: %@</source>
         <target state="needs-review-translation">💡编辑器和演示模式使用标准 SceneKit 渲染器进行绘制。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Camera.MetalRenderer.Enabled" xml:space="preserve">
-        <source>💡The editor and Presenter draw with the experimental Metal renderer.</source>
-        <target state="needs-review-translation">💡编辑器和演示模式使用实验性 Metal 渲染器进行绘制。</target>
+        <source>💡The editor and Presenter draw with the enhanced Metal renderer.</source>
+        <target state="needs-review-translation">💡编辑器和演示模式使用增强 Metal 渲染器进行绘制。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Foundry.Help" xml:space="preserve">
         <source />
@@ -21389,8 +21385,8 @@ These files could not be recovered: %@</source>
         <target state="translated">主要和次要</target>
       </trans-unit>
       <trans-unit id="EXPERIMENTAL_RENDERER" xml:space="preserve">
-        <source>Experimental Renderer</source>
-        <target state="translated">实验性渲染器</target>
+        <source>Enhanced Renderer</source>
+        <target state="needs-review-translation">增强渲染器</target>
       </trans-unit>
       <trans-unit id="EXPERIMENTAL_RENDERER_OFF" xml:space="preserve">
         <source>Off</source>

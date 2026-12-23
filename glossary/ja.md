@@ -185,7 +185,7 @@ Buttons and menu items drop する (削除, 複製, 名前を変更); native ver
 | Expand (selection) | 拡張 |
 | Expand All | すべて展開 |
 | Expanded | 展開されています |
-| Experimental Renderer | 実験的なレンダラ |
+| Enhanced Renderer | 高品質レンダラ |
 | Export | 書き出す |
 | Export (noun, mode name) | 書き出し |
 | Export Format | 書き出し形式 |
