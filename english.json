@@ -1775,6 +1775,7 @@
   "8Bit Font": "8Bit Font",
   "A %@ key has no valid UUID.": "A %@ key has no valid UUID.",
   "A composed glTF node pose is not a TRS transform": "A composed glTF node pose is not a TRS transform",
+  "A file this project needs is damaged.": "A file this project needs is damaged.",
   "A file this project needs is missing.": "A file this project needs is missing.",
   "A glTF core node cannot mix matrix and TRS": "A glTF core node cannot mix matrix and TRS",
   "A glTF export node cannot contain both matrix and TRS properties": "A glTF export node cannot contain both matrix and TRS properties",
