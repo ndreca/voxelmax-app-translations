@@ -731,6 +731,11 @@
         <source>A composed glTF node pose is not a TRS transform</source>
         <target state="translated">O postură compusă a unui nod glTF nu este o transformare TRS</target>
       </trans-unit>
+      <trans-unit id="A file this project needs is damaged." xml:space="preserve">
+        <source>A file this project needs is damaged.</source>
+        <target state="needs-review-translation">Un fișier necesar acestui proiect este deteriorat.</target>
+        <note>Error message shown when a file that the open project depends on was read but its contents are damaged</note>
+      </trans-unit>
       <trans-unit id="A file this project needs is missing." xml:space="preserve">
         <source>A file this project needs is missing.</source>
         <target state="translated">Lipsește un fișier necesar acestui proiect.</target>

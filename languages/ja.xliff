@@ -597,6 +597,11 @@
         <source>A composed glTF node pose is not a TRS transform</source>
         <target state="translated">合成されたglTFノードのポーズがTRSトランスフォームではありません</target>
       </trans-unit>
+      <trans-unit id="A file this project needs is damaged." xml:space="preserve">
+        <source>A file this project needs is damaged.</source>
+        <target state="needs-review-translation">このプロジェクトに必要なファイルが破損しています。</target>
+        <note>Error message shown when a file that the open project depends on was read but its contents are damaged</note>
+      </trans-unit>
       <trans-unit id="A file this project needs is missing." xml:space="preserve">
         <source>A file this project needs is missing.</source>
         <target state="translated">このプロジェクトに必要なファイルが見つかりません。</target>
