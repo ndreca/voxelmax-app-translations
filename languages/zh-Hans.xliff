@@ -597,6 +597,11 @@
         <source>A composed glTF node pose is not a TRS transform</source>
         <target state="translated">组合后的 glTF 节点姿势不是 TRS 变换</target>
       </trans-unit>
+      <trans-unit id="A file this project needs is damaged." xml:space="preserve">
+        <source>A file this project needs is damaged.</source>
+        <target state="needs-review-translation">此项目所需的文件已损坏。</target>
+        <note>Error message shown when a file that the open project depends on was read but its contents are damaged</note>
+      </trans-unit>
       <trans-unit id="A file this project needs is missing." xml:space="preserve">
         <source>A file this project needs is missing.</source>
         <target state="translated">缺少此项目所需的文件。</target>
