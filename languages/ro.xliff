@@ -1017,6 +1017,10 @@
         <source>An unkeyed matrix node has a competing pointer writer</source>
         <target state="translated">Un nod de matrice fără chei are un scriitor de pointer concurent</target>
       </trans-unit>
+      <trans-unit id="Another export is still running. Stop it or wait for it to finish." xml:space="preserve">
+        <source>Another export is still running. Stop it or wait for it to finish.</source>
+        <target state="needs-review-translation">Un alt export este încă în curs. Oprește-l sau așteaptă să se termine.</target>
+      </trans-unit>
       <trans-unit id="An unkeyed matrix node has a competing transform writer" xml:space="preserve">
         <source>An unkeyed matrix node has a competing transform writer</source>
         <target state="translated">Un nod de matrice fără chei are un scriitor de transformare concurent</target>
@@ -11626,6 +11630,10 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>SKIP</source>
         <target state="translated">OMITEȚI</target>
       </trans-unit>
+      <trans-unit id="Some of the saved steps are missing or damaged. Nothing was changed." xml:space="preserve">
+        <source>Some of the saved steps are missing or damaged. Nothing was changed.</source>
+        <target state="needs-review-translation">Unii pași salvați lipsesc sau sunt deteriorați. Nu s-a modificat nimic.</target>
+      </trans-unit>
       <trans-unit id="SPP" xml:space="preserve">
         <source>SPP</source>
         <target state="translated">SPP</target>
@@ -11715,10 +11723,6 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>Scene Timeline</source>
         <target state="translated">Cronologia scenei</target>
       </trans-unit>
-      <trans-unit id="Scene change failed: %@" xml:space="preserve">
-        <source>Scene change failed: %@</source>
-        <target state="translated">Modificarea scenei a eșuat: %@</target>
-      </trans-unit>
       <trans-unit id="Scene composition" xml:space="preserve">
         <source>Scene composition</source>
         <target state="translated">Compoziția scenei</target>
@@ -11734,10 +11738,6 @@ Creați o animație, apoi setați posturi în timp.</target>
       <trans-unit id="Scene composition, %lld animated objects|==|plural.other" xml:space="preserve">
         <source>Scene composition, %lld animated objects</source>
         <target state="translated">Compoziția scenei, %lld de obiecte animate</target>
-      </trans-unit>
-      <trans-unit id="Scene copy failed: %@" xml:space="preserve">
-        <source>Scene copy failed: %@</source>
-        <target state="translated">Copierea scenei a eșuat: %@</target>
       </trans-unit>
       <trans-unit id="Scene hierarchy" xml:space="preserve">
         <source>Scene hierarchy</source>
@@ -12378,6 +12378,20 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>The Blockbench model is not a valid JSON document.</source>
         <target state="translated">Modelul Blockbench nu este un document JSON valid.</target>
       </trans-unit>
+      <trans-unit id="The object no longer has this step, so it was skipped." xml:space="preserve">
+        <source>The object no longer has this step, so it was skipped.</source>
+        <target state="needs-review-translation">Obiectul nu mai are acest pas, așa că a fost omis.</target>
+      </trans-unit>
+      <trans-unit id="The imported animated model has changed since this step was made." xml:space="preserve">
+        <source>The imported animated model has changed since this step was made.</source>
+        <target state="needs-review-translation">Modelul animat importat s-a modificat de când a fost făcut acest pas.</target>
+        <note>Error message shown when Undo or Redo is refused</note>
+      </trans-unit>
+      <trans-unit id="The parts of an imported animated model can’t be moved out of it." xml:space="preserve">
+        <source>The parts of an imported animated model can’t be moved out of it.</source>
+        <target state="needs-review-translation">Părțile unui model animat importat nu pot fi mutate în afara lui.</target>
+        <note>Error message shown when a part of an imported animated model is dragged, grouped or ungrouped out of that model</note>
+      </trans-unit>
       <trans-unit id="The Qubicle file changed while it was being read (expected %@ bytes; found %@)." xml:space="preserve">
         <source>The Qubicle file changed while it was being read (expected %@ bytes; found %@).</source>
         <target state="translated">Fișierul Qubicle s-a modificat în timpul citirii (octeți așteptați: %@; găsiți: %@).</target>
@@ -12695,6 +12709,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>The whole selection must fit at unoccupied key times.</source>
         <target state="translated">Întreaga selecție trebuie să încapă în momente libere pentru chei.</target>
       </trans-unit>
+      <trans-unit id="There isn’t enough room in the work area to turn this. Make the work area larger and try again." xml:space="preserve">
+        <source>There isn’t enough room in the work area to turn this. Make the work area larger and try again.</source>
+        <target state="needs-review-translation">Nu este suficient spațiu în zona de lucru pentru această rotire. Măriți zona de lucru și încercați din nou.</target>
+        <note>Alert after Rotate: the turned shape does not fit in the object's work area</note>
+      </trans-unit>
       <trans-unit id="Thermal" xml:space="preserve">
         <source>Thermal</source>
         <target state="translated">Termic</target>
@@ -12737,9 +12756,24 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>This animation's motion path could not be evaluated with the available preview inputs.</source>
         <target state="translated">Traiectoria acestei animații nu a putut fi evaluată cu datele de previzualizare disponibile.</target>
       </trans-unit>
+      <trans-unit id="This command isn’t available here." xml:space="preserve">
+        <source>This command isn’t available here.</source>
+        <target state="needs-review-translation">Această comandă nu este disponibilă aici.</target>
+        <note>Shortcuts error: the command has no use here, such as Save in the Gallery</note>
+      </trans-unit>
+      <trans-unit id="This command isn’t available right now." xml:space="preserve">
+        <source>This command isn’t available right now.</source>
+        <target state="needs-review-translation">Această comandă nu este disponibilă în acest moment.</target>
+        <note>Shortcuts error: the command is dimmed at the moment</note>
+      </trans-unit>
       <trans-unit id="This document's animations were made in a newer version of Voxel Max. They are kept as they are; update to play or edit them." xml:space="preserve">
         <source>This document's animations were made in a newer version of Voxel Max. They are kept as they are; update to play or edit them.</source>
         <target state="translated">Animațiile acestui document au fost create într-o versiune mai nouă de Voxel Max. Sunt păstrate neschimbate; actualizați aplicația pentru a le reda sau edita.</target>
+      </trans-unit>
+      <trans-unit id="This document’s animations are damaged. They are kept as they are, so this change can’t be made." xml:space="preserve">
+        <source>This document’s animations are damaged. They are kept as they are, so this change can’t be made.</source>
+        <target state="needs-review-translation">Animațiile acestui document sunt deteriorate. Sunt păstrate neschimbate, așa că această modificare nu este posibilă.</target>
+        <note>Error message shown when an edit is refused because the document's animation data can't be read</note>
       </trans-unit>
       <trans-unit id="This file has no translated phrases Voxel Max can show." xml:space="preserve">
         <source>This file has no translated phrases Voxel Max can show.</source>
@@ -12804,14 +12838,6 @@ Creați o animație, apoi setați posturi în timp.</target>
       <trans-unit id="This pose only." xml:space="preserve">
         <source>This pose only.</source>
         <target state="translated">Doar această postură.</target>
-      </trans-unit>
-      <trans-unit id="This step can’t be redone because the imported rig’s rest pose has changed since this step was made." xml:space="preserve">
-        <source>This step can’t be redone because the imported rig’s rest pose has changed since this step was made.</source>
-        <target state="translated">Acest pas nu poate fi refăcut deoarece postura de repaus a rig-ului importat s-a modificat de când a fost făcut pasul.</target>
-      </trans-unit>
-      <trans-unit id="This step can’t be undone because the imported rig’s rest pose has changed since this step was made." xml:space="preserve">
-        <source>This step can’t be undone because the imported rig’s rest pose has changed since this step was made.</source>
-        <target state="translated">Acest pas nu poate fi infirmat deoarece postura de repaus a rig-ului importat s-a modificat de când a fost făcut pasul.</target>
       </trans-unit>
       <trans-unit id="This transform cannot be represented in the current viewing level." xml:space="preserve">
         <source>This transform cannot be represented in the current viewing level.</source>
@@ -13320,7 +13346,7 @@ Creați o animație, apoi setați posturi în timp.</target>
       </trans-unit>
       <trans-unit id="Voxel Max can no longer read “%@”. Open the folder that holds it again to restore access, then try again." xml:space="preserve">
         <source>Voxel Max can no longer read “%@”. Open the folder that holds it again to restore access, then try again.</source>
-        <target state="translated">Voxel Max nu mai poate citi „%@”. Deschideți din nou dosarul care îl conține pentru a restabili accesul, apoi încercați din nou.</target>
+        <target state="needs-review-translation">Voxel Max nu mai poate citi „%@”. Deschideți din nou dosarul care îl conține pentru a restabili accesul, apoi încercați din nou.</target>
         <note>Message shown when a scene can’t be moved, exported or shared because Voxel Max lost access to it.</note>
       </trans-unit>
       <trans-unit id="Voxel Max can’t open this type of file." xml:space="preserve">
@@ -13797,10 +13823,6 @@ detalii fără a-l întoarce sau „Întoarceți obiectul oricum”.</target>
         <source>its joint</source>
         <target state="translated">articulația sa</target>
       </trans-unit>
-      <trans-unit id="no descriptors" xml:space="preserve">
-        <source>no descriptors</source>
-        <target state="translated">niciun descriptor</target>
-      </trans-unit>
       <trans-unit id="no keys yet" xml:space="preserve">
         <source>no keys yet</source>
         <target state="translated">încă nu există chei</target>
@@ -13925,6 +13947,11 @@ detalii fără a-l întoarce sau „Întoarceți obiectul oricum”.</target>
         <source>z-axis orientation</source>
         <target state="translated">orientarea axei z</target>
         <note>Qubicle file header field</note>
+      </trans-unit>
+      <trans-unit id="“%@” is open. Choose another name, or close it first." xml:space="preserve">
+        <source>“%@” is open. Choose another name, or close it first.</source>
+        <target state="needs-review-translation">„%@” este deschisă. Alegeți alt nume sau închideți-o mai întâi.</target>
+        <note>Shown in the Mac save panel when the chosen name belongs to a scene that is open. The scene is not replaced and the panel stays open.</note>
       </trans-unit>
       <trans-unit id="“%@” isn’t a language code Voxel Max can read. Use a code like pl, pt-BR or zh-Hans." xml:space="preserve">
         <source>“%@” isn’t a language code Voxel Max can read. Use a code like pl, pt-BR or zh-Hans.</source>
@@ -16054,8 +16081,8 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
         <target state="translated">Distribuție - Mozaic</target>
       </trans-unit>
       <trans-unit id="VXDrawingMode.Linear.Normal" xml:space="preserve">
-        <source>Linear Mode - Perpendicular</source>
-        <target state="translated">Mod liniar - Perpendicular</target>
+        <source>Linear Mode - Normal</source>
+        <target state="needs-review-translation">Mod liniar - Normală</target>
       </trans-unit>
       <trans-unit id="VXDrawingMode.Scan" xml:space="preserve">
         <source>Face Mode</source>
@@ -16130,9 +16157,9 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
         <target state="translated">💡Apăsați și trageți pentru a distribui elementele selectate în mozaic.</target>
       </trans-unit>
       <trans-unit id="VXDrawingMode.ToolTip.Linear.Normal" xml:space="preserve">
-        <source>💡Press and drag to create (or erase, paint, select) a line perpendicular to the face of the first touch, having the size and shape of the selected brush.
+        <source>💡Press and drag to create (or erase, paint, select) a line straight out of the surface under the brush, having the size and shape of the selected brush.
 💡Long pressing on a surface will automatically toggle to &lt;bold&gt;%@&lt;/bold&gt; drawing mode for extruding.</source>
-        <target state="translated">💡Apăsați și trageți pentru a crea (sau a șterge, picta, selecta) o linie perpendiculară pe fața primei atingeri, cu dimensiunea și forma pensulei selectate.
+        <target state="needs-review-translation">💡Apăsați și trageți pentru a crea (sau a șterge, picta, selecta) o linie care iese drept din suprafața de sub pensulă, cu dimensiunea și forma pensulei selectate.
 💡Țineți apăsat pe o suprafață pentru a comuta automat la modul de desenare &lt;bold&gt;%@&lt;/bold&gt;, pentru extrudare.</target>
       </trans-unit>
       <trans-unit id="VXDrawingMode.ToolTip.Scan.Face4" xml:space="preserve">
@@ -16320,8 +16347,8 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
         <target state="translated">Implicit</target>
       </trans-unit>
       <trans-unit id="VXObjectDrawingModeMenu.Linear.Normal" xml:space="preserve">
-        <source>Perpendicular</source>
-        <target state="translated">Perpendicular</target>
+        <source>Normal</source>
+        <target state="needs-review-translation">Normală</target>
       </trans-unit>
       <trans-unit id="VXObjectToolMenu.Color.Locked" xml:space="preserve">
         <source>Color Lock - On</source>
@@ -21959,23 +21986,23 @@ Aceste fișiere nu au putut fi recuperate: %@</target>
       </trans-unit>
       <trans-unit id="HELP_GETTING_STARTED" xml:space="preserve">
         <source>Getting Started</source>
-        <target state="translated">Primii pași</target>
+        <target state="needs-review-translation">Primii pași</target>
       </trans-unit>
       <trans-unit id="HELP_USER_MANUAL" xml:space="preserve">
         <source>User Manual</source>
-        <target state="translated">Manual de utilizare</target>
+        <target state="needs-review-translation">Manual de utilizare</target>
       </trans-unit>
       <trans-unit id="HELP_FIRST_ANIMATION" xml:space="preserve">
         <source>Your First Animation</source>
-        <target state="translated">Prima animație</target>
+        <target state="needs-review-translation">Prima animație</target>
       </trans-unit>
       <trans-unit id="HELP_FOUNDRY" xml:space="preserve">
         <source>Foundry</source>
-        <target state="translated">Foundry</target>
+        <target state="needs-review-translation">Foundry</target>
       </trans-unit>
       <trans-unit id="HELP_WHATS_NEW" xml:space="preserve">
         <source>What’s New</source>
-        <target state="translated">Noutăți</target>
+        <target state="needs-review-translation">Noutăți</target>
       </trans-unit>
       <trans-unit id="SOCIAL_FEATURES" xml:space="preserve">
         <source>Features</source>

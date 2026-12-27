@@ -946,6 +946,10 @@
         <source>An unkeyed matrix node has a competing pointer writer</source>
         <target state="translated">Ein Matrixknoten ohne Keyframes hat einen konkurrierenden Zeiger-Schreiber</target>
       </trans-unit>
+      <trans-unit id="Another export is still running. Stop it or wait for it to finish." xml:space="preserve">
+        <source>Another export is still running. Stop it or wait for it to finish.</source>
+        <target state="needs-review-translation">Ein anderer Export läuft noch. Bitte stoppen oder abwarten, bis er fertig ist.</target>
+      </trans-unit>
       <trans-unit id="An unkeyed matrix node has a competing transform writer" xml:space="preserve">
         <source>An unkeyed matrix node has a competing transform writer</source>
         <target state="translated">Ein Matrixknoten ohne Keyframes hat einen konkurrierenden Transformations-Schreiber</target>
@@ -11490,6 +11494,10 @@ Erstelle eine Animation und lege im Zeitverlauf Posen fest.</target>
         <source>SKIP</source>
         <target state="translated">ÜBERSPRINGEN</target>
       </trans-unit>
+      <trans-unit id="Some of the saved steps are missing or damaged. Nothing was changed." xml:space="preserve">
+        <source>Some of the saved steps are missing or damaged. Nothing was changed.</source>
+        <target state="needs-review-translation">Einige gespeicherte Schritte fehlen oder sind beschädigt. Es wurde nichts geändert.</target>
+      </trans-unit>
       <trans-unit id="SPP" xml:space="preserve">
         <source>SPP</source>
         <target state="translated">SPP</target>
@@ -11579,10 +11587,6 @@ Erstelle eine Animation und lege im Zeitverlauf Posen fest.</target>
         <source>Scene Timeline</source>
         <target state="translated">Szenen-Timeline</target>
       </trans-unit>
-      <trans-unit id="Scene change failed: %@" xml:space="preserve">
-        <source>Scene change failed: %@</source>
-        <target state="translated">Szenenänderung fehlgeschlagen: %@</target>
-      </trans-unit>
       <trans-unit id="Scene composition" xml:space="preserve">
         <source>Scene composition</source>
         <target state="translated">Szenenkomposition</target>
@@ -11594,10 +11598,6 @@ Erstelle eine Animation und lege im Zeitverlauf Posen fest.</target>
       <trans-unit id="Scene composition, %lld animated objects|==|plural.other" xml:space="preserve">
         <source>Scene composition, %lld animated objects</source>
         <target state="translated">Szenenkomposition, %lld animierte Objekte</target>
-      </trans-unit>
-      <trans-unit id="Scene copy failed: %@" xml:space="preserve">
-        <source>Scene copy failed: %@</source>
-        <target state="translated">Kopieren der Szene fehlgeschlagen: %@</target>
       </trans-unit>
       <trans-unit id="Scene hierarchy" xml:space="preserve">
         <source>Scene hierarchy</source>
@@ -12234,6 +12234,20 @@ Erstelle eine Animation und lege im Zeitverlauf Posen fest.</target>
         <source>The Blockbench model is not a valid JSON document.</source>
         <target state="translated">Das Blockbench-Modell ist kein gültiges JSON-Dokument.</target>
       </trans-unit>
+      <trans-unit id="The object no longer has this step, so it was skipped." xml:space="preserve">
+        <source>The object no longer has this step, so it was skipped.</source>
+        <target state="needs-review-translation">Das Objekt hat diesen Schritt nicht mehr, deshalb wurde er übersprungen.</target>
+      </trans-unit>
+      <trans-unit id="The imported animated model has changed since this step was made." xml:space="preserve">
+        <source>The imported animated model has changed since this step was made.</source>
+        <target state="needs-review-translation">Das importierte animierte Modell hat sich seit diesem Schritt geändert.</target>
+        <note>Error message shown when Undo or Redo is refused</note>
+      </trans-unit>
+      <trans-unit id="The parts of an imported animated model can’t be moved out of it." xml:space="preserve">
+        <source>The parts of an imported animated model can’t be moved out of it.</source>
+        <target state="needs-review-translation">Die Teile eines importierten animierten Modells können nicht daraus herausbewegt werden.</target>
+        <note>Error message shown when a part of an imported animated model is dragged, grouped or ungrouped out of that model</note>
+      </trans-unit>
       <trans-unit id="The Qubicle file changed while it was being read (expected %@ bytes; found %@)." xml:space="preserve">
         <source>The Qubicle file changed while it was being read (expected %@ bytes; found %@).</source>
         <target state="translated">Die Qubicle-Datei wurde während des Lesens geändert (erwartet: %@ Byte, gefunden: %@).</target>
@@ -12551,6 +12565,11 @@ Erstelle eine Animation und lege im Zeitverlauf Posen fest.</target>
         <source>The whole selection must fit at unoccupied key times.</source>
         <target state="translated">Alle ausgewählten Keyframes müssen auf freie Zeitpunkte passen.</target>
       </trans-unit>
+      <trans-unit id="There isn’t enough room in the work area to turn this. Make the work area larger and try again." xml:space="preserve">
+        <source>There isn’t enough room in the work area to turn this. Make the work area larger and try again.</source>
+        <target state="needs-review-translation">Im Arbeitsbereich ist nicht genug Platz, um das zu drehen. Vergrößere den Arbeitsbereich und versuche es noch einmal.</target>
+        <note>Alert after Rotate: the turned shape does not fit in the object's work area</note>
+      </trans-unit>
       <trans-unit id="Thermal" xml:space="preserve">
         <source>Thermal</source>
         <target state="translated">Wärmebild</target>
@@ -12593,9 +12612,24 @@ Erstelle eine Animation und lege im Zeitverlauf Posen fest.</target>
         <source>This animation's motion path could not be evaluated with the available preview inputs.</source>
         <target state="translated">Der Bewegungspfad dieser Animation konnte mit den verfügbaren Vorschaudaten nicht berechnet werden.</target>
       </trans-unit>
+      <trans-unit id="This command isn’t available here." xml:space="preserve">
+        <source>This command isn’t available here.</source>
+        <target state="needs-review-translation">Dieser Befehl ist hier nicht verfügbar.</target>
+        <note>Shortcuts error: the command has no use here, such as Save in the Gallery</note>
+      </trans-unit>
+      <trans-unit id="This command isn’t available right now." xml:space="preserve">
+        <source>This command isn’t available right now.</source>
+        <target state="needs-review-translation">Dieser Befehl ist derzeit nicht verfügbar.</target>
+        <note>Shortcuts error: the command is dimmed at the moment</note>
+      </trans-unit>
       <trans-unit id="This document's animations were made in a newer version of Voxel Max. They are kept as they are; update to play or edit them." xml:space="preserve">
         <source>This document's animations were made in a newer version of Voxel Max. They are kept as they are; update to play or edit them.</source>
         <target state="translated">Die Animationen in diesem Dokument wurden mit einer neueren Version von Voxel Max erstellt. Sie bleiben erhalten. Aktualisiere Voxel Max, um sie abzuspielen oder zu bearbeiten.</target>
+      </trans-unit>
+      <trans-unit id="This document’s animations are damaged. They are kept as they are, so this change can’t be made." xml:space="preserve">
+        <source>This document’s animations are damaged. They are kept as they are, so this change can’t be made.</source>
+        <target state="needs-review-translation">Die Animationen in diesem Dokument sind beschädigt. Sie bleiben unverändert erhalten, daher ist diese Änderung nicht möglich.</target>
+        <note>Error message shown when an edit is refused because the document's animation data can't be read</note>
       </trans-unit>
       <trans-unit id="This file has no translated phrases Voxel Max can show." xml:space="preserve">
         <source>This file has no translated phrases Voxel Max can show.</source>
@@ -12660,14 +12694,6 @@ Erstelle eine Animation und lege im Zeitverlauf Posen fest.</target>
       <trans-unit id="This pose only." xml:space="preserve">
         <source>This pose only.</source>
         <target state="translated">Nur diese Pose.</target>
-      </trans-unit>
-      <trans-unit id="This step can’t be redone because the imported rig’s rest pose has changed since this step was made." xml:space="preserve">
-        <source>This step can’t be redone because the imported rig’s rest pose has changed since this step was made.</source>
-        <target state="translated">Dieser Schritt kann nicht wiederholt werden, weil sich die Ruhepose des importierten Rigs seitdem geändert hat.</target>
-      </trans-unit>
-      <trans-unit id="This step can’t be undone because the imported rig’s rest pose has changed since this step was made." xml:space="preserve">
-        <source>This step can’t be undone because the imported rig’s rest pose has changed since this step was made.</source>
-        <target state="translated">Dieser Schritt kann nicht widerrufen werden, weil sich die Ruhepose des importierten Rigs seitdem geändert hat.</target>
       </trans-unit>
       <trans-unit id="This transform cannot be represented in the current viewing level." xml:space="preserve">
         <source>This transform cannot be represented in the current viewing level.</source>
@@ -13176,7 +13202,7 @@ Erstelle eine Animation und lege im Zeitverlauf Posen fest.</target>
       </trans-unit>
       <trans-unit id="Voxel Max can no longer read “%@”. Open the folder that holds it again to restore access, then try again." xml:space="preserve">
         <source>Voxel Max can no longer read “%@”. Open the folder that holds it again to restore access, then try again.</source>
-        <target state="translated">Voxel Max kann „%@“ nicht mehr lesen. Öffne den Ordner, der die Datei enthält, erneut, um den Zugriff wiederherzustellen, und versuche es dann noch einmal.</target>
+        <target state="needs-review-translation">Voxel Max kann „%@“ nicht mehr lesen. Öffne den Ordner, der die Datei enthält, erneut, um den Zugriff wiederherzustellen, und versuche es dann noch einmal.</target>
         <note>Message shown when a scene can’t be moved, exported or shared because Voxel Max lost access to it.</note>
       </trans-unit>
       <trans-unit id="Voxel Max can’t open this type of file." xml:space="preserve">
@@ -13653,10 +13679,6 @@ Details zu erfassen, oder auf „Objekt trotzdem umdrehen“.</target>
         <source>its joint</source>
         <target state="translated">sein Gelenk</target>
       </trans-unit>
-      <trans-unit id="no descriptors" xml:space="preserve">
-        <source>no descriptors</source>
-        <target state="translated">keine Deskriptoren</target>
-      </trans-unit>
       <trans-unit id="no keys yet" xml:space="preserve">
         <source>no keys yet</source>
         <target state="translated">noch keine Keyframes</target>
@@ -13781,6 +13803,11 @@ Details zu erfassen, oder auf „Objekt trotzdem umdrehen“.</target>
         <source>z-axis orientation</source>
         <target state="translated">Z-Achsen-Ausrichtung</target>
         <note>Qubicle file header field</note>
+      </trans-unit>
+      <trans-unit id="“%@” is open. Choose another name, or close it first." xml:space="preserve">
+        <source>“%@” is open. Choose another name, or close it first.</source>
+        <target state="needs-review-translation">„%@“ ist geöffnet. Wähle einen anderen Namen oder schließe die Szene zuerst.</target>
+        <note>Shown in the Mac save panel when the chosen name belongs to a scene that is open. The scene is not replaced and the panel stays open.</note>
       </trans-unit>
       <trans-unit id="“%@” isn’t a language code Voxel Max can read. Use a code like pl, pt-BR or zh-Hans." xml:space="preserve">
         <source>“%@” isn’t a language code Voxel Max can read. Use a code like pl, pt-BR or zh-Hans.</source>
@@ -15910,8 +15937,8 @@ Diese Dateien konnten nicht wiederhergestellt werden: %@</target>
         <target state="translated">Verteilung - Kacheln</target>
       </trans-unit>
       <trans-unit id="VXDrawingMode.Linear.Normal" xml:space="preserve">
-        <source>Linear Mode - Perpendicular</source>
-        <target state="translated">Linearer Modus - Senkrecht</target>
+        <source>Linear Mode - Normal</source>
+        <target state="needs-review-translation">Linearer Modus - Normale</target>
       </trans-unit>
       <trans-unit id="VXDrawingMode.Scan" xml:space="preserve">
         <source>Face Mode</source>
@@ -15986,9 +16013,9 @@ Diese Dateien konnten nicht wiederhergestellt werden: %@</target>
         <target state="translated">💡Drücke und ziehe, um die ausgewählten Elemente als Kacheln zu verteilen.</target>
       </trans-unit>
       <trans-unit id="VXDrawingMode.ToolTip.Linear.Normal" xml:space="preserve">
-        <source>💡Press and drag to create (or erase, paint, select) a line perpendicular to the face of the first touch, having the size and shape of the selected brush.
+        <source>💡Press and drag to create (or erase, paint, select) a line straight out of the surface under the brush, having the size and shape of the selected brush.
 💡Long pressing on a surface will automatically toggle to &lt;bold&gt;%@&lt;/bold&gt; drawing mode for extruding.</source>
-        <target state="translated">💡Drücke und ziehe, um eine Linie senkrecht zur zuerst berührten Fläche zu erstellen, zu radieren, zu bemalen oder auszuwählen. Sie übernimmt Größe und Form des gewählten Pinsels.
+        <target state="needs-review-translation">💡Drücke und ziehe, um eine Linie gerade aus der Oberfläche unter dem Pinsel heraus zu erstellen, zu radieren, zu bemalen oder auszuwählen. Sie übernimmt Größe und Form des gewählten Pinsels.
 💡Wenn du eine Fläche berührst und hältst, wechselt die App zum Extrudieren automatisch in den Zeichenmodus &lt;bold&gt;%@&lt;/bold&gt;.</target>
       </trans-unit>
       <trans-unit id="VXDrawingMode.ToolTip.Scan.Face4" xml:space="preserve">
@@ -16176,8 +16203,8 @@ Diese Dateien konnten nicht wiederhergestellt werden: %@</target>
         <target state="translated">Standard</target>
       </trans-unit>
       <trans-unit id="VXObjectDrawingModeMenu.Linear.Normal" xml:space="preserve">
-        <source>Perpendicular</source>
-        <target state="translated">Senkrecht</target>
+        <source>Normal</source>
+        <target state="needs-review-translation">Normale</target>
       </trans-unit>
       <trans-unit id="VXObjectToolMenu.Color.Locked" xml:space="preserve">
         <source>Color Lock - On</source>
@@ -21815,23 +21842,23 @@ Diese Dateien konnten nicht wiederhergestellt werden: %@</target>
       </trans-unit>
       <trans-unit id="HELP_GETTING_STARTED" xml:space="preserve">
         <source>Getting Started</source>
-        <target state="translated">Erste Schritte</target>
+        <target state="needs-review-translation">Erste Schritte</target>
       </trans-unit>
       <trans-unit id="HELP_USER_MANUAL" xml:space="preserve">
         <source>User Manual</source>
-        <target state="translated">Benutzerhandbuch</target>
+        <target state="needs-review-translation">Benutzerhandbuch</target>
       </trans-unit>
       <trans-unit id="HELP_FIRST_ANIMATION" xml:space="preserve">
         <source>Your First Animation</source>
-        <target state="translated">Deine erste Animation</target>
+        <target state="needs-review-translation">Deine erste Animation</target>
       </trans-unit>
       <trans-unit id="HELP_FOUNDRY" xml:space="preserve">
         <source>Foundry</source>
-        <target state="translated">Foundry</target>
+        <target state="needs-review-translation">Foundry</target>
       </trans-unit>
       <trans-unit id="HELP_WHATS_NEW" xml:space="preserve">
         <source>What’s New</source>
-        <target state="translated">Neuigkeiten</target>
+        <target state="needs-review-translation">Neuigkeiten</target>
       </trans-unit>
       <trans-unit id="SOCIAL_FEATURES" xml:space="preserve">
         <source>Features</source>
