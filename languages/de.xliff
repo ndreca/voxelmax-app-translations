@@ -9240,6 +9240,11 @@ im fertigen Modell können dann Bereiche fehlen.</target>
         <source>Inverse Kinematics</source>
         <target state="translated">Inverse Kinematik</target>
       </trans-unit>
+      <trans-unit id="It is saved as a new scene." xml:space="preserve">
+        <source>It is saved as a new scene.</source>
+        <target state="needs-review-translation">Sie wird als neue Szene gesichert.</target>
+        <note>Below the question whether to open a scene from the web.</note>
+      </trans-unit>
       <trans-unit id="Item" xml:space="preserve">
         <source>Item</source>
         <target state="translated">Element</target>
@@ -10185,6 +10190,16 @@ Erstelle eine Animation und lege im Zeitverlauf Posen fest.</target>
       <trans-unit id="OKTitle" xml:space="preserve">
         <source>OK</source>
         <target state="translated">OK</target>
+      </trans-unit>
+      <trans-unit id="Open Scene from Link" xml:space="preserve">
+        <source>Open Scene from Link</source>
+        <target state="needs-review-translation">Szene über Link öffnen</target>
+        <note>Title of a Shortcuts action that opens a scene from voxelmax.com by its link.</note>
+      </trans-unit>
+      <trans-unit id="Open this scene from the web?" xml:space="preserve">
+        <source>Open this scene from the web?</source>
+        <target state="needs-review-translation">Diese Szene aus dem Web öffnen?</target>
+        <note>Asked when a link on voxelmax.com opens Voxel Max.</note>
       </trans-unit>
       <trans-unit id="ORIGIN" xml:space="preserve">
         <source>ORIGIN</source>
@@ -12268,6 +12283,11 @@ Erstelle eine Animation und lege im Zeitverlauf Posen fest.</target>
         <source>The Qubicle file has too many matrices (%u; maximum %@).</source>
         <target state="translated">Die Qubicle-Datei enthält zu viele Matrizen (%u, maximal: %@).</target>
       </trans-unit>
+      <trans-unit id="The scene can’t be loaded right now. Try again in a minute." xml:space="preserve">
+        <source>The scene can’t be loaded right now. Try again in a minute.</source>
+        <target state="needs-review-translation">Die Szene kann gerade nicht geladen werden. Versuche es in einer Minute erneut.</target>
+        <note>Shown when the website is too busy to send a scene.</note>
+      </trans-unit>
       <trans-unit id="The VoxEdit animation doesn’t match its rig." xml:space="preserve">
         <source>The VoxEdit animation doesn’t match its rig.</source>
         <target state="translated">Die VoxEdit-Animation passt nicht zu ihrem Rig.</target>
@@ -12584,9 +12604,19 @@ Erstelle eine Animation und lege im Zeitverlauf Posen fest.</target>
         <target state="translated">Diese .gltf-Datei speichert ihre Modelldaten in separaten Dateien, die Voxel Max nicht öffnen kann. Exportiere das Modell als einzelne .glb-Datei und importiere dann diese Datei.</target>
         <note>Import notice when a .gltf file’s separate data files can’t be read.</note>
       </trans-unit>
+      <trans-unit id="This link doesn’t lead to a scene." xml:space="preserve">
+        <source>This link doesn’t lead to a scene.</source>
+        <target state="needs-review-translation">Dieser Link führt zu keiner Szene.</target>
+        <note>Shown when a link that opened Voxel Max names no scene on the web.</note>
+      </trans-unit>
       <trans-unit id="This Pose" xml:space="preserve">
         <source>This Pose</source>
         <target state="translated">Diese Pose</target>
+      </trans-unit>
+      <trans-unit id="This scene is no longer on the web." xml:space="preserve">
+        <source>This scene is no longer on the web.</source>
+        <target state="needs-review-translation">Diese Szene ist nicht mehr im Web.</target>
+        <note>Shown when a scene opened by a link was deleted or replaced on the web.</note>
       </trans-unit>
       <trans-unit id="This VoxEdit file is damaged or incomplete." xml:space="preserve">
         <source>This VoxEdit file is damaged or incomplete.</source>
@@ -18542,6 +18572,18 @@ Diese Dateien konnten nicht wiederhergestellt werden: %@</target>
         <source>Presenter View</source>
         <target state="translated">Präsentationsansicht</target>
       </trans-unit>
+      <trans-unit id="VXSimpleAction.Presenter.Animation.StartAgain" xml:space="preserve">
+        <source>Start Again</source>
+        <target state="needs-review-translation">Von Anfang an abspielen</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.Presenter.Animation.PreviousMarker" xml:space="preserve">
+        <source>Previous Marker</source>
+        <target state="needs-review-translation">Vorheriger Marker</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.Presenter.Animation.NextMarker" xml:space="preserve">
+        <source>Next Marker</source>
+        <target state="needs-review-translation">Nächster Marker</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.Presenter.EDRContent" xml:space="preserve">
         <source>Dynamic Range</source>
         <target state="translated">Dynamikbereich</target>
@@ -20131,6 +20173,18 @@ Diese Dateien konnten nicht wiederhergestellt werden: %@</target>
       <trans-unit id="VXSimpleAction.ToolTip.Presenter" xml:space="preserve">
         <source />
         <target state="translated" />
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Presenter.Animation.StartAgain" xml:space="preserve">
+        <source>Play the animation from the beginning.</source>
+        <target state="needs-review-translation">Spielt die Animation von Anfang an ab.</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Presenter.Animation.PreviousMarker" xml:space="preserve">
+        <source>Go to the previous marker of the scene.</source>
+        <target state="needs-review-translation">Springt zum vorherigen Marker der Szene.</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Presenter.Animation.NextMarker" xml:space="preserve">
+        <source>Go to the next marker of the scene.</source>
+        <target state="needs-review-translation">Springt zum nächsten Marker der Szene.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Presenter.EDRContent.Disabled" xml:space="preserve">
         <source />

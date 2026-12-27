@@ -9136,6 +9136,11 @@ final model may have missing areas.</source>
         <source>Inverse Kinematics</source>
         <target state="translated">逆運動学（IK）</target>
       </trans-unit>
+      <trans-unit id="It is saved as a new scene." xml:space="preserve">
+        <source>It is saved as a new scene.</source>
+        <target state="needs-review-translation">新しいシーンとして保存されます。</target>
+        <note>Below the question whether to open a scene from the web.</note>
+      </trans-unit>
       <trans-unit id="Item" xml:space="preserve">
         <source>Item</source>
         <target state="translated">項目</target>
@@ -10057,6 +10062,16 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="OKTitle" xml:space="preserve">
         <source>OK</source>
         <target state="translated">OK</target>
+      </trans-unit>
+      <trans-unit id="Open Scene from Link" xml:space="preserve">
+        <source>Open Scene from Link</source>
+        <target state="needs-review-translation">リンクからシーンを開く</target>
+        <note>Title of a Shortcuts action that opens a scene from voxelmax.com by its link.</note>
+      </trans-unit>
+      <trans-unit id="Open this scene from the web?" xml:space="preserve">
+        <source>Open this scene from the web?</source>
+        <target state="needs-review-translation">Web上のこのシーンを開きますか？</target>
+        <note>Asked when a link on voxelmax.com opens Voxel Max.</note>
       </trans-unit>
       <trans-unit id="ORIGIN" xml:space="preserve">
         <source>ORIGIN</source>
@@ -12124,6 +12139,11 @@ Create an animation, then set poses over time.</source>
         <source>The Qubicle file has too many matrices (%u; maximum %@).</source>
         <target state="translated">Qubicleファイルのマトリックス数が上限を超えています（%u、最大：%@）。</target>
       </trans-unit>
+      <trans-unit id="The scene can’t be loaded right now. Try again in a minute." xml:space="preserve">
+        <source>The scene can’t be loaded right now. Try again in a minute.</source>
+        <target state="needs-review-translation">現在シーンを読み込めません。1分後にもう一度お試しください。</target>
+        <note>Shown when the website is too busy to send a scene.</note>
+      </trans-unit>
       <trans-unit id="The VoxEdit animation doesn’t match its rig." xml:space="preserve">
         <source>The VoxEdit animation doesn’t match its rig.</source>
         <target state="translated">VoxEditアニメーションがリグと一致しません。</target>
@@ -12440,9 +12460,19 @@ Create an animation, then set poses over time.</source>
         <target state="translated">この.gltfファイルのモデルデータは、Voxel Maxが開けない別のファイルに保存されています。モデルを1つの.glbファイルとして書き出してから、そのファイルを読み込んでください。</target>
         <note>Import notice when a .gltf file’s separate data files can’t be read.</note>
       </trans-unit>
+      <trans-unit id="This link doesn’t lead to a scene." xml:space="preserve">
+        <source>This link doesn’t lead to a scene.</source>
+        <target state="needs-review-translation">このリンク先にシーンはありません。</target>
+        <note>Shown when a link that opened Voxel Max names no scene on the web.</note>
+      </trans-unit>
       <trans-unit id="This Pose" xml:space="preserve">
         <source>This Pose</source>
         <target state="translated">このポーズ</target>
+      </trans-unit>
+      <trans-unit id="This scene is no longer on the web." xml:space="preserve">
+        <source>This scene is no longer on the web.</source>
+        <target state="needs-review-translation">このシーンはもうWeb上にありません。</target>
+        <note>Shown when a scene opened by a link was deleted or replaced on the web.</note>
       </trans-unit>
       <trans-unit id="This VoxEdit file is damaged or incomplete." xml:space="preserve">
         <source>This VoxEdit file is damaged or incomplete.</source>
@@ -18398,6 +18428,18 @@ These files could not be recovered: %@</source>
         <source>Presenter View</source>
         <target state="translated">プレゼンター表示</target>
       </trans-unit>
+      <trans-unit id="VXSimpleAction.Presenter.Animation.StartAgain" xml:space="preserve">
+        <source>Start Again</source>
+        <target state="needs-review-translation">最初から再生</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.Presenter.Animation.PreviousMarker" xml:space="preserve">
+        <source>Previous Marker</source>
+        <target state="needs-review-translation">前のマーカー</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.Presenter.Animation.NextMarker" xml:space="preserve">
+        <source>Next Marker</source>
+        <target state="needs-review-translation">次のマーカー</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.Presenter.EDRContent" xml:space="preserve">
         <source>Dynamic Range</source>
         <target state="translated">ダイナミックレンジ</target>
@@ -19987,6 +20029,18 @@ These files could not be recovered: %@</source>
       <trans-unit id="VXSimpleAction.ToolTip.Presenter" xml:space="preserve">
         <source />
         <target state="translated" />
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Presenter.Animation.StartAgain" xml:space="preserve">
+        <source>Play the animation from the beginning.</source>
+        <target state="needs-review-translation">アニメーションを最初から再生します。</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Presenter.Animation.PreviousMarker" xml:space="preserve">
+        <source>Go to the previous marker of the scene.</source>
+        <target state="needs-review-translation">シーンの前のマーカーに移動します。</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Presenter.Animation.NextMarker" xml:space="preserve">
+        <source>Go to the next marker of the scene.</source>
+        <target state="needs-review-translation">シーンの次のマーカーに移動します。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Presenter.EDRContent.Disabled" xml:space="preserve">
         <source />

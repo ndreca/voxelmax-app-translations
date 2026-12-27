@@ -9136,6 +9136,11 @@ final model may have missing areas.</source>
         <source>Inverse Kinematics</source>
         <target state="translated">反向动力学</target>
       </trans-unit>
+      <trans-unit id="It is saved as a new scene." xml:space="preserve">
+        <source>It is saved as a new scene.</source>
+        <target state="needs-review-translation">它会存储为新场景。</target>
+        <note>Below the question whether to open a scene from the web.</note>
+      </trans-unit>
       <trans-unit id="Item" xml:space="preserve">
         <source>Item</source>
         <target state="translated">项目</target>
@@ -10057,6 +10062,16 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="OKTitle" xml:space="preserve">
         <source>OK</source>
         <target state="translated">好</target>
+      </trans-unit>
+      <trans-unit id="Open Scene from Link" xml:space="preserve">
+        <source>Open Scene from Link</source>
+        <target state="needs-review-translation">通过链接打开场景</target>
+        <note>Title of a Shortcuts action that opens a scene from voxelmax.com by its link.</note>
+      </trans-unit>
+      <trans-unit id="Open this scene from the web?" xml:space="preserve">
+        <source>Open this scene from the web?</source>
+        <target state="needs-review-translation">要打开网页上的此场景吗？</target>
+        <note>Asked when a link on voxelmax.com opens Voxel Max.</note>
       </trans-unit>
       <trans-unit id="ORIGIN" xml:space="preserve">
         <source>ORIGIN</source>
@@ -12124,6 +12139,11 @@ Create an animation, then set poses over time.</source>
         <source>The Qubicle file has too many matrices (%u; maximum %@).</source>
         <target state="translated">Qubicle 文件包含过多矩阵（%u 个，上限为 %@）。</target>
       </trans-unit>
+      <trans-unit id="The scene can’t be loaded right now. Try again in a minute." xml:space="preserve">
+        <source>The scene can’t be loaded right now. Try again in a minute.</source>
+        <target state="needs-review-translation">现在无法加载此场景。请在一分钟后重试。</target>
+        <note>Shown when the website is too busy to send a scene.</note>
+      </trans-unit>
       <trans-unit id="The VoxEdit animation doesn’t match its rig." xml:space="preserve">
         <source>The VoxEdit animation doesn’t match its rig.</source>
         <target state="translated">VoxEdit 动画与其绑定不匹配。</target>
@@ -12440,9 +12460,19 @@ Create an animation, then set poses over time.</source>
         <target state="translated">此 .gltf 文件的模型数据存储在 Voxel Max 无法打开的单独文件中。请将模型导出为单个 .glb 文件，然后导入该文件。</target>
         <note>Import notice when a .gltf file’s separate data files can’t be read.</note>
       </trans-unit>
+      <trans-unit id="This link doesn’t lead to a scene." xml:space="preserve">
+        <source>This link doesn’t lead to a scene.</source>
+        <target state="needs-review-translation">此链接未指向任何场景。</target>
+        <note>Shown when a link that opened Voxel Max names no scene on the web.</note>
+      </trans-unit>
       <trans-unit id="This Pose" xml:space="preserve">
         <source>This Pose</source>
         <target state="translated">此姿势</target>
+      </trans-unit>
+      <trans-unit id="This scene is no longer on the web." xml:space="preserve">
+        <source>This scene is no longer on the web.</source>
+        <target state="needs-review-translation">此场景已不在网页上。</target>
+        <note>Shown when a scene opened by a link was deleted or replaced on the web.</note>
       </trans-unit>
       <trans-unit id="This VoxEdit file is damaged or incomplete." xml:space="preserve">
         <source>This VoxEdit file is damaged or incomplete.</source>
@@ -18398,6 +18428,18 @@ These files could not be recovered: %@</source>
         <source>Presenter View</source>
         <target state="translated">演示视图</target>
       </trans-unit>
+      <trans-unit id="VXSimpleAction.Presenter.Animation.StartAgain" xml:space="preserve">
+        <source>Start Again</source>
+        <target state="needs-review-translation">从头播放</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.Presenter.Animation.PreviousMarker" xml:space="preserve">
+        <source>Previous Marker</source>
+        <target state="needs-review-translation">上一个标记</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.Presenter.Animation.NextMarker" xml:space="preserve">
+        <source>Next Marker</source>
+        <target state="needs-review-translation">下一个标记</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.Presenter.EDRContent" xml:space="preserve">
         <source>Dynamic Range</source>
         <target state="translated">动态范围</target>
@@ -19987,6 +20029,18 @@ These files could not be recovered: %@</source>
       <trans-unit id="VXSimpleAction.ToolTip.Presenter" xml:space="preserve">
         <source />
         <target state="translated" />
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Presenter.Animation.StartAgain" xml:space="preserve">
+        <source>Play the animation from the beginning.</source>
+        <target state="needs-review-translation">从头播放动画。</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Presenter.Animation.PreviousMarker" xml:space="preserve">
+        <source>Go to the previous marker of the scene.</source>
+        <target state="needs-review-translation">前往场景的上一个标记。</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Presenter.Animation.NextMarker" xml:space="preserve">
+        <source>Go to the next marker of the scene.</source>
+        <target state="needs-review-translation">前往场景的下一个标记。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Presenter.EDRContent.Disabled" xml:space="preserve">
         <source />
