@@ -875,6 +875,10 @@
         <source>An unkeyed matrix node has a competing pointer writer</source>
         <target state="translated">キーフレームのない行列ノードに、競合するポインタの書き込み元があります</target>
       </trans-unit>
+      <trans-unit id="Another export is still running. Stop it or wait for it to finish." xml:space="preserve">
+        <source>Another export is still running. Stop it or wait for it to finish.</source>
+        <target state="needs-review-translation">別の書き出しを実行中です。停止するか、完了するまでお待ちください。</target>
+      </trans-unit>
       <trans-unit id="An unkeyed matrix node has a competing transform writer" xml:space="preserve">
         <source>An unkeyed matrix node has a competing transform writer</source>
         <target state="translated">キーフレームのない行列ノードに、競合するトランスフォームの書き込み元があります</target>
@@ -11354,6 +11358,10 @@ Create an animation, then set poses over time.</source>
         <source>SKIP</source>
         <target state="translated">スキップ</target>
       </trans-unit>
+      <trans-unit id="Some of the saved steps are missing or damaged. Nothing was changed." xml:space="preserve">
+        <source>Some of the saved steps are missing or damaged. Nothing was changed.</source>
+        <target state="needs-review-translation">保存されたステップの一部が見つからないか、破損しています。何も変更されていません。</target>
+      </trans-unit>
       <trans-unit id="SPP" xml:space="preserve">
         <source>SPP</source>
         <target state="translated">サンプル</target>
@@ -11443,10 +11451,6 @@ Create an animation, then set poses over time.</source>
         <source>Scene Timeline</source>
         <target state="translated">シーンタイムライン</target>
       </trans-unit>
-      <trans-unit id="Scene change failed: %@" xml:space="preserve">
-        <source>Scene change failed: %@</source>
-        <target state="translated">シーンを変更できませんでした：%@</target>
-      </trans-unit>
       <trans-unit id="Scene composition" xml:space="preserve">
         <source>Scene composition</source>
         <target state="translated">シーン構成</target>
@@ -11454,10 +11458,6 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="Scene composition, %lld animated objects|==|plural.other" xml:space="preserve">
         <source>Scene composition, %lld animated objects</source>
         <target state="translated">シーン構成、アニメーション付きオブジェクト%lld個</target>
-      </trans-unit>
-      <trans-unit id="Scene copy failed: %@" xml:space="preserve">
-        <source>Scene copy failed: %@</source>
-        <target state="translated">シーンをコピーできませんでした：%@</target>
       </trans-unit>
       <trans-unit id="Scene hierarchy" xml:space="preserve">
         <source>Scene hierarchy</source>
@@ -12090,6 +12090,20 @@ Create an animation, then set poses over time.</source>
         <source>The Blockbench model is not a valid JSON document.</source>
         <target state="translated">Blockbenchモデルが有効なJSONではありません。</target>
       </trans-unit>
+      <trans-unit id="The object no longer has this step, so it was skipped." xml:space="preserve">
+        <source>The object no longer has this step, so it was skipped.</source>
+        <target state="needs-review-translation">オブジェクトにこのステップが残っていないため、スキップしました。</target>
+      </trans-unit>
+      <trans-unit id="The imported animated model has changed since this step was made." xml:space="preserve">
+        <source>The imported animated model has changed since this step was made.</source>
+        <target state="needs-review-translation">読み込んだアニメーション付きモデルは、このステップの作成後に変更されています。</target>
+        <note>Error message shown when Undo or Redo is refused</note>
+      </trans-unit>
+      <trans-unit id="The parts of an imported animated model can’t be moved out of it." xml:space="preserve">
+        <source>The parts of an imported animated model can’t be moved out of it.</source>
+        <target state="needs-review-translation">読み込んだアニメーション付きモデルのパーツは、モデルの外へ移動できません。</target>
+        <note>Error message shown when a part of an imported animated model is dragged, grouped or ungrouped out of that model</note>
+      </trans-unit>
       <trans-unit id="The Qubicle file changed while it was being read (expected %@ bytes; found %@)." xml:space="preserve">
         <source>The Qubicle file changed while it was being read (expected %@ bytes; found %@).</source>
         <target state="translated">Qubicleファイルが読み込み中に変更されました（期待値：%@バイト、実際：%@バイト）。</target>
@@ -12407,6 +12421,11 @@ Create an animation, then set poses over time.</source>
         <source>The whole selection must fit at unoccupied key times.</source>
         <target state="translated">選択範囲全体が、キーフレームのない時間に収まる必要があります。</target>
       </trans-unit>
+      <trans-unit id="There isn’t enough room in the work area to turn this. Make the work area larger and try again." xml:space="preserve">
+        <source>There isn’t enough room in the work area to turn this. Make the work area larger and try again.</source>
+        <target state="needs-review-translation">作業領域に回転するための十分なスペースがありません。作業領域を広げてから、もう一度お試しください。</target>
+        <note>Alert after Rotate: the turned shape does not fit in the object's work area</note>
+      </trans-unit>
       <trans-unit id="Thermal" xml:space="preserve">
         <source>Thermal</source>
         <target state="translated">サーマル</target>
@@ -12449,9 +12468,24 @@ Create an animation, then set poses over time.</source>
         <source>This animation's motion path could not be evaluated with the available preview inputs.</source>
         <target state="translated">このアニメーションのモーションパスを、利用可能なプレビュー入力で評価できませんでした。</target>
       </trans-unit>
+      <trans-unit id="This command isn’t available here." xml:space="preserve">
+        <source>This command isn’t available here.</source>
+        <target state="needs-review-translation">このコマンドはここでは利用できません。</target>
+        <note>Shortcuts error: the command has no use here, such as Save in the Gallery</note>
+      </trans-unit>
+      <trans-unit id="This command isn’t available right now." xml:space="preserve">
+        <source>This command isn’t available right now.</source>
+        <target state="needs-review-translation">このコマンドは現在利用できません。</target>
+        <note>Shortcuts error: the command is dimmed at the moment</note>
+      </trans-unit>
       <trans-unit id="This document's animations were made in a newer version of Voxel Max. They are kept as they are; update to play or edit them." xml:space="preserve">
         <source>This document's animations were made in a newer version of Voxel Max. They are kept as they are; update to play or edit them.</source>
         <target state="translated">この書類のアニメーションは新しいバージョンのVoxel Maxで作成されています。アニメーションはそのまま保持されます。再生や編集を行うにはVoxel Maxをアップデートしてください。</target>
+      </trans-unit>
+      <trans-unit id="This document’s animations are damaged. They are kept as they are, so this change can’t be made." xml:space="preserve">
+        <source>This document’s animations are damaged. They are kept as they are, so this change can’t be made.</source>
+        <target state="needs-review-translation">この書類のアニメーションは破損しています。アニメーションはそのまま保持されるため、この変更は行えません。</target>
+        <note>Error message shown when an edit is refused because the document's animation data can't be read</note>
       </trans-unit>
       <trans-unit id="This file has no translated phrases Voxel Max can show." xml:space="preserve">
         <source>This file has no translated phrases Voxel Max can show.</source>
@@ -12516,14 +12550,6 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="This pose only." xml:space="preserve">
         <source>This pose only.</source>
         <target state="translated">このポーズのみに適用します。</target>
-      </trans-unit>
-      <trans-unit id="This step can’t be redone because the imported rig’s rest pose has changed since this step was made." xml:space="preserve">
-        <source>This step can’t be redone because the imported rig’s rest pose has changed since this step was made.</source>
-        <target state="translated">読み込んだリグのレストポーズがこのステップの作成後に変更されたため、このステップはやり直せません。</target>
-      </trans-unit>
-      <trans-unit id="This step can’t be undone because the imported rig’s rest pose has changed since this step was made." xml:space="preserve">
-        <source>This step can’t be undone because the imported rig’s rest pose has changed since this step was made.</source>
-        <target state="translated">読み込んだリグのレストポーズがこのステップの作成後に変更されたため、このステップは取り消せません。</target>
       </trans-unit>
       <trans-unit id="This transform cannot be represented in the current viewing level." xml:space="preserve">
         <source>This transform cannot be represented in the current viewing level.</source>
@@ -13032,7 +13058,7 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="Voxel Max can no longer read “%@”. Open the folder that holds it again to restore access, then try again." xml:space="preserve">
         <source>Voxel Max can no longer read “%@”. Open the folder that holds it again to restore access, then try again.</source>
-        <target state="translated">Voxel Maxは「%@」を読み込めなくなりました。アクセスを復元するには、このファイルを含むフォルダをもう一度開いてから、やり直してください。</target>
+        <target state="needs-review-translation">Voxel Maxは「%@」を読み込めなくなりました。アクセスを復元するには、このファイルを含むフォルダをもう一度開いてから、やり直してください。</target>
         <note>Message shown when a scene can’t be moved, exported or shared because Voxel Max lost access to it.</note>
       </trans-unit>
       <trans-unit id="Voxel Max can’t open this type of file." xml:space="preserve">
@@ -13509,10 +13535,6 @@ detail without flipping, or Flip Object Anyway.</source>
         <source>its joint</source>
         <target state="translated">その関節</target>
       </trans-unit>
-      <trans-unit id="no descriptors" xml:space="preserve">
-        <source>no descriptors</source>
-        <target state="translated">記述子がありません</target>
-      </trans-unit>
       <trans-unit id="no keys yet" xml:space="preserve">
         <source>no keys yet</source>
         <target state="translated">キーフレームはまだありません</target>
@@ -13637,6 +13659,11 @@ detail without flipping, or Flip Object Anyway.</source>
         <source>z-axis orientation</source>
         <target state="translated">Z軸の向き</target>
         <note>Qubicle file header field</note>
+      </trans-unit>
+      <trans-unit id="“%@” is open. Choose another name, or close it first." xml:space="preserve">
+        <source>“%@” is open. Choose another name, or close it first.</source>
+        <target state="needs-review-translation">“%@”は開いています。別の名前を選択するか、先に閉じてください。</target>
+        <note>Shown in the Mac save panel when the chosen name belongs to a scene that is open. The scene is not replaced and the panel stays open.</note>
       </trans-unit>
       <trans-unit id="“%@” isn’t a language code Voxel Max can read. Use a code like pl, pt-BR or zh-Hans." xml:space="preserve">
         <source>“%@” isn’t a language code Voxel Max can read. Use a code like pl, pt-BR or zh-Hans.</source>
@@ -15766,8 +15793,8 @@ These files could not be recovered: %@</source>
         <target state="translated">配置 - タイル</target>
       </trans-unit>
       <trans-unit id="VXDrawingMode.Linear.Normal" xml:space="preserve">
-        <source>Linear Mode - Perpendicular</source>
-        <target state="translated">リニアモード - 垂直</target>
+        <source>Linear Mode - Normal</source>
+        <target state="needs-review-translation">リニアモード - 法線</target>
       </trans-unit>
       <trans-unit id="VXDrawingMode.Scan" xml:space="preserve">
         <source>Face Mode</source>
@@ -15842,9 +15869,9 @@ These files could not be recovered: %@</source>
         <target state="translated">💡押してドラッグすると、選択した項目をタイル状に配置します。</target>
       </trans-unit>
       <trans-unit id="VXDrawingMode.ToolTip.Linear.Normal" xml:space="preserve">
-        <source>💡Press and drag to create (or erase, paint, select) a line perpendicular to the face of the first touch, having the size and shape of the selected brush.
+        <source>💡Press and drag to create (or erase, paint, select) a line straight out of the surface under the brush, having the size and shape of the selected brush.
 💡Long pressing on a surface will automatically toggle to &lt;bold&gt;%@&lt;/bold&gt; drawing mode for extruding.</source>
-        <target state="translated">💡押してドラッグすると、選択したブラシのサイズと形状で、最初に触れた面に垂直な線を作成、消去、ペイント、または選択できます。
+        <target state="needs-review-translation">💡押してドラッグすると、選択したブラシのサイズと形状で、ブラシの下の表面からまっすぐ外へ伸びる線を作成、消去、ペイント、または選択できます。
 💡面を長押しすると、押し出し用の描画モード&lt;bold&gt;%@&lt;/bold&gt;に自動で切り替わります。</target>
       </trans-unit>
       <trans-unit id="VXDrawingMode.ToolTip.Scan.Face4" xml:space="preserve">
@@ -16032,8 +16059,8 @@ These files could not be recovered: %@</source>
         <target state="translated">デフォルト</target>
       </trans-unit>
       <trans-unit id="VXObjectDrawingModeMenu.Linear.Normal" xml:space="preserve">
-        <source>Perpendicular</source>
-        <target state="translated">垂直</target>
+        <source>Normal</source>
+        <target state="needs-review-translation">法線</target>
       </trans-unit>
       <trans-unit id="VXObjectToolMenu.Color.Locked" xml:space="preserve">
         <source>Color Lock - On</source>
@@ -21671,23 +21698,23 @@ These files could not be recovered: %@</source>
       </trans-unit>
       <trans-unit id="HELP_GETTING_STARTED" xml:space="preserve">
         <source>Getting Started</source>
-        <target state="translated">はじめに</target>
+        <target state="needs-review-translation">はじめに</target>
       </trans-unit>
       <trans-unit id="HELP_USER_MANUAL" xml:space="preserve">
         <source>User Manual</source>
-        <target state="translated">ユーザーマニュアル</target>
+        <target state="needs-review-translation">ユーザーマニュアル</target>
       </trans-unit>
       <trans-unit id="HELP_FIRST_ANIMATION" xml:space="preserve">
         <source>Your First Animation</source>
-        <target state="translated">はじめてのアニメーション</target>
+        <target state="needs-review-translation">はじめてのアニメーション</target>
       </trans-unit>
       <trans-unit id="HELP_FOUNDRY" xml:space="preserve">
         <source>Foundry</source>
-        <target state="translated">Foundry</target>
+        <target state="needs-review-translation">Foundry</target>
       </trans-unit>
       <trans-unit id="HELP_WHATS_NEW" xml:space="preserve">
         <source>What’s New</source>
-        <target state="translated">新機能</target>
+        <target state="needs-review-translation">新機能</target>
       </trans-unit>
       <trans-unit id="SOCIAL_FEATURES" xml:space="preserve">
         <source>Features</source>
