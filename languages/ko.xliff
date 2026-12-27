@@ -9136,6 +9136,11 @@ final model may have missing areas.</source>
         <source>Inverse Kinematics</source>
         <target state="translated">역운동학</target>
       </trans-unit>
+      <trans-unit id="It is saved as a new scene." xml:space="preserve">
+        <source>It is saved as a new scene.</source>
+        <target state="needs-review-translation">새로운 장면으로 저장됩니다.</target>
+        <note>Below the question whether to open a scene from the web.</note>
+      </trans-unit>
       <trans-unit id="Item" xml:space="preserve">
         <source>Item</source>
         <target state="translated">항목</target>
@@ -10057,6 +10062,16 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="OKTitle" xml:space="preserve">
         <source>OK</source>
         <target state="translated">확인</target>
+      </trans-unit>
+      <trans-unit id="Open Scene from Link" xml:space="preserve">
+        <source>Open Scene from Link</source>
+        <target state="needs-review-translation">링크에서 장면 열기</target>
+        <note>Title of a Shortcuts action that opens a scene from voxelmax.com by its link.</note>
+      </trans-unit>
+      <trans-unit id="Open this scene from the web?" xml:space="preserve">
+        <source>Open this scene from the web?</source>
+        <target state="needs-review-translation">웹에 있는 이 장면을 여시겠습니까?</target>
+        <note>Asked when a link on voxelmax.com opens Voxel Max.</note>
       </trans-unit>
       <trans-unit id="ORIGIN" xml:space="preserve">
         <source>ORIGIN</source>
@@ -12124,6 +12139,11 @@ Create an animation, then set poses over time.</source>
         <source>The Qubicle file has too many matrices (%u; maximum %@).</source>
         <target state="translated">Qubicle 파일에 행렬이 너무 많습니다(%1$u개, 최대 %2$@개).</target>
       </trans-unit>
+      <trans-unit id="The scene can’t be loaded right now. Try again in a minute." xml:space="preserve">
+        <source>The scene can’t be loaded right now. Try again in a minute.</source>
+        <target state="needs-review-translation">지금은 장면을 로드할 수 없습니다. 1분 후에 다시 시도하십시오.</target>
+        <note>Shown when the website is too busy to send a scene.</note>
+      </trans-unit>
       <trans-unit id="The VoxEdit animation doesn’t match its rig." xml:space="preserve">
         <source>The VoxEdit animation doesn’t match its rig.</source>
         <target state="translated">VoxEdit 애니메이션이 해당 리그와 일치하지 않습니다.</target>
@@ -12440,9 +12460,19 @@ Create an animation, then set poses over time.</source>
         <target state="translated">이 .gltf 파일은 Voxel Max가 열 수 없는 별도의 파일에 모델 데이터를 저장합니다. 모델을 하나의 .glb 파일로 내보낸 다음 해당 파일을 가져오십시오.</target>
         <note>Import notice when a .gltf file’s separate data files can’t be read.</note>
       </trans-unit>
+      <trans-unit id="This link doesn’t lead to a scene." xml:space="preserve">
+        <source>This link doesn’t lead to a scene.</source>
+        <target state="needs-review-translation">이 링크는 장면으로 연결되지 않습니다.</target>
+        <note>Shown when a link that opened Voxel Max names no scene on the web.</note>
+      </trans-unit>
       <trans-unit id="This Pose" xml:space="preserve">
         <source>This Pose</source>
         <target state="translated">이 포즈</target>
+      </trans-unit>
+      <trans-unit id="This scene is no longer on the web." xml:space="preserve">
+        <source>This scene is no longer on the web.</source>
+        <target state="needs-review-translation">이 장면은 더 이상 웹에 없습니다.</target>
+        <note>Shown when a scene opened by a link was deleted or replaced on the web.</note>
       </trans-unit>
       <trans-unit id="This VoxEdit file is damaged or incomplete." xml:space="preserve">
         <source>This VoxEdit file is damaged or incomplete.</source>
@@ -18398,6 +18428,18 @@ These files could not be recovered: %@</source>
         <source>Presenter View</source>
         <target state="translated">발표자 보기</target>
       </trans-unit>
+      <trans-unit id="VXSimpleAction.Presenter.Animation.StartAgain" xml:space="preserve">
+        <source>Start Again</source>
+        <target state="needs-review-translation">처음부터 재생</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.Presenter.Animation.PreviousMarker" xml:space="preserve">
+        <source>Previous Marker</source>
+        <target state="needs-review-translation">이전 마커</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.Presenter.Animation.NextMarker" xml:space="preserve">
+        <source>Next Marker</source>
+        <target state="needs-review-translation">다음 마커</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.Presenter.EDRContent" xml:space="preserve">
         <source>Dynamic Range</source>
         <target state="translated">다이내믹 레인지</target>
@@ -19987,6 +20029,18 @@ These files could not be recovered: %@</source>
       <trans-unit id="VXSimpleAction.ToolTip.Presenter" xml:space="preserve">
         <source />
         <target state="translated" />
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Presenter.Animation.StartAgain" xml:space="preserve">
+        <source>Play the animation from the beginning.</source>
+        <target state="needs-review-translation">애니메이션을 처음부터 재생합니다.</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Presenter.Animation.PreviousMarker" xml:space="preserve">
+        <source>Go to the previous marker of the scene.</source>
+        <target state="needs-review-translation">장면의 이전 마커로 이동합니다.</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Presenter.Animation.NextMarker" xml:space="preserve">
+        <source>Go to the next marker of the scene.</source>
+        <target state="needs-review-translation">장면의 다음 마커로 이동합니다.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Presenter.EDRContent.Disabled" xml:space="preserve">
         <source />
