@@ -8375,6 +8375,10 @@ Selectați-l în scenă sau în Managerul de resurse.</target>
         <target state="needs-review-translation">Toate textele din acest pachet au trecut verificările.</target>
         <note>Translation preview issues list: no problems</note>
       </trans-unit>
+      <trans-unit id="Everything is hidden at this moment" xml:space="preserve">
+        <source>Everything is hidden at this moment</source>
+        <target state="needs-review-translation">În acest moment totul este ascuns</target>
+      </trans-unit>
       <trans-unit id="Execute ${command}" xml:space="preserve">
         <source>Execute ${command}</source>
         <target state="translated">Executați ${command}</target>
@@ -9619,6 +9623,10 @@ final poate avea zone lipsă.</target>
         <source>Loops selected frames %@ through %@, playing all transform channels. Activate to enter an exact frame.</source>
         <target state="translated">Redă în buclă cadrele selectate de la %@ la %@, cu toate canalele de transformare. Activați pentru a introduce un cadru exact.</target>
       </trans-unit>
+      <trans-unit id="Main Pose" xml:space="preserve">
+        <source>Main Pose</source>
+        <target state="needs-review-translation">Postură principală</target>
+      </trans-unit>
       <trans-unit id="MEM. USED: %@" xml:space="preserve">
         <source>MEM. USED: %@</source>
         <target state="translated">MEM. UTILIZATĂ: %@</target>
@@ -10268,6 +10276,10 @@ Creați o animație, apoi setați posturi în timp.</target>
       <trans-unit id="Normal (1×)" xml:space="preserve">
         <source>Normal (1×)</source>
         <target state="translated">Normal (1×)</target>
+      </trans-unit>
+      <trans-unit id="Not available with Inverse Kinematics or scripts" xml:space="preserve">
+        <source>Not available with Inverse Kinematics or scripts</source>
+        <target state="needs-review-translation">Indisponibil cu cinematică inversă sau scripturi</target>
       </trans-unit>
       <trans-unit id="Not Detected" xml:space="preserve">
         <source>Not Detected</source>
@@ -12432,6 +12444,10 @@ Creați o animație, apoi setați posturi în timp.</target>
         <target state="needs-review-translation">Scena nu poate fi încărcată acum. Încercați din nou peste un minut.</target>
         <note>Shown when the website is too busy to send a scene.</note>
       </trans-unit>
+      <trans-unit id="The scene stands like this when nothing plays" xml:space="preserve">
+        <source>The scene stands like this when nothing plays</source>
+        <target state="needs-review-translation">Scena rămâne așa când nu se redă nimic</target>
+      </trans-unit>
       <trans-unit id="The VoxEdit animation doesn’t match its rig." xml:space="preserve">
         <source>The VoxEdit animation doesn’t match its rig.</source>
         <target state="translated">Animația VoxEdit nu corespunde rig-ului său.</target>
@@ -13111,6 +13127,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>Unable to Duplicate Scene</source>
         <target state="translated">Nu se poate duplica scena</target>
         <note>Error message when a scene cannot be duplicated.</note>
+      </trans-unit>
+      <trans-unit id="Unable to Flip" xml:space="preserve">
+        <source>Unable to Flip</source>
+        <target state="needs-review-translation">Nu se poate oglindi</target>
+        <note>Title of the alert after Flip Group, when a part of the group can't be flipped</note>
       </trans-unit>
       <trans-unit id="Unable to Move Scene" xml:space="preserve">
         <source>Unable to Move Scene</source>
@@ -13978,6 +13999,16 @@ detalii fără a-l întoarce sau „Întoarceți obiectul oricum”.</target>
         <target state="translated">orientarea axei z</target>
         <note>Qubicle file header field</note>
       </trans-unit>
+      <trans-unit id="“%@” has an animation that can’t be mirrored." xml:space="preserve">
+        <source>“%@” has an animation that can’t be mirrored.</source>
+        <target state="needs-review-translation">„%@” are o animație care nu poate fi oglindită.</target>
+        <note>Alert after Flip Group: the named part of the group moves in a way that has no mirror image. Nothing was flipped.</note>
+      </trans-unit>
+      <trans-unit id="“%@” is an imported mesh, and only voxels can be flipped." xml:space="preserve">
+        <source>“%@” is an imported mesh, and only voxels can be flipped.</source>
+        <target state="needs-review-translation">„%@” este o plasă importată și numai voxelii pot fi oglindiți.</target>
+        <note>Alert after Flip Group: the named part of the group is a mesh from another file. Nothing was flipped.</note>
+      </trans-unit>
       <trans-unit id="“%@” is open. Choose another name, or close it first." xml:space="preserve">
         <source>“%@” is open. Choose another name, or close it first.</source>
         <target state="needs-review-translation">„%@” este deschisă. Alegeți alt nume sau închideți-o mai întâi.</target>
@@ -14498,6 +14529,10 @@ Salvați-le ca o copie în %2$@, renunțați la ele sau continuați editarea.</t
         <source>Enter an exact animation frame.</source>
         <target state="translated">Introduceți un cadru exact al animației.</target>
       </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Animation.MainPose" xml:space="preserve">
+        <source>Make this moment the pose of the still scene and its thumbnail.</source>
+        <target state="needs-review-translation">Faceți din acest moment postura scenei statice și a miniaturii sale.</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.AddMarker" xml:space="preserve">
         <source>Add a marker at the animation playhead.</source>
         <target state="translated">Adăugați un marcaj la capul de redare al animației.</target>
@@ -14633,6 +14668,10 @@ Salvați-le ca o copie în %2$@, renunțați la ele sau continuați editarea.</t
       <trans-unit id="VXSimpleAction.Animation.GoToFrame" xml:space="preserve">
         <source>Go to Animation Frame</source>
         <target state="translated">Mergeți la cadrul animației</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.Animation.MainPose" xml:space="preserve">
+        <source>Set as Main Pose</source>
+        <target state="needs-review-translation">Folosiți ca postură principală</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.AddMarker" xml:space="preserve">
         <source>Add Timeline Marker</source>

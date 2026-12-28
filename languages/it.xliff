@@ -8271,6 +8271,10 @@ Selezionalo nella scena o nel gestore risorse.</target>
         <target state="needs-review-translation">Tutti i testi di questo pacchetto hanno superato i controlli.</target>
         <note>Translation preview issues list: no problems</note>
       </trans-unit>
+      <trans-unit id="Everything is hidden at this moment" xml:space="preserve">
+        <source>Everything is hidden at this moment</source>
+        <target state="needs-review-translation">In questo momento è tutto nascosto</target>
+      </trans-unit>
       <trans-unit id="Execute ${command}" xml:space="preserve">
         <source>Execute ${command}</source>
         <target state="translated">Esegui ${command}</target>
@@ -9515,6 +9519,10 @@ nel modello finale potrebbero mancare alcune parti.</target>
         <source>Loops selected frames %@ through %@, playing all transform channels. Activate to enter an exact frame.</source>
         <target state="translated">Ripete i fotogrammi selezionati da %@ a %@, riproducendo tutti i canali di trasformazione. Attiva per inserire un fotogramma esatto.</target>
       </trans-unit>
+      <trans-unit id="Main Pose" xml:space="preserve">
+        <source>Main Pose</source>
+        <target state="needs-review-translation">Posa principale</target>
+      </trans-unit>
       <trans-unit id="MEM. USED: %@" xml:space="preserve">
         <source>MEM. USED: %@</source>
         <target state="translated">MEM. USATA: %@</target>
@@ -10140,6 +10148,10 @@ Crea un’animazione, quindi imposta le pose nel tempo.</target>
       <trans-unit id="Normal (1×)" xml:space="preserve">
         <source>Normal (1×)</source>
         <target state="translated">Normale (1×)</target>
+      </trans-unit>
+      <trans-unit id="Not available with Inverse Kinematics or scripts" xml:space="preserve">
+        <source>Not available with Inverse Kinematics or scripts</source>
+        <target state="needs-review-translation">Non disponibile con cinematica inversa o script</target>
       </trans-unit>
       <trans-unit id="Not Detected" xml:space="preserve">
         <source>Not Detected</source>
@@ -12288,6 +12300,10 @@ Crea un’animazione, quindi imposta le pose nel tempo.</target>
         <target state="needs-review-translation">La scena non può essere caricata in questo momento. Riprova tra un minuto.</target>
         <note>Shown when the website is too busy to send a scene.</note>
       </trans-unit>
+      <trans-unit id="The scene stands like this when nothing plays" xml:space="preserve">
+        <source>The scene stands like this when nothing plays</source>
+        <target state="needs-review-translation">La scena resta così quando non viene riprodotto nulla</target>
+      </trans-unit>
       <trans-unit id="The VoxEdit animation doesn’t match its rig." xml:space="preserve">
         <source>The VoxEdit animation doesn’t match its rig.</source>
         <target state="translated">L’animazione VoxEdit non corrisponde al suo rig.</target>
@@ -12967,6 +12983,11 @@ Crea un’animazione, quindi imposta le pose nel tempo.</target>
         <source>Unable to Duplicate Scene</source>
         <target state="translated">Impossibile duplicare la scena</target>
         <note>Error message when a scene cannot be duplicated.</note>
+      </trans-unit>
+      <trans-unit id="Unable to Flip" xml:space="preserve">
+        <source>Unable to Flip</source>
+        <target state="needs-review-translation">Impossibile capovolgere</target>
+        <note>Title of the alert after Flip Group, when a part of the group can't be flipped</note>
       </trans-unit>
       <trans-unit id="Unable to Move Scene" xml:space="preserve">
         <source>Unable to Move Scene</source>
@@ -13834,6 +13855,16 @@ senza capovolgerlo, oppure “Capovolgi comunque l’oggetto”.</target>
         <target state="translated">orientamento dell’asse z</target>
         <note>Qubicle file header field</note>
       </trans-unit>
+      <trans-unit id="“%@” has an animation that can’t be mirrored." xml:space="preserve">
+        <source>“%@” has an animation that can’t be mirrored.</source>
+        <target state="needs-review-translation">“%@” ha un’animazione che non può essere specchiata.</target>
+        <note>Alert after Flip Group: the named part of the group moves in a way that has no mirror image. Nothing was flipped.</note>
+      </trans-unit>
+      <trans-unit id="“%@” is an imported mesh, and only voxels can be flipped." xml:space="preserve">
+        <source>“%@” is an imported mesh, and only voxels can be flipped.</source>
+        <target state="needs-review-translation">“%@” è una mesh importata e solo i voxel possono essere capovolti.</target>
+        <note>Alert after Flip Group: the named part of the group is a mesh from another file. Nothing was flipped.</note>
+      </trans-unit>
       <trans-unit id="“%@” is open. Choose another name, or close it first." xml:space="preserve">
         <source>“%@” is open. Choose another name, or close it first.</source>
         <target state="needs-review-translation">“%@” è aperta. Scegli un altro nome o chiudila prima.</target>
@@ -14354,6 +14385,10 @@ Salvale come copia in %2$@, eliminale oppure continua a modificare.</target>
         <source>Enter an exact animation frame.</source>
         <target state="translated">Consente di inserire un fotogramma esatto dell’animazione.</target>
       </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Animation.MainPose" xml:space="preserve">
+        <source>Make this moment the pose of the still scene and its thumbnail.</source>
+        <target state="needs-review-translation">Rende questo momento la posa della scena ferma e della sua miniatura.</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.AddMarker" xml:space="preserve">
         <source>Add a marker at the animation playhead.</source>
         <target state="translated">Aggiunge un marcatore alla testina di riproduzione dell’animazione.</target>
@@ -14489,6 +14524,10 @@ Salvale come copia in %2$@, eliminale oppure continua a modificare.</target>
       <trans-unit id="VXSimpleAction.Animation.GoToFrame" xml:space="preserve">
         <source>Go to Animation Frame</source>
         <target state="translated">Vai al fotogramma di animazione</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.Animation.MainPose" xml:space="preserve">
+        <source>Set as Main Pose</source>
+        <target state="needs-review-translation">Usa come posa principale</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.AddMarker" xml:space="preserve">
         <source>Add Timeline Marker</source>

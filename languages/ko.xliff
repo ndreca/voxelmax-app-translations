@@ -8167,6 +8167,10 @@ Select it in the scene or the Asset Manager.</source>
         <target state="needs-review-translation">이 팩의 모든 텍스트가 검사를 통과했습니다.</target>
         <note>Translation preview issues list: no problems</note>
       </trans-unit>
+      <trans-unit id="Everything is hidden at this moment" xml:space="preserve">
+        <source>Everything is hidden at this moment</source>
+        <target state="needs-review-translation">이 순간에는 모두 가려져 있습니다</target>
+      </trans-unit>
       <trans-unit id="Execute ${command}" xml:space="preserve">
         <source>Execute ${command}</source>
         <target state="translated">${command} 실행</target>
@@ -9411,6 +9415,10 @@ final model may have missing areas.</source>
         <source>Loops selected frames %@ through %@, playing all transform channels. Activate to enter an exact frame.</source>
         <target state="translated">선택한 프레임 %1$@~%2$@을(를) 루프 재생하며 모든 변형 채널을 재생합니다. 정확한 프레임을 입력하려면 활성화하십시오.</target>
       </trans-unit>
+      <trans-unit id="Main Pose" xml:space="preserve">
+        <source>Main Pose</source>
+        <target state="needs-review-translation">메인 포즈</target>
+      </trans-unit>
       <trans-unit id="MEM. USED: %@" xml:space="preserve">
         <source>MEM. USED: %@</source>
         <target state="translated">사용 메모리: %@</target>
@@ -10012,6 +10020,10 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="Normal (1×)" xml:space="preserve">
         <source>Normal (1×)</source>
         <target state="translated">보통(1×)</target>
+      </trans-unit>
+      <trans-unit id="Not available with Inverse Kinematics or scripts" xml:space="preserve">
+        <source>Not available with Inverse Kinematics or scripts</source>
+        <target state="needs-review-translation">역운동학 또는 스크립트가 있으면 사용할 수 없음</target>
       </trans-unit>
       <trans-unit id="Not Detected" xml:space="preserve">
         <source>Not Detected</source>
@@ -12144,6 +12156,10 @@ Create an animation, then set poses over time.</source>
         <target state="needs-review-translation">지금은 장면을 로드할 수 없습니다. 1분 후에 다시 시도하십시오.</target>
         <note>Shown when the website is too busy to send a scene.</note>
       </trans-unit>
+      <trans-unit id="The scene stands like this when nothing plays" xml:space="preserve">
+        <source>The scene stands like this when nothing plays</source>
+        <target state="needs-review-translation">아무것도 재생하지 않을 때 장면이 이 포즈로 유지됩니다</target>
+      </trans-unit>
       <trans-unit id="The VoxEdit animation doesn’t match its rig." xml:space="preserve">
         <source>The VoxEdit animation doesn’t match its rig.</source>
         <target state="translated">VoxEdit 애니메이션이 해당 리그와 일치하지 않습니다.</target>
@@ -12823,6 +12839,11 @@ Create an animation, then set poses over time.</source>
         <source>Unable to Duplicate Scene</source>
         <target state="translated">장면을 복제할 수 없음</target>
         <note>Error message when a scene cannot be duplicated.</note>
+      </trans-unit>
+      <trans-unit id="Unable to Flip" xml:space="preserve">
+        <source>Unable to Flip</source>
+        <target state="needs-review-translation">뒤집을 수 없음</target>
+        <note>Title of the alert after Flip Group, when a part of the group can't be flipped</note>
       </trans-unit>
       <trans-unit id="Unable to Move Scene" xml:space="preserve">
         <source>Unable to Move Scene</source>
@@ -13690,6 +13711,16 @@ detail without flipping, or Flip Object Anyway.</source>
         <target state="translated">Z축 방향</target>
         <note>Qubicle file header field</note>
       </trans-unit>
+      <trans-unit id="“%@” has an animation that can’t be mirrored." xml:space="preserve">
+        <source>“%@” has an animation that can’t be mirrored.</source>
+        <target state="needs-review-translation">‘%@’에 반전할 수 없는 애니메이션이 있습니다.</target>
+        <note>Alert after Flip Group: the named part of the group moves in a way that has no mirror image. Nothing was flipped.</note>
+      </trans-unit>
+      <trans-unit id="“%@” is an imported mesh, and only voxels can be flipped." xml:space="preserve">
+        <source>“%@” is an imported mesh, and only voxels can be flipped.</source>
+        <target state="needs-review-translation">‘%@’은(는) 가져온 메쉬이며, 복셀만 뒤집을 수 있습니다.</target>
+        <note>Alert after Flip Group: the named part of the group is a mesh from another file. Nothing was flipped.</note>
+      </trans-unit>
       <trans-unit id="“%@” is open. Choose another name, or close it first." xml:space="preserve">
         <source>“%@” is open. Choose another name, or close it first.</source>
         <target state="needs-review-translation">“%@”이(가) 열려 있습니다. 다른 이름을 선택하거나 먼저 닫으십시오.</target>
@@ -14210,6 +14241,10 @@ Save them as a copy in %2$@, discard them, or keep editing.</source>
         <source>Enter an exact animation frame.</source>
         <target state="translated">정확한 애니메이션 프레임을 입력합니다.</target>
       </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Animation.MainPose" xml:space="preserve">
+        <source>Make this moment the pose of the still scene and its thumbnail.</source>
+        <target state="needs-review-translation">이 순간을 정지된 장면과 축소판의 포즈로 만듭니다.</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.AddMarker" xml:space="preserve">
         <source>Add a marker at the animation playhead.</source>
         <target state="translated">애니메이션 재생헤드 위치에 마커를 추가합니다.</target>
@@ -14345,6 +14380,10 @@ Save them as a copy in %2$@, discard them, or keep editing.</source>
       <trans-unit id="VXSimpleAction.Animation.GoToFrame" xml:space="preserve">
         <source>Go to Animation Frame</source>
         <target state="translated">애니메이션 프레임으로 이동</target>
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.Animation.MainPose" xml:space="preserve">
+        <source>Set as Main Pose</source>
+        <target state="needs-review-translation">메인 포즈로 사용</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.AddMarker" xml:space="preserve">
         <source>Add Timeline Marker</source>
