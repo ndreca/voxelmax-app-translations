@@ -12156,10 +12156,6 @@ Create an animation, then set poses over time.</source>
         <target state="needs-review-translation">現在シーンを読み込めません。1分後にもう一度お試しください。</target>
         <note>Shown when the website is too busy to send a scene.</note>
       </trans-unit>
-      <trans-unit id="The scene stands like this when nothing plays" xml:space="preserve">
-        <source>The scene stands like this when nothing plays</source>
-        <target state="needs-review-translation">何も再生していないとき、シーンはこのポーズになります</target>
-      </trans-unit>
       <trans-unit id="The VoxEdit animation doesn’t match its rig." xml:space="preserve">
         <source>The VoxEdit animation doesn’t match its rig.</source>
         <target state="translated">VoxEditアニメーションがリグと一致しません。</target>
@@ -14382,8 +14378,8 @@ Save them as a copy in %2$@, discard them, or keep editing.</source>
         <target state="translated">アニメーションフレームに移動</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.MainPose" xml:space="preserve">
-        <source>Set as Main Pose</source>
-        <target state="needs-review-translation">メインポーズにする</target>
+        <source>Main Pose</source>
+        <target state="needs-review-translation">メインポーズ</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.AddMarker" xml:space="preserve">
         <source>Add Timeline Marker</source>
