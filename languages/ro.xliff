@@ -12444,10 +12444,6 @@ Creați o animație, apoi setați posturi în timp.</target>
         <target state="needs-review-translation">Scena nu poate fi încărcată acum. Încercați din nou peste un minut.</target>
         <note>Shown when the website is too busy to send a scene.</note>
       </trans-unit>
-      <trans-unit id="The scene stands like this when nothing plays" xml:space="preserve">
-        <source>The scene stands like this when nothing plays</source>
-        <target state="needs-review-translation">Scena rămâne așa când nu se redă nimic</target>
-      </trans-unit>
       <trans-unit id="The VoxEdit animation doesn’t match its rig." xml:space="preserve">
         <source>The VoxEdit animation doesn’t match its rig.</source>
         <target state="translated">Animația VoxEdit nu corespunde rig-ului său.</target>
@@ -14670,8 +14666,8 @@ Salvați-le ca o copie în %2$@, renunțați la ele sau continuați editarea.</t
         <target state="translated">Mergeți la cadrul animației</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.MainPose" xml:space="preserve">
-        <source>Set as Main Pose</source>
-        <target state="needs-review-translation">Folosiți ca postură principală</target>
+        <source>Main Pose</source>
+        <target state="needs-review-translation">Postură principală</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.AddMarker" xml:space="preserve">
         <source>Add Timeline Marker</source>
