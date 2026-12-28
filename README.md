@@ -15,9 +15,9 @@ To contribute, read [CONTRIBUTING.md](CONTRIBUTING.md). In short: edit the `<tar
 | French | Français | [`languages/fr.xliff`](languages/fr.xliff) | 99.9% | 0.0% |
 | German | Deutsch | [`languages/de.xliff`](languages/de.xliff) | 99.9% | 0.0% |
 | Italian | Italiano | [`languages/it.xliff`](languages/it.xliff) | 100.0% | 0.0% |
-| Japanese | 日本語 | [`languages/ja.xliff`](languages/ja.xliff) | 100.0% | 0.0% |
+| Japanese | 日本語 | [`languages/ja.xliff`](languages/ja.xliff) | 100.0% | 0.9% |
 | Korean | 한국어 | [`languages/ko.xliff`](languages/ko.xliff) | 99.9% | 0.0% |
-| Polish | Polski | [`languages/pl.xliff`](languages/pl.xliff) | 0.1% | 0.0% |
+| Polish | Polski | [`languages/pl.xliff`](languages/pl.xliff) | 1.2% | 0.0% |
 | Portuguese, Brazil | Português (Brasil) | [`languages/pt-BR.xliff`](languages/pt-BR.xliff) | 100.0% | 0.0% |
 | Romanian | Română | [`languages/ro.xliff`](languages/ro.xliff) | 100.0% | 0.0% |
 | Spanish | Español | [`languages/es.xliff`](languages/es.xliff) | 100.0% | 0.0% |
