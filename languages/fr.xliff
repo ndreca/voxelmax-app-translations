@@ -12300,10 +12300,6 @@ Créez une animation et définissez des poses au fil du temps.</target>
         <target state="needs-review-translation">La scène ne peut pas être chargée pour le moment. Réessayez dans une minute.</target>
         <note>Shown when the website is too busy to send a scene.</note>
       </trans-unit>
-      <trans-unit id="The scene stands like this when nothing plays" xml:space="preserve">
-        <source>The scene stands like this when nothing plays</source>
-        <target state="needs-review-translation">La scène garde cette pose quand aucune animation n’est lue</target>
-      </trans-unit>
       <trans-unit id="The VoxEdit animation doesn’t match its rig." xml:space="preserve">
         <source>The VoxEdit animation doesn’t match its rig.</source>
         <target state="translated">L’animation VoxEdit ne correspond pas à son squelette.</target>
@@ -14526,8 +14522,8 @@ Enregistrez-les sous forme de copie dans %2$@, supprimez-les ou continuez la mod
         <target state="translated">Aller à l’image de l’animation</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.MainPose" xml:space="preserve">
-        <source>Set as Main Pose</source>
-        <target state="needs-review-translation">Utiliser comme pose principale</target>
+        <source>Main Pose</source>
+        <target state="needs-review-translation">Pose principale</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.AddMarker" xml:space="preserve">
         <source>Add Timeline Marker</source>
