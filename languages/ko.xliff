@@ -10847,9 +10847,10 @@ Create an animation, then set poses over time.</source>
         <source>Quality</source>
         <target state="translated">품질</target>
       </trans-unit>
-      <trans-unit id="Quality - Slow, 3x Expensive" xml:space="preserve">
-        <source>Quality - Slow, 3x Expensive</source>
-        <target state="translated">품질 - 느림, 비용 3배</target>
+      <trans-unit id="Quality - Slow, More Expensive" xml:space="preserve">
+        <source>Quality - Slow, More Expensive</source>
+        <target state="needs-review-translation">품질 - 느림, 비용 더 높음</target>
+        <note>Shortcuts, choice of the Foundry model: the higher-quality model. It takes longer and costs more than Turbo.</note>
       </trans-unit>
       <trans-unit id="Qubicle matrix %@ could not allocate validated voxel storage." xml:space="preserve">
         <source>Qubicle matrix %@ could not allocate validated voxel storage.</source>
@@ -11175,6 +11176,16 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="Required runtime2 package: " xml:space="preserve">
         <source>Required runtime2 package: </source>
         <target state="translated">필수 runtime2 패키지: </target>
+      </trans-unit>
+      <trans-unit id="Replicate didn’t start on this picture. Retry sends it again." xml:space="preserve">
+        <source>Replicate didn’t start on this picture. Retry sends it again.</source>
+        <target state="needs-review-translation">Replicate가 이 이미지 처리를 시작하지 않았습니다. 재시도하면 다시 전송합니다.</target>
+        <note>Foundry: why a picture has no model. Something went wrong while it was being sent, and nothing was charged. Retry is the menu command on the same tile.</note>
+      </trans-unit>
+      <trans-unit id="Replicate no longer has this model. Retry makes a new one and costs again." xml:space="preserve">
+        <source>Replicate no longer has this model. Retry makes a new one and costs again.</source>
+        <target state="needs-review-translation">Replicate에 이 모델이 더 이상 없습니다. 재시도하면 새 모델이 생성되고 비용이 다시 발생합니다.</target>
+        <note>Foundry: why a finished model can’t be downloaded any more. Retry is the menu command on the same tile.</note>
       </trans-unit>
       <trans-unit id="Reset" xml:space="preserve">
         <source>Reset</source>
@@ -21331,22 +21342,6 @@ These files could not be recovered: %@</source>
       <trans-unit id="FOUNDY_MODEL.tooltip" xml:space="preserve">
         <source>Model used for AI 3D generation</source>
         <target state="translated">AI 3D 생성에 사용할 모델</target>
-      </trans-unit>
-      <trans-unit id="FOUNDY_MODEL_TURBO" xml:space="preserve">
-        <source>ndreca/hunyuan3d-2 (Turbo)</source>
-        <target state="translated">ndreca/hunyuan3d-2 (터보)</target>
-      </trans-unit>
-      <trans-unit id="FOUNDY_MODEL_QUALITY" xml:space="preserve">
-        <source>tencent/hunyuan-3d-3.1 (Quality)</source>
-        <target state="translated">tencent/hunyuan-3d-3.1 (품질)</target>
-      </trans-unit>
-      <trans-unit id="FOUNDRY_MODEL_LINK_TURBO" xml:space="preserve">
-        <source>replicate.com/ndreca/hunyuan3d-2</source>
-        <target state="translated">replicate.com/ndreca/hunyuan3d-2</target>
-      </trans-unit>
-      <trans-unit id="FOUNDRY_MODEL_LINK_QUALITY" xml:space="preserve">
-        <source>replicate.com/tencent/hunyuan-3d-3.1</source>
-        <target state="translated">replicate.com/tencent/hunyuan-3d-3.1</target>
       </trans-unit>
       <trans-unit id="FOUNDY_ENABLE_PBR" xml:space="preserve">
         <source>PBR</source>
