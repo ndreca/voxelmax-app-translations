@@ -11251,9 +11251,10 @@ Create an animation, then set poses over time.</source>
         <source>Quality</source>
         <target state="new" />
       </trans-unit>
-      <trans-unit id="Quality - Slow, 3x Expensive" xml:space="preserve">
-        <source>Quality - Slow, 3x Expensive</source>
+      <trans-unit id="Quality - Slow, More Expensive" xml:space="preserve">
+        <source>Quality - Slow, More Expensive</source>
         <target state="new" />
+        <note>Shortcuts, choice of the Foundry model: the higher-quality model. It takes longer and costs more than Turbo.</note>
       </trans-unit>
       <trans-unit id="Qubicle matrix %@ could not allocate validated voxel storage." xml:space="preserve">
         <source>Qubicle matrix %@ could not allocate validated voxel storage.</source>
@@ -11579,6 +11580,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="Required runtime2 package: " xml:space="preserve">
         <source>Required runtime2 package: </source>
         <target state="new" />
+      </trans-unit>
+      <trans-unit id="Replicate no longer has this model. Retry makes a new one and costs again." xml:space="preserve">
+        <source>Replicate no longer has this model. Retry makes a new one and costs again.</source>
+        <target state="new" />
+        <note>Foundry: why a finished model can’t be downloaded any more. Retry is the menu command on the same tile.</note>
       </trans-unit>
       <trans-unit id="Reset" xml:space="preserve">
         <source>Reset</source>
