@@ -1054,10 +1054,6 @@
         <source>Animation %@</source>
         <target state="translated">Animația %@</target>
       </trans-unit>
-      <trans-unit id="Animation %@ could not be exported without losing motion" xml:space="preserve">
-        <source>Animation %@ could not be exported without losing motion</source>
-        <target state="translated">Animația %@ nu a putut fi exportată fără pierderea mișcării</target>
-      </trans-unit>
       <trans-unit id="Animation %@ has no valid UUID." xml:space="preserve">
         <source>Animation %@ has no valid UUID.</source>
         <target state="translated">Animația %@ nu are un UUID valid.</target>
@@ -1217,10 +1213,6 @@
       <trans-unit id="Animation track %@ keyframe %@ uses %@ for %@, expected %@." xml:space="preserve">
         <source>Animation track %@ keyframe %@ uses %@ for %@, expected %@.</source>
         <target state="translated">Pista de animație %@, cadrul cheie %@: folosește %@ pentru %@; se aștepta %@.</target>
-      </trans-unit>
-      <trans-unit id="Animation track %@ needs %@ timing samples, exceeding the export limit of %@." xml:space="preserve">
-        <source>Animation track %@ needs %@ timing samples, exceeding the export limit of %@.</source>
-        <target state="translated">Pista de animație %@ necesită eșantioane de temporizare: %@, peste limita de export (%@).</target>
       </trans-unit>
       <trans-unit id="Animations" xml:space="preserve">
         <source>Animations</source>
@@ -10310,6 +10302,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>Not selected</source>
         <target state="translated">Neselectat</target>
       </trans-unit>
+      <trans-unit id="Nothing Would Be Left" xml:space="preserve">
+        <source>Nothing Would Be Left</source>
+        <target state="needs-review-translation">Nu ar rămâne nimic</target>
+        <note>Title of the alert after Intersect, Subtract, Difference, Union or Voxelize, when the result would have no voxels</note>
+      </trans-unit>
       <trans-unit id="Nudge Selection" xml:space="preserve">
         <source>Nudge Selection</source>
         <target state="translated">Deplasați selecția</target>
@@ -12414,6 +12411,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <target state="needs-review-translation">Modelul animat importat s-a modificat de când a fost făcut acest pas.</target>
         <note>Error message shown when Undo or Redo is refused</note>
       </trans-unit>
+      <trans-unit id="The objects don’t overlap. Nothing was changed." xml:space="preserve">
+        <source>The objects don’t overlap. Nothing was changed.</source>
+        <target state="needs-review-translation">Obiectele nu se suprapun. Nu s-a modificat nimic.</target>
+        <note>Alert after Intersect of objects that share no voxel</note>
+      </trans-unit>
       <trans-unit id="The parts of an imported animated model can’t be moved out of it." xml:space="preserve">
         <source>The parts of an imported animated model can’t be moved out of it.</source>
         <target state="needs-review-translation">Părțile unui model animat importat nu pot fi mutate în afara lui.</target>
@@ -12514,10 +12516,6 @@ Creați o animație, apoi setați posturi în timp.</target>
       <trans-unit id="The compiled glTF graph changed while encoding its standard payload" xml:space="preserve">
         <source>The compiled glTF graph changed while encoding its standard payload</source>
         <target state="translated">Graful glTF compilat s-a modificat în timpul codificării conținutului standard</target>
-      </trans-unit>
-      <trans-unit id="The composed scene animation could not be exported" xml:space="preserve">
-        <source>The composed scene animation could not be exported</source>
-        <target state="translated">Animația compusă a scenei nu a putut fi exportată</target>
       </trans-unit>
       <trans-unit id="The current document has unsaved changes that could not be saved. It was kept open." xml:space="preserve">
         <source>The current document has unsaved changes that could not be saved. It was kept open.</source>
@@ -12643,6 +12641,11 @@ Creați o animație, apoi setați posturi în timp.</target>
       <trans-unit id="The requested raytracing renderer is unavailable." xml:space="preserve">
         <source>The requested raytracing renderer is unavailable.</source>
         <target state="translated">Motorul de randare Raytracing solicitat nu este disponibil.</target>
+      </trans-unit>
+      <trans-unit id="The result would have no voxels. Nothing was changed." xml:space="preserve">
+        <source>The result would have no voxels. Nothing was changed.</source>
+        <target state="needs-review-translation">Rezultatul nu ar avea niciun voxel. Nu s-a modificat nimic.</target>
+        <note>Alert after Subtract, Difference, Union, Voxelize or Intersect, when the result would have no voxels</note>
       </trans-unit>
       <trans-unit id="The scene animation produced an invalid pose." xml:space="preserve">
         <source>The scene animation produced an invalid pose.</source>
@@ -13396,6 +13399,10 @@ Creați o animație, apoi setați posturi în timp.</target>
         <target state="needs-review-translation">Voxel Max nu mai poate citi „%@”. Deschideți din nou dosarul care îl conține pentru a restabili accesul, apoi încercați din nou.</target>
         <note>Message shown when a scene can’t be moved, exported or shared because Voxel Max lost access to it.</note>
       </trans-unit>
+      <trans-unit id="Voxel Max can’t fit this much movement into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement." xml:space="preserve">
+        <source>Voxel Max can’t fit this much movement into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement.</source>
+        <target state="needs-review-translation">Voxel Max nu poate include atât de multă mișcare într-un fișier glTF. Partajați în format USDZ sau DAE ori eliminați o parte din mișcare.</target>
+      </trans-unit>
       <trans-unit id="Voxel Max can’t open this type of file." xml:space="preserve">
         <source>Voxel Max can’t open this type of file.</source>
         <target state="translated">Voxel Max nu poate deschide acest tip de fișier.</target>
@@ -13697,10 +13704,6 @@ detalii fără a-l întoarce sau „Întoarceți obiectul oricum”.</target>
         <source>glTF animation duration is not representable</source>
         <target state="translated">Durata animației glTF nu poate fi reprezentată</target>
       </trans-unit>
-      <trans-unit id="glTF animation exceeds its sampling budget" xml:space="preserve">
-        <source>glTF animation exceeds its sampling budget</source>
-        <target state="translated">Animația glTF depășește bugetul de eșantionare</target>
-      </trans-unit>
       <trans-unit id="glTF animation produced a non-finite transform" xml:space="preserve">
         <source>glTF animation produced a non-finite transform</source>
         <target state="translated">Animația glTF a produs o transformare nefinită</target>
@@ -13832,10 +13835,6 @@ detalii fără a-l întoarce sau „Întoarceți obiectul oricum”.</target>
       <trans-unit id="glTF world-geometry refinement could not meet its declared tolerance" xml:space="preserve">
         <source>glTF world-geometry refinement could not meet its declared tolerance</source>
         <target state="translated">Rafinarea geometriei glTF în spațiul lumii nu a putut atinge toleranța declarată</target>
-      </trans-unit>
-      <trans-unit id="glTF world-geometry verification exceeds its sample budget" xml:space="preserve">
-        <source>glTF world-geometry verification exceeds its sample budget</source>
-        <target state="translated">Verificarea geometriei glTF în spațiul lumii depășește bugetul de eșantioane</target>
       </trans-unit>
       <trans-unit id="hinge" xml:space="preserve">
         <source>hinge</source>
