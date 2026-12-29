@@ -1125,10 +1125,6 @@
         <source>Animation %@</source>
         <target state="new" />
       </trans-unit>
-      <trans-unit id="Animation %@ could not be exported without losing motion" xml:space="preserve">
-        <source>Animation %@ could not be exported without losing motion</source>
-        <target state="new" />
-      </trans-unit>
       <trans-unit id="Animation %@ has no valid UUID." xml:space="preserve">
         <source>Animation %@ has no valid UUID.</source>
         <target state="new" />
@@ -1287,10 +1283,6 @@
       </trans-unit>
       <trans-unit id="Animation track %@ keyframe %@ uses %@ for %@, expected %@." xml:space="preserve">
         <source>Animation track %@ keyframe %@ uses %@ for %@, expected %@.</source>
-        <target state="new" />
-      </trans-unit>
-      <trans-unit id="Animation track %@ needs %@ timing samples, exceeding the export limit of %@." xml:space="preserve">
-        <source>Animation track %@ needs %@ timing samples, exceeding the export limit of %@.</source>
         <target state="new" />
       </trans-unit>
       <trans-unit id="Animations" xml:space="preserve">
@@ -8478,6 +8470,10 @@ Select it in the scene or the Asset Manager.</source>
         <target state="needs-review-translation">Wszystkie frazy w tym pakiecie przeszły kontrolę.</target>
         <note>Translation preview issues list: no problems</note>
       </trans-unit>
+      <trans-unit id="Everything is hidden at this moment" xml:space="preserve">
+        <source>Everything is hidden at this moment</source>
+        <target state="new" />
+      </trans-unit>
       <trans-unit id="Execute ${command}" xml:space="preserve">
         <source>Execute ${command}</source>
         <target state="new" />
@@ -9720,6 +9716,10 @@ final model may have missing areas.</source>
         <source>Loops selected frames %@ through %@, playing all transform channels. Activate to enter an exact frame.</source>
         <target state="new" />
       </trans-unit>
+      <trans-unit id="Main Pose" xml:space="preserve">
+        <source>Main Pose</source>
+        <target state="new" />
+      </trans-unit>
       <trans-unit id="MEM. USED: %@" xml:space="preserve">
         <source>MEM. USED: %@</source>
         <target state="new" />
@@ -10393,6 +10393,10 @@ Create an animation, then set poses over time.</source>
         <source>Normal (1×)</source>
         <target state="new" />
       </trans-unit>
+      <trans-unit id="Not available with Inverse Kinematics or scripts" xml:space="preserve">
+        <source>Not available with Inverse Kinematics or scripts</source>
+        <target state="new" />
+      </trans-unit>
       <trans-unit id="Not Detected" xml:space="preserve">
         <source>Not Detected</source>
         <target state="new" />
@@ -10421,6 +10425,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="Not selected" xml:space="preserve">
         <source>Not selected</source>
         <target state="new" />
+      </trans-unit>
+      <trans-unit id="Nothing Would Be Left" xml:space="preserve">
+        <source>Nothing Would Be Left</source>
+        <target state="new" />
+        <note>Title of the alert after Intersect, Subtract, Difference, Union or Voxelize, when the result would have no voxels</note>
       </trans-unit>
       <trans-unit id="Nudge Selection" xml:space="preserve">
         <source>Nudge Selection</source>
@@ -12542,6 +12551,11 @@ Create an animation, then set poses over time.</source>
         <target state="new" />
         <note>Error message shown when Undo or Redo is refused</note>
       </trans-unit>
+      <trans-unit id="The objects don’t overlap. Nothing was changed." xml:space="preserve">
+        <source>The objects don’t overlap. Nothing was changed.</source>
+        <target state="new" />
+        <note>Alert after Intersect of objects that share no voxel</note>
+      </trans-unit>
       <trans-unit id="The parts of an imported animated model can’t be moved out of it." xml:space="preserve">
         <source>The parts of an imported animated model can’t be moved out of it.</source>
         <target state="new" />
@@ -12641,10 +12655,6 @@ Create an animation, then set poses over time.</source>
       </trans-unit>
       <trans-unit id="The compiled glTF graph changed while encoding its standard payload" xml:space="preserve">
         <source>The compiled glTF graph changed while encoding its standard payload</source>
-        <target state="new" />
-      </trans-unit>
-      <trans-unit id="The composed scene animation could not be exported" xml:space="preserve">
-        <source>The composed scene animation could not be exported</source>
         <target state="new" />
       </trans-unit>
       <trans-unit id="The current document has unsaved changes that could not be saved. It was kept open." xml:space="preserve">
@@ -12770,6 +12780,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="The requested raytracing renderer is unavailable." xml:space="preserve">
         <source>The requested raytracing renderer is unavailable.</source>
         <target state="new" />
+      </trans-unit>
+      <trans-unit id="The result would have no voxels. Nothing was changed." xml:space="preserve">
+        <source>The result would have no voxels. Nothing was changed.</source>
+        <target state="new" />
+        <note>Alert after Subtract, Difference, Union, Voxelize or Intersect, when the result would have no voxels</note>
       </trans-unit>
       <trans-unit id="The scene animation produced an invalid pose." xml:space="preserve">
         <source>The scene animation produced an invalid pose.</source>
@@ -13251,6 +13266,11 @@ Create an animation, then set poses over time.</source>
         <target state="new" />
         <note>Error message when a scene cannot be duplicated.</note>
       </trans-unit>
+      <trans-unit id="Unable to Flip" xml:space="preserve">
+        <source>Unable to Flip</source>
+        <target state="new" />
+        <note>Title of the alert after Flip Group, when a part of the group can't be flipped</note>
+      </trans-unit>
       <trans-unit id="Unable to Move Scene" xml:space="preserve">
         <source>Unable to Move Scene</source>
         <target state="new" />
@@ -13517,6 +13537,10 @@ Create an animation, then set poses over time.</source>
         <source>Voxel Max can no longer read “%@”. Open the folder that holds it again to restore access, then try again.</source>
         <target state="translated">Voxel Max nie może już odczytać „%@”. Ponownie otwórz folder, w którym się znajduje, aby przywrócić dostęp, a następnie spróbuj jeszcze raz.</target>
         <note>Message shown when a scene can’t be moved, exported or shared because Voxel Max lost access to it.</note>
+      </trans-unit>
+      <trans-unit id="Voxel Max can’t fit this much movement into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement." xml:space="preserve">
+        <source>Voxel Max can’t fit this much movement into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement.</source>
+        <target state="new" />
       </trans-unit>
       <trans-unit id="Voxel Max can’t open this type of file." xml:space="preserve">
         <source>Voxel Max can’t open this type of file.</source>
@@ -13818,10 +13842,6 @@ detail without flipping, or Flip Object Anyway.</source>
         <source>glTF animation duration is not representable</source>
         <target state="new" />
       </trans-unit>
-      <trans-unit id="glTF animation exceeds its sampling budget" xml:space="preserve">
-        <source>glTF animation exceeds its sampling budget</source>
-        <target state="new" />
-      </trans-unit>
       <trans-unit id="glTF animation produced a non-finite transform" xml:space="preserve">
         <source>glTF animation produced a non-finite transform</source>
         <target state="new" />
@@ -13952,10 +13972,6 @@ detail without flipping, or Flip Object Anyway.</source>
       </trans-unit>
       <trans-unit id="glTF world-geometry refinement could not meet its declared tolerance" xml:space="preserve">
         <source>glTF world-geometry refinement could not meet its declared tolerance</source>
-        <target state="new" />
-      </trans-unit>
-      <trans-unit id="glTF world-geometry verification exceeds its sample budget" xml:space="preserve">
-        <source>glTF world-geometry verification exceeds its sample budget</source>
         <target state="new" />
       </trans-unit>
       <trans-unit id="hinge" xml:space="preserve">
@@ -14115,6 +14131,16 @@ detail without flipping, or Flip Object Anyway.</source>
         <source>z-axis orientation</source>
         <target state="new" />
         <note>Qubicle file header field</note>
+      </trans-unit>
+      <trans-unit id="“%@” has an animation that can’t be mirrored." xml:space="preserve">
+        <source>“%@” has an animation that can’t be mirrored.</source>
+        <target state="new" />
+        <note>Alert after Flip Group: the named part of the group moves in a way that has no mirror image. Nothing was flipped.</note>
+      </trans-unit>
+      <trans-unit id="“%@” is an imported mesh, and only voxels can be flipped." xml:space="preserve">
+        <source>“%@” is an imported mesh, and only voxels can be flipped.</source>
+        <target state="new" />
+        <note>Alert after Flip Group: the named part of the group is a mesh from another file. Nothing was flipped.</note>
       </trans-unit>
       <trans-unit id="“%@” is open. Choose another name, or close it first." xml:space="preserve">
         <source>“%@” is open. Choose another name, or close it first.</source>
@@ -14635,6 +14661,10 @@ Save them as a copy in %2$@, discard them, or keep editing.</source>
         <source>Enter an exact animation frame.</source>
         <target state="new" />
       </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.Animation.MainPose" xml:space="preserve">
+        <source>Make this moment the pose of the still scene and its thumbnail.</source>
+        <target state="new" />
+      </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Animation.AddMarker" xml:space="preserve">
         <source>Add a marker at the animation playhead.</source>
         <target state="new" />
@@ -14769,6 +14799,10 @@ Save them as a copy in %2$@, discard them, or keep editing.</source>
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.GoToFrame" xml:space="preserve">
         <source>Go to Animation Frame</source>
+        <target state="new" />
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.Animation.MainPose" xml:space="preserve">
+        <source>Main Pose</source>
         <target state="new" />
       </trans-unit>
       <trans-unit id="VXSimpleAction.Animation.AddMarker" xml:space="preserve">

@@ -983,10 +983,6 @@
         <source>Animation %@</source>
         <target state="translated">Animación %@</target>
       </trans-unit>
-      <trans-unit id="Animation %@ could not be exported without losing motion" xml:space="preserve">
-        <source>Animation %@ could not be exported without losing motion</source>
-        <target state="translated">No se ha podido exportar la animación %@ sin perder movimiento</target>
-      </trans-unit>
       <trans-unit id="Animation %@ has no valid UUID." xml:space="preserve">
         <source>Animation %@ has no valid UUID.</source>
         <target state="translated">La animación %@ no tiene un UUID válido.</target>
@@ -1146,10 +1142,6 @@
       <trans-unit id="Animation track %@ keyframe %@ uses %@ for %@, expected %@." xml:space="preserve">
         <source>Animation track %@ keyframe %@ uses %@ for %@, expected %@.</source>
         <target state="translated">La pista de animación %1$@, fotograma clave %2$@, usa %3$@ para %4$@; se esperaba %5$@.</target>
-      </trans-unit>
-      <trans-unit id="Animation track %@ needs %@ timing samples, exceeding the export limit of %@." xml:space="preserve">
-        <source>Animation track %@ needs %@ timing samples, exceeding the export limit of %@.</source>
-        <target state="translated">La pista de animación %1$@ necesita %2$@ muestras de temporización, lo que supera el límite de exportación de %3$@.</target>
       </trans-unit>
       <trans-unit id="Animations" xml:space="preserve">
         <source>Animations</source>
@@ -10182,6 +10174,11 @@ Crea una animación y luego define poses a lo largo del tiempo.</target>
         <source>Not selected</source>
         <target state="translated">Sin seleccionar</target>
       </trans-unit>
+      <trans-unit id="Nothing Would Be Left" xml:space="preserve">
+        <source>Nothing Would Be Left</source>
+        <target state="needs-review-translation">No quedaría nada</target>
+        <note>Title of the alert after Intersect, Subtract, Difference, Union or Voxelize, when the result would have no voxels</note>
+      </trans-unit>
       <trans-unit id="Nudge Selection" xml:space="preserve">
         <source>Nudge Selection</source>
         <target state="translated">Desplazar selección</target>
@@ -12270,6 +12267,11 @@ Crea una animación y luego define poses a lo largo del tiempo.</target>
         <target state="needs-review-translation">El modelo animado importado ha cambiado desde que se realizó este paso.</target>
         <note>Error message shown when Undo or Redo is refused</note>
       </trans-unit>
+      <trans-unit id="The objects don’t overlap. Nothing was changed." xml:space="preserve">
+        <source>The objects don’t overlap. Nothing was changed.</source>
+        <target state="needs-review-translation">Los objetos no se superponen. No se ha cambiado nada.</target>
+        <note>Alert after Intersect of objects that share no voxel</note>
+      </trans-unit>
       <trans-unit id="The parts of an imported animated model can’t be moved out of it." xml:space="preserve">
         <source>The parts of an imported animated model can’t be moved out of it.</source>
         <target state="needs-review-translation">Las partes de un modelo animado importado no se pueden sacar de él.</target>
@@ -12370,10 +12372,6 @@ Crea una animación y luego define poses a lo largo del tiempo.</target>
       <trans-unit id="The compiled glTF graph changed while encoding its standard payload" xml:space="preserve">
         <source>The compiled glTF graph changed while encoding its standard payload</source>
         <target state="translated">El grafo glTF compilado ha cambiado mientras se codificaban sus datos estándar</target>
-      </trans-unit>
-      <trans-unit id="The composed scene animation could not be exported" xml:space="preserve">
-        <source>The composed scene animation could not be exported</source>
-        <target state="translated">No se ha podido exportar la animación de escena compuesta</target>
       </trans-unit>
       <trans-unit id="The current document has unsaved changes that could not be saved. It was kept open." xml:space="preserve">
         <source>The current document has unsaved changes that could not be saved. It was kept open.</source>
@@ -12499,6 +12497,11 @@ Crea una animación y luego define poses a lo largo del tiempo.</target>
       <trans-unit id="The requested raytracing renderer is unavailable." xml:space="preserve">
         <source>The requested raytracing renderer is unavailable.</source>
         <target state="translated">El renderizador de trazado de rayos solicitado no está disponible.</target>
+      </trans-unit>
+      <trans-unit id="The result would have no voxels. Nothing was changed." xml:space="preserve">
+        <source>The result would have no voxels. Nothing was changed.</source>
+        <target state="needs-review-translation">El resultado no tendría vóxeles. No se ha cambiado nada.</target>
+        <note>Alert after Subtract, Difference, Union, Voxelize or Intersect, when the result would have no voxels</note>
       </trans-unit>
       <trans-unit id="The scene animation produced an invalid pose." xml:space="preserve">
         <source>The scene animation produced an invalid pose.</source>
@@ -13252,6 +13255,10 @@ Crea una animación y luego define poses a lo largo del tiempo.</target>
         <target state="needs-review-translation">Voxel Max ya no puede leer “%@”. Vuelve a abrir la carpeta que lo contiene para restaurar el acceso y, después, inténtalo de nuevo.</target>
         <note>Message shown when a scene can’t be moved, exported or shared because Voxel Max lost access to it.</note>
       </trans-unit>
+      <trans-unit id="Voxel Max can’t fit this much movement into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement." xml:space="preserve">
+        <source>Voxel Max can’t fit this much movement into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement.</source>
+        <target state="needs-review-translation">Voxel Max no puede incluir tanto movimiento en un archivo glTF. Comparte en formato USDZ o DAE, o elimina parte del movimiento.</target>
+      </trans-unit>
       <trans-unit id="Voxel Max can’t open this type of file." xml:space="preserve">
         <source>Voxel Max can’t open this type of file.</source>
         <target state="translated">Voxel Max no puede abrir este tipo de archivo.</target>
@@ -13553,10 +13560,6 @@ detalles sin voltearlo o elige “Voltear el objeto de todos modos”.</target>
         <source>glTF animation duration is not representable</source>
         <target state="translated">La duración de la animación glTF no es representable</target>
       </trans-unit>
-      <trans-unit id="glTF animation exceeds its sampling budget" xml:space="preserve">
-        <source>glTF animation exceeds its sampling budget</source>
-        <target state="translated">La animación glTF supera su límite de muestreo</target>
-      </trans-unit>
       <trans-unit id="glTF animation produced a non-finite transform" xml:space="preserve">
         <source>glTF animation produced a non-finite transform</source>
         <target state="translated">La animación glTF ha producido una transformación no finita</target>
@@ -13688,10 +13691,6 @@ detalles sin voltearlo o elige “Voltear el objeto de todos modos”.</target>
       <trans-unit id="glTF world-geometry refinement could not meet its declared tolerance" xml:space="preserve">
         <source>glTF world-geometry refinement could not meet its declared tolerance</source>
         <target state="translated">El refinamiento de la geometría de mundo glTF no ha podido cumplir su tolerancia declarada</target>
-      </trans-unit>
-      <trans-unit id="glTF world-geometry verification exceeds its sample budget" xml:space="preserve">
-        <source>glTF world-geometry verification exceeds its sample budget</source>
-        <target state="translated">La verificación de la geometría de mundo glTF supera su límite de muestras</target>
       </trans-unit>
       <trans-unit id="hinge" xml:space="preserve">
         <source>hinge</source>

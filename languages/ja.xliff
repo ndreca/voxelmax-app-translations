@@ -912,10 +912,6 @@
         <source>Animation %@</source>
         <target state="translated">アニメーション%@</target>
       </trans-unit>
-      <trans-unit id="Animation %@ could not be exported without losing motion" xml:space="preserve">
-        <source>Animation %@ could not be exported without losing motion</source>
-        <target state="translated">アニメーション%@の動きを保持したまま書き出せません</target>
-      </trans-unit>
       <trans-unit id="Animation %@ has no valid UUID." xml:space="preserve">
         <source>Animation %@ has no valid UUID.</source>
         <target state="translated">アニメーション「%@」に有効なUUIDがありません。</target>
@@ -1075,10 +1071,6 @@
       <trans-unit id="Animation track %@ keyframe %@ uses %@ for %@, expected %@." xml:space="preserve">
         <source>Animation track %@ keyframe %@ uses %@ for %@, expected %@.</source>
         <target state="translated">アニメーショントラック%1$@のキーフレーム%2$@は、%4$@に%3$@を使用しています（必要なのは%5$@）。</target>
-      </trans-unit>
-      <trans-unit id="Animation track %@ needs %@ timing samples, exceeding the export limit of %@." xml:space="preserve">
-        <source>Animation track %@ needs %@ timing samples, exceeding the export limit of %@.</source>
-        <target state="translated">アニメーショントラック%1$@には%2$@個のタイミングサンプルが必要で、書き出しの上限（%3$@）を超えています。</target>
       </trans-unit>
       <trans-unit id="Animations" xml:space="preserve">
         <source>Animations</source>
@@ -10054,6 +10046,11 @@ Create an animation, then set poses over time.</source>
         <source>Not selected</source>
         <target state="translated">未選択</target>
       </trans-unit>
+      <trans-unit id="Nothing Would Be Left" xml:space="preserve">
+        <source>Nothing Would Be Left</source>
+        <target state="needs-review-translation">何も残りません</target>
+        <note>Title of the alert after Intersect, Subtract, Difference, Union or Voxelize, when the result would have no voxels</note>
+      </trans-unit>
       <trans-unit id="Nudge Selection" xml:space="preserve">
         <source>Nudge Selection</source>
         <target state="translated">選択範囲をずらす</target>
@@ -12126,6 +12123,11 @@ Create an animation, then set poses over time.</source>
         <target state="needs-review-translation">読み込んだアニメーション付きモデルは、このステップの作成後に変更されています。</target>
         <note>Error message shown when Undo or Redo is refused</note>
       </trans-unit>
+      <trans-unit id="The objects don’t overlap. Nothing was changed." xml:space="preserve">
+        <source>The objects don’t overlap. Nothing was changed.</source>
+        <target state="needs-review-translation">オブジェクトが重なっていません。何も変更されていません。</target>
+        <note>Alert after Intersect of objects that share no voxel</note>
+      </trans-unit>
       <trans-unit id="The parts of an imported animated model can’t be moved out of it." xml:space="preserve">
         <source>The parts of an imported animated model can’t be moved out of it.</source>
         <target state="needs-review-translation">読み込んだアニメーション付きモデルのパーツは、モデルの外へ移動できません。</target>
@@ -12226,10 +12228,6 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="The compiled glTF graph changed while encoding its standard payload" xml:space="preserve">
         <source>The compiled glTF graph changed while encoding its standard payload</source>
         <target state="translated">標準データのエンコード中にコンパイル済みglTFグラフが変更されました</target>
-      </trans-unit>
-      <trans-unit id="The composed scene animation could not be exported" xml:space="preserve">
-        <source>The composed scene animation could not be exported</source>
-        <target state="translated">構成したシーンアニメーションを書き出せませんでした</target>
       </trans-unit>
       <trans-unit id="The current document has unsaved changes that could not be saved. It was kept open." xml:space="preserve">
         <source>The current document has unsaved changes that could not be saved. It was kept open.</source>
@@ -12355,6 +12353,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="The requested raytracing renderer is unavailable." xml:space="preserve">
         <source>The requested raytracing renderer is unavailable.</source>
         <target state="translated">要求されたレイトレーシングレンダラを利用できません。</target>
+      </trans-unit>
+      <trans-unit id="The result would have no voxels. Nothing was changed." xml:space="preserve">
+        <source>The result would have no voxels. Nothing was changed.</source>
+        <target state="needs-review-translation">結果にボクセルが残りません。何も変更されていません。</target>
+        <note>Alert after Subtract, Difference, Union, Voxelize or Intersect, when the result would have no voxels</note>
       </trans-unit>
       <trans-unit id="The scene animation produced an invalid pose." xml:space="preserve">
         <source>The scene animation produced an invalid pose.</source>
@@ -13108,6 +13111,10 @@ Create an animation, then set poses over time.</source>
         <target state="needs-review-translation">Voxel Maxは「%@」を読み込めなくなりました。アクセスを復元するには、このファイルを含むフォルダをもう一度開いてから、やり直してください。</target>
         <note>Message shown when a scene can’t be moved, exported or shared because Voxel Max lost access to it.</note>
       </trans-unit>
+      <trans-unit id="Voxel Max can’t fit this much movement into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement." xml:space="preserve">
+        <source>Voxel Max can’t fit this much movement into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement.</source>
+        <target state="needs-review-translation">動きが多すぎるため、Voxel MaxではglTFファイルに収められません。代わりにUSDZまたはDAEで共有するか、動きを減らしてください。</target>
+      </trans-unit>
       <trans-unit id="Voxel Max can’t open this type of file." xml:space="preserve">
         <source>Voxel Max can’t open this type of file.</source>
         <target state="translated">Voxel Maxではこの種類のファイルを開けません。</target>
@@ -13409,10 +13416,6 @@ detail without flipping, or Flip Object Anyway.</source>
         <source>glTF animation duration is not representable</source>
         <target state="translated">glTFアニメーションの継続時間を表現できません</target>
       </trans-unit>
-      <trans-unit id="glTF animation exceeds its sampling budget" xml:space="preserve">
-        <source>glTF animation exceeds its sampling budget</source>
-        <target state="translated">glTFアニメーションがサンプリングの上限を超えています</target>
-      </trans-unit>
       <trans-unit id="glTF animation produced a non-finite transform" xml:space="preserve">
         <source>glTF animation produced a non-finite transform</source>
         <target state="translated">glTFアニメーションで有限でないトランスフォームが生成されました</target>
@@ -13544,10 +13547,6 @@ detail without flipping, or Flip Object Anyway.</source>
       <trans-unit id="glTF world-geometry refinement could not meet its declared tolerance" xml:space="preserve">
         <source>glTF world-geometry refinement could not meet its declared tolerance</source>
         <target state="translated">glTFのワールドジオメトリを指定された誤差範囲に調整できませんでした</target>
-      </trans-unit>
-      <trans-unit id="glTF world-geometry verification exceeds its sample budget" xml:space="preserve">
-        <source>glTF world-geometry verification exceeds its sample budget</source>
-        <target state="translated">glTFのワールドジオメトリの検証がサンプル数の上限を超えています</target>
       </trans-unit>
       <trans-unit id="hinge" xml:space="preserve">
         <source>hinge</source>
