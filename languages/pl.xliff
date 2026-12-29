@@ -11581,6 +11581,11 @@ Create an animation, then set poses over time.</source>
         <source>Required runtime2 package: </source>
         <target state="new" />
       </trans-unit>
+      <trans-unit id="Replicate didn’t start on this picture. Retry sends it again." xml:space="preserve">
+        <source>Replicate didn’t start on this picture. Retry sends it again.</source>
+        <target state="new" />
+        <note>Foundry: why a picture has no model. Something went wrong while it was being sent, and nothing was charged. Retry is the menu command on the same tile.</note>
+      </trans-unit>
       <trans-unit id="Replicate no longer has this model. Retry makes a new one and costs again." xml:space="preserve">
         <source>Replicate no longer has this model. Retry makes a new one and costs again.</source>
         <target state="new" />

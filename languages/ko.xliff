@@ -11177,6 +11177,11 @@ Create an animation, then set poses over time.</source>
         <source>Required runtime2 package: </source>
         <target state="translated">필수 runtime2 패키지: </target>
       </trans-unit>
+      <trans-unit id="Replicate didn’t start on this picture. Retry sends it again." xml:space="preserve">
+        <source>Replicate didn’t start on this picture. Retry sends it again.</source>
+        <target state="needs-review-translation">Replicate가 이 이미지 처리를 시작하지 않았습니다. 재시도하면 다시 전송합니다.</target>
+        <note>Foundry: why a picture has no model. Something went wrong while it was being sent, and nothing was charged. Retry is the menu command on the same tile.</note>
+      </trans-unit>
       <trans-unit id="Replicate no longer has this model. Retry makes a new one and costs again." xml:space="preserve">
         <source>Replicate no longer has this model. Retry makes a new one and costs again.</source>
         <target state="needs-review-translation">Replicate에 이 모델이 더 이상 없습니다. 재시도하면 새 모델이 생성되고 비용이 다시 발생합니다.</target>

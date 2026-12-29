@@ -11313,6 +11313,11 @@ Crea una animación y luego define poses a lo largo del tiempo.</target>
         <source>Required runtime2 package: </source>
         <target state="translated">Paquete runtime2 obligatorio: </target>
       </trans-unit>
+      <trans-unit id="Replicate didn’t start on this picture. Retry sends it again." xml:space="preserve">
+        <source>Replicate didn’t start on this picture. Retry sends it again.</source>
+        <target state="needs-review-translation">Replicate no ha empezado con esta imagen. Al reintentarlo se envía de nuevo.</target>
+        <note>Foundry: why a picture has no model. Something went wrong while it was being sent, and nothing was charged. Retry is the menu command on the same tile.</note>
+      </trans-unit>
       <trans-unit id="Replicate no longer has this model. Retry makes a new one and costs again." xml:space="preserve">
         <source>Replicate no longer has this model. Retry makes a new one and costs again.</source>
         <target state="needs-review-translation">Replicate ya no tiene este modelo. Al reintentarlo se crea uno nuevo y se vuelve a cobrar.</target>

@@ -4108,6 +4108,7 @@
   "Render Style": "Render Style",
   "Repeat": "Repeat",
   "Replay palette publication lost its active geometry owner": "Replay palette publication lost its active geometry owner",
+  "Replicate didn’t start on this picture. Retry sends it again.": "Replicate didn’t start on this picture. Retry sends it again.",
   "Replicate no longer has this model. Retry makes a new one and costs again.": "Replicate no longer has this model. Retry makes a new one and costs again.",
   "Requested animation clip is missing: %@.": "Requested animation clip is missing: %@.",
   "Required Source runtime attachment: ": "Required Source runtime attachment: ",
