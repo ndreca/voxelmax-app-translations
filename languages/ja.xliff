@@ -21343,22 +21343,6 @@ These files could not be recovered: %@</source>
         <source>Model used for AI 3D generation</source>
         <target state="translated">AIによる3D生成に使用するモデル</target>
       </trans-unit>
-      <trans-unit id="FOUNDY_MODEL_TURBO" xml:space="preserve">
-        <source>ndreca/hunyuan3d-2 (Turbo)</source>
-        <target state="translated">ndreca/hunyuan3d-2（高速）</target>
-      </trans-unit>
-      <trans-unit id="FOUNDY_MODEL_QUALITY" xml:space="preserve">
-        <source>tencent/hunyuan-3d-3.1 (Quality)</source>
-        <target state="translated">tencent/hunyuan-3d-3.1（高品質）</target>
-      </trans-unit>
-      <trans-unit id="FOUNDRY_MODEL_LINK_TURBO" xml:space="preserve">
-        <source>replicate.com/ndreca/hunyuan3d-2</source>
-        <target state="translated">replicate.com/ndreca/hunyuan3d-2</target>
-      </trans-unit>
-      <trans-unit id="FOUNDRY_MODEL_LINK_QUALITY" xml:space="preserve">
-        <source>replicate.com/tencent/hunyuan-3d-3.1</source>
-        <target state="translated">replicate.com/tencent/hunyuan-3d-3.1</target>
-      </trans-unit>
       <trans-unit id="FOUNDY_ENABLE_PBR" xml:space="preserve">
         <source>PBR</source>
         <target state="translated">PBR</target>
