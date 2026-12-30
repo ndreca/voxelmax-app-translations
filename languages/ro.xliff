@@ -11665,17 +11665,17 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>SKIP</source>
         <target state="translated">OMITEȚI</target>
       </trans-unit>
-      <trans-unit id="Some earlier steps of this object are missing or damaged and can’t be undone. The object itself is complete." xml:space="preserve">
-        <source>Some earlier steps of this object are missing or damaged and can’t be undone. The object itself is complete.</source>
-        <target state="needs-review-translation">Unii pași anteriori ai acestui obiect lipsesc sau sunt deteriorați și nu pot fi infirmați. Obiectul în sine este complet.</target>
-      </trans-unit>
-      <trans-unit id="Some earlier steps of this scene are missing or damaged and can’t be undone. The scene itself is complete." xml:space="preserve">
-        <source>Some earlier steps of this scene are missing or damaged and can’t be undone. The scene itself is complete.</source>
-        <target state="needs-review-translation">Unii pași anteriori ai acestei scene lipsesc sau sunt deteriorați și nu pot fi infirmați. Scena în sine este completă.</target>
-      </trans-unit>
       <trans-unit id="Some of the saved steps are missing or damaged. Nothing was changed." xml:space="preserve">
         <source>Some of the saved steps are missing or damaged. Nothing was changed.</source>
         <target state="needs-review-translation">Unii pași salvați lipsesc sau sunt deteriorați. Nu s-a modificat nimic.</target>
+      </trans-unit>
+      <trans-unit id="Some steps of this object are missing or damaged and can’t be undone or redone. The object itself is complete." xml:space="preserve">
+        <source>Some steps of this object are missing or damaged and can’t be undone or redone. The object itself is complete.</source>
+        <target state="needs-review-translation">Unii pași ai acestui obiect lipsesc sau sunt deteriorați și nu pot fi infirmați sau refăcuți. Obiectul în sine este complet.</target>
+      </trans-unit>
+      <trans-unit id="Some steps of this scene are missing or damaged and can’t be undone or redone. The scene itself is complete." xml:space="preserve">
+        <source>Some steps of this scene are missing or damaged and can’t be undone or redone. The scene itself is complete.</source>
+        <target state="needs-review-translation">Unii pași ai acestei scene lipsesc sau sunt deteriorați și nu pot fi infirmați sau refăcuți. Scena în sine este completă.</target>
       </trans-unit>
       <trans-unit id="SPP" xml:space="preserve">
         <source>SPP</source>
