@@ -11529,6 +11529,14 @@ Crea un’animazione, quindi imposta le pose nel tempo.</target>
         <source>SKIP</source>
         <target state="translated">SALTA</target>
       </trans-unit>
+      <trans-unit id="Some earlier steps of this object are missing or damaged and can’t be undone. The object itself is complete." xml:space="preserve">
+        <source>Some earlier steps of this object are missing or damaged and can’t be undone. The object itself is complete.</source>
+        <target state="needs-review-translation">Alcuni passaggi precedenti di questo oggetto mancano o sono danneggiati e non possono essere annullati. L’oggetto è completo.</target>
+      </trans-unit>
+      <trans-unit id="Some earlier steps of this scene are missing or damaged and can’t be undone. The scene itself is complete." xml:space="preserve">
+        <source>Some earlier steps of this scene are missing or damaged and can’t be undone. The scene itself is complete.</source>
+        <target state="needs-review-translation">Alcuni passaggi precedenti di questa scena mancano o sono danneggiati e non possono essere annullati. La scena è completa.</target>
+      </trans-unit>
       <trans-unit id="Some of the saved steps are missing or damaged. Nothing was changed." xml:space="preserve">
         <source>Some of the saved steps are missing or damaged. Nothing was changed.</source>
         <target state="needs-review-translation">Alcuni passaggi salvati mancano o sono danneggiati. Non è stato modificato nulla.</target>

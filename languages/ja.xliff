@@ -11393,6 +11393,14 @@ Create an animation, then set poses over time.</source>
         <source>SKIP</source>
         <target state="translated">スキップ</target>
       </trans-unit>
+      <trans-unit id="Some earlier steps of this object are missing or damaged and can’t be undone. The object itself is complete." xml:space="preserve">
+        <source>Some earlier steps of this object are missing or damaged and can’t be undone. The object itself is complete.</source>
+        <target state="needs-review-translation">このオブジェクトの以前のステップの一部が見つからないか破損しているため、取り消せません。オブジェクト自体には問題ありません。</target>
+      </trans-unit>
+      <trans-unit id="Some earlier steps of this scene are missing or damaged and can’t be undone. The scene itself is complete." xml:space="preserve">
+        <source>Some earlier steps of this scene are missing or damaged and can’t be undone. The scene itself is complete.</source>
+        <target state="needs-review-translation">このシーンの以前のステップの一部が見つからないか破損しているため、取り消せません。シーン自体には問題ありません。</target>
+      </trans-unit>
       <trans-unit id="Some of the saved steps are missing or damaged. Nothing was changed." xml:space="preserve">
         <source>Some of the saved steps are missing or damaged. Nothing was changed.</source>
         <target state="needs-review-translation">保存されたステップの一部が見つからないか、破損しています。何も変更されていません。</target>
