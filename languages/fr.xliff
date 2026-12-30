@@ -12404,12 +12404,6 @@ Créez une animation et définissez des poses au fil du temps.</target>
         <source>The duplicated selection needs unoccupied key times and enough timeline room.</source>
         <target state="translated">La sélection dupliquée nécessite des emplacements d’images clés libres et assez de place dans la timeline.</target>
       </trans-unit>
-      <trans-unit id="The edit was saved, but its animation preview could not be restored.&#10;%@" xml:space="preserve">
-        <source>The edit was saved, but its animation preview could not be restored.
-%@</source>
-        <target state="translated">La modification a été enregistrée, mais son aperçu d’animation n’a pas pu être restauré.
-%@</target>
-      </trans-unit>
       <trans-unit id="The editable animation in this glTF file doesn’t match its playback data." xml:space="preserve">
         <source>The editable animation in this glTF file doesn’t match its playback data.</source>
         <target state="translated">L’animation modifiable de ce fichier glTF ne correspond pas à ses données de lecture.</target>
@@ -12624,6 +12618,11 @@ Créez une animation et définissez des poses au fil du temps.</target>
         <source>Thin structures</source>
         <target state="translated">Structures fines</target>
         <note>Second set of tips for the Supported Objects page in the object Capture Help screen.</note>
+      </trans-unit>
+      <trans-unit id="These animations can’t move the parts without their group: %@. Undo brings the movement back." xml:space="preserve">
+        <source>These animations can’t move the parts without their group: %@. Undo brings the movement back.</source>
+        <target state="needs-review-translation">Ces animations ne peuvent pas faire bouger les pièces sans leur groupe : %@. Utilisez « Annuler » pour récupérer le mouvement.</target>
+        <note>Hint after Ungroup: %@ is the list of the animations that need the group that is gone, so they no longer move the parts that were in it.</note>
       </trans-unit>
       <trans-unit id="This .gltf file keeps its model data in separate files that Voxel Max can’t open. Export the model as a single .glb file, then import that file." xml:space="preserve">
         <source>This .gltf file keeps its model data in separate files that Voxel Max can’t open. Export the model as a single .glb file, then import that file.</source>
@@ -13860,6 +13859,11 @@ sans le retourner, ou « Retourner quand même ».</target>
         <source>z-axis orientation</source>
         <target state="translated">orientation de l’axe z</target>
         <note>Qubicle file header field</note>
+      </trans-unit>
+      <trans-unit id="“%@” can’t move these parts without their group. Undo brings the movement back." xml:space="preserve">
+        <source>“%@” can’t move these parts without their group. Undo brings the movement back.</source>
+        <target state="needs-review-translation">L’animation « %@ » ne peut pas faire bouger ces pièces sans leur groupe. Utilisez « Annuler » pour récupérer le mouvement.</target>
+        <note>Hint after Ungroup: the named animation needs the group that is gone, so it no longer moves the parts that were in it.</note>
       </trans-unit>
       <trans-unit id="“%@” has an animation that can’t be mirrored." xml:space="preserve">
         <source>“%@” has an animation that can’t be mirrored.</source>
@@ -18057,6 +18061,12 @@ Ces fichiers n’ont pas pu être récupérés : %@</target>
         <source>&lt;bold&gt;%@&lt;/bold&gt; %@</source>
         <target state="translated">&lt;bold&gt;%@&lt;/bold&gt; %@</target>
       </trans-unit>
+      <trans-unit id="VXSimpleAction.LongOperation.Export.DoneWithoutEffects" xml:space="preserve">
+        <source>&lt;bold&gt;%@&lt;/bold&gt; %@
+Sounds, smoke and reactions stay in Voxel Max. Other programs show the movement.</source>
+        <target state="needs-review-translation">&lt;bold&gt;%@&lt;/bold&gt; %@
+Les sons, la fumée et les réactions restent dans Voxel Max. Les autres apps montrent le mouvement.</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.LongOperation.Export.ETA" xml:space="preserve">
         <source>Exporting &lt;bold&gt;ETA&lt;/bold&gt;%@</source>
         <target state="translated">Exportation &lt;bold&gt;Reste&lt;/bold&gt;%@</target>
@@ -19942,6 +19952,10 @@ Ces fichiers n’ont pas pu être récupérés : %@</target>
       <trans-unit id="VXSimpleAction.ToolTip.LongOperation.Export.Done" xml:space="preserve">
         <source />
         <target state="translated" />
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.LongOperation.Export.DoneWithoutEffects" xml:space="preserve">
+        <source />
+        <target state="needs-review-translation" />
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.LongOperation.Export.ETA" xml:space="preserve">
         <source />
