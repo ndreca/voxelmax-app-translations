@@ -11529,6 +11529,14 @@ Crie uma animação e defina poses ao longo do tempo.</target>
         <source>SKIP</source>
         <target state="translated">IGNORAR</target>
       </trans-unit>
+      <trans-unit id="Some earlier steps of this object are missing or damaged and can’t be undone. The object itself is complete." xml:space="preserve">
+        <source>Some earlier steps of this object are missing or damaged and can’t be undone. The object itself is complete.</source>
+        <target state="needs-review-translation">Algumas etapas anteriores deste objeto estão ausentes ou danificadas e não podem ser desfeitas. O objeto em si está completo.</target>
+      </trans-unit>
+      <trans-unit id="Some earlier steps of this scene are missing or damaged and can’t be undone. The scene itself is complete." xml:space="preserve">
+        <source>Some earlier steps of this scene are missing or damaged and can’t be undone. The scene itself is complete.</source>
+        <target state="needs-review-translation">Algumas etapas anteriores desta cena estão ausentes ou danificadas e não podem ser desfeitas. A cena em si está completa.</target>
+      </trans-unit>
       <trans-unit id="Some of the saved steps are missing or damaged. Nothing was changed." xml:space="preserve">
         <source>Some of the saved steps are missing or damaged. Nothing was changed.</source>
         <target state="needs-review-translation">Algumas etapas salvas estão ausentes ou danificadas. Nada foi alterado.</target>

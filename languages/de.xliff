@@ -11529,6 +11529,14 @@ Erstelle eine Animation und lege im Zeitverlauf Posen fest.</target>
         <source>SKIP</source>
         <target state="translated">ÜBERSPRINGEN</target>
       </trans-unit>
+      <trans-unit id="Some earlier steps of this object are missing or damaged and can’t be undone. The object itself is complete." xml:space="preserve">
+        <source>Some earlier steps of this object are missing or damaged and can’t be undone. The object itself is complete.</source>
+        <target state="needs-review-translation">Einige frühere Schritte dieses Objekts fehlen oder sind beschädigt und können nicht widerrufen werden. Das Objekt selbst ist vollständig.</target>
+      </trans-unit>
+      <trans-unit id="Some earlier steps of this scene are missing or damaged and can’t be undone. The scene itself is complete." xml:space="preserve">
+        <source>Some earlier steps of this scene are missing or damaged and can’t be undone. The scene itself is complete.</source>
+        <target state="needs-review-translation">Einige frühere Schritte dieser Szene fehlen oder sind beschädigt und können nicht widerrufen werden. Die Szene selbst ist vollständig.</target>
+      </trans-unit>
       <trans-unit id="Some of the saved steps are missing or damaged. Nothing was changed." xml:space="preserve">
         <source>Some of the saved steps are missing or damaged. Nothing was changed.</source>
         <target state="needs-review-translation">Einige gespeicherte Schritte fehlen oder sind beschädigt. Es wurde nichts geändert.</target>
