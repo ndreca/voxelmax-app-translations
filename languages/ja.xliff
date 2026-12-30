@@ -11393,6 +11393,14 @@ Create an animation, then set poses over time.</source>
         <source>SKIP</source>
         <target state="translated">スキップ</target>
       </trans-unit>
+      <trans-unit id="Some earlier steps of this object are missing or damaged and can’t be undone. The object itself is complete." xml:space="preserve">
+        <source>Some earlier steps of this object are missing or damaged and can’t be undone. The object itself is complete.</source>
+        <target state="needs-review-translation">このオブジェクトの以前のステップの一部が見つからないか破損しているため、取り消せません。オブジェクト自体には問題ありません。</target>
+      </trans-unit>
+      <trans-unit id="Some earlier steps of this scene are missing or damaged and can’t be undone. The scene itself is complete." xml:space="preserve">
+        <source>Some earlier steps of this scene are missing or damaged and can’t be undone. The scene itself is complete.</source>
+        <target state="needs-review-translation">このシーンの以前のステップの一部が見つからないか破損しているため、取り消せません。シーン自体には問題ありません。</target>
+      </trans-unit>
       <trans-unit id="Some of the saved steps are missing or damaged. Nothing was changed." xml:space="preserve">
         <source>Some of the saved steps are missing or damaged. Nothing was changed.</source>
         <target state="needs-review-translation">保存されたステップの一部が見つからないか、破損しています。何も変更されていません。</target>
@@ -12260,12 +12268,6 @@ Create an animation, then set poses over time.</source>
         <source>The duplicated selection needs unoccupied key times and enough timeline room.</source>
         <target state="translated">複製した選択範囲には、空いているキーフレームの時間とタイムラインの十分な余地が必要です。</target>
       </trans-unit>
-      <trans-unit id="The edit was saved, but its animation preview could not be restored.&#10;%@" xml:space="preserve">
-        <source>The edit was saved, but its animation preview could not be restored.
-%@</source>
-        <target state="translated">編集内容は保存されましたが、アニメーションのプレビューを復元できませんでした。
-%@</target>
-      </trans-unit>
       <trans-unit id="The editable animation in this glTF file doesn’t match its playback data." xml:space="preserve">
         <source>The editable animation in this glTF file doesn’t match its playback data.</source>
         <target state="translated">このglTFファイル内の編集可能なアニメーションが再生データと一致しません。</target>
@@ -12480,6 +12482,11 @@ Create an animation, then set poses over time.</source>
         <source>Thin structures</source>
         <target state="translated">細い構造物</target>
         <note>Second set of tips for the Supported Objects page in the object Capture Help screen.</note>
+      </trans-unit>
+      <trans-unit id="These animations can’t move the parts without their group: %@. Undo brings the movement back." xml:space="preserve">
+        <source>These animations can’t move the parts without their group: %@. Undo brings the movement back.</source>
+        <target state="needs-review-translation">次のアニメーションは、グループがないとパーツを動かせません：%@。取り消すと動きが元に戻ります。</target>
+        <note>Hint after Ungroup: %@ is the list of the animations that need the group that is gone, so they no longer move the parts that were in it.</note>
       </trans-unit>
       <trans-unit id="This .gltf file keeps its model data in separate files that Voxel Max can’t open. Export the model as a single .glb file, then import that file." xml:space="preserve">
         <source>This .gltf file keeps its model data in separate files that Voxel Max can’t open. Export the model as a single .glb file, then import that file.</source>
@@ -13716,6 +13723,11 @@ detail without flipping, or Flip Object Anyway.</source>
         <source>z-axis orientation</source>
         <target state="translated">Z軸の向き</target>
         <note>Qubicle file header field</note>
+      </trans-unit>
+      <trans-unit id="“%@” can’t move these parts without their group. Undo brings the movement back." xml:space="preserve">
+        <source>“%@” can’t move these parts without their group. Undo brings the movement back.</source>
+        <target state="needs-review-translation">「%@」は、グループがないとこれらのパーツを動かせません。取り消すと動きが元に戻ります。</target>
+        <note>Hint after Ungroup: the named animation needs the group that is gone, so it no longer moves the parts that were in it.</note>
       </trans-unit>
       <trans-unit id="“%@” has an animation that can’t be mirrored." xml:space="preserve">
         <source>“%@” has an animation that can’t be mirrored.</source>
