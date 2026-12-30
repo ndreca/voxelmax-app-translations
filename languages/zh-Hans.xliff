@@ -13129,9 +13129,9 @@ Create an animation, then set poses over time.</source>
         <target state="needs-review-translation">Voxel Max 无法再读取“%@”。请重新打开包含它的文件夹以恢复访问权限，然后再试一次。</target>
         <note>Message shown when a scene can’t be moved, exported or shared because Voxel Max lost access to it.</note>
       </trans-unit>
-      <trans-unit id="Voxel Max can’t fit this much movement into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement." xml:space="preserve">
-        <source>Voxel Max can’t fit this much movement into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement.</source>
-        <target state="needs-review-translation">运动过多，Voxel Max 无法将其放入 glTF 文件。请改用 USDZ 或 DAE 格式共享，或减少运动。</target>
+      <trans-unit id="Voxel Max can’t fit the movement of “%@” into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement." xml:space="preserve">
+        <source>Voxel Max can’t fit the movement of “%@” into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement.</source>
+        <target state="needs-review-translation">“%@”的运动过多，Voxel Max 无法将其放入 glTF 文件。请改用 USDZ 或 DAE 格式共享，或减少运动。</target>
       </trans-unit>
       <trans-unit id="Voxel Max can’t open this type of file." xml:space="preserve">
         <source>Voxel Max can’t open this type of file.</source>
@@ -17925,6 +17925,12 @@ These files could not be recovered: %@</source>
         <source>&lt;bold&gt;%@&lt;/bold&gt; %@</source>
         <target state="translated">&lt;bold&gt;%@&lt;/bold&gt; %@</target>
       </trans-unit>
+      <trans-unit id="VXSimpleAction.LongOperation.Export.DoneWithoutEffects" xml:space="preserve">
+        <source>&lt;bold&gt;%@&lt;/bold&gt; %@
+Sounds, smoke and reactions stay in Voxel Max. Other programs show the movement.</source>
+        <target state="needs-review-translation">&lt;bold&gt;%@&lt;/bold&gt; %@
+声音、烟雾和互动反应只在 Voxel Max 中播放。其他 App 会显示运动。</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.LongOperation.Export.ETA" xml:space="preserve">
         <source>Exporting &lt;bold&gt;ETA&lt;/bold&gt;%@</source>
         <target state="translated">正在导出 &lt;bold&gt;剩余&lt;/bold&gt;%@</target>
@@ -19810,6 +19816,10 @@ These files could not be recovered: %@</source>
       <trans-unit id="VXSimpleAction.ToolTip.LongOperation.Export.Done" xml:space="preserve">
         <source />
         <target state="translated" />
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.LongOperation.Export.DoneWithoutEffects" xml:space="preserve">
+        <source />
+        <target state="needs-review-translation" />
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.LongOperation.Export.ETA" xml:space="preserve">
         <source />

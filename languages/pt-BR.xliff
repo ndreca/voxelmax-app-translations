@@ -13273,9 +13273,9 @@ Crie uma animação e defina poses ao longo do tempo.</target>
         <target state="needs-review-translation">O Voxel Max não consegue mais ler “%@”. Abra novamente a pasta que o contém para restaurar o acesso e tente outra vez.</target>
         <note>Message shown when a scene can’t be moved, exported or shared because Voxel Max lost access to it.</note>
       </trans-unit>
-      <trans-unit id="Voxel Max can’t fit this much movement into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement." xml:space="preserve">
-        <source>Voxel Max can’t fit this much movement into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement.</source>
-        <target state="needs-review-translation">O Voxel Max não pode incluir tanto movimento em um arquivo glTF. Compartilhe no formato USDZ ou DAE, ou remova parte do movimento.</target>
+      <trans-unit id="Voxel Max can’t fit the movement of “%@” into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement." xml:space="preserve">
+        <source>Voxel Max can’t fit the movement of “%@” into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement.</source>
+        <target state="needs-review-translation">O Voxel Max não pode incluir todo o movimento de “%@” em um arquivo glTF. Compartilhe no formato USDZ ou DAE, ou remova parte do movimento.</target>
       </trans-unit>
       <trans-unit id="Voxel Max can’t open this type of file." xml:space="preserve">
         <source>Voxel Max can’t open this type of file.</source>
@@ -18069,6 +18069,12 @@ Não foi possível recuperar estes arquivos: %@</target>
         <source>&lt;bold&gt;%@&lt;/bold&gt; %@</source>
         <target state="translated">&lt;bold&gt;%@&lt;/bold&gt; %@</target>
       </trans-unit>
+      <trans-unit id="VXSimpleAction.LongOperation.Export.DoneWithoutEffects" xml:space="preserve">
+        <source>&lt;bold&gt;%@&lt;/bold&gt; %@
+Sounds, smoke and reactions stay in Voxel Max. Other programs show the movement.</source>
+        <target state="needs-review-translation">&lt;bold&gt;%@&lt;/bold&gt; %@
+Sons, fumaça e reações ficam no Voxel Max. Outros apps mostram o movimento.</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.LongOperation.Export.ETA" xml:space="preserve">
         <source>Exporting &lt;bold&gt;ETA&lt;/bold&gt;%@</source>
         <target state="translated">Exportando &lt;bold&gt;Tempo restante&lt;/bold&gt;%@</target>
@@ -19954,6 +19960,10 @@ Não foi possível recuperar estes arquivos: %@</target>
       <trans-unit id="VXSimpleAction.ToolTip.LongOperation.Export.Done" xml:space="preserve">
         <source />
         <target state="translated" />
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.LongOperation.Export.DoneWithoutEffects" xml:space="preserve">
+        <source />
+        <target state="needs-review-translation" />
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.LongOperation.Export.ETA" xml:space="preserve">
         <source />
