@@ -13265,9 +13265,9 @@ Erstelle eine Animation und lege im Zeitverlauf Posen fest.</target>
         <target state="needs-review-translation">Voxel Max kann „%@“ nicht mehr lesen. Öffne den Ordner, der die Datei enthält, erneut, um den Zugriff wiederherzustellen, und versuche es dann noch einmal.</target>
         <note>Message shown when a scene can’t be moved, exported or shared because Voxel Max lost access to it.</note>
       </trans-unit>
-      <trans-unit id="Voxel Max can’t fit this much movement into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement." xml:space="preserve">
-        <source>Voxel Max can’t fit this much movement into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement.</source>
-        <target state="needs-review-translation">Voxel Max kann so viel Bewegung nicht in einer glTF-Datei unterbringen. Teile stattdessen eine USDZ- oder DAE-Datei, oder entferne einen Teil der Bewegung.</target>
+      <trans-unit id="Voxel Max can’t fit the movement of “%@” into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement." xml:space="preserve">
+        <source>Voxel Max can’t fit the movement of “%@” into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement.</source>
+        <target state="needs-review-translation">Voxel Max kann die Bewegung von „%@“ nicht in einer glTF-Datei unterbringen. Teile stattdessen eine USDZ- oder DAE-Datei, oder entferne einen Teil der Bewegung.</target>
       </trans-unit>
       <trans-unit id="Voxel Max can’t open this type of file." xml:space="preserve">
         <source>Voxel Max can’t open this type of file.</source>
