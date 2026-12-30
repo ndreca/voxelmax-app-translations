@@ -12260,12 +12260,6 @@ Create an animation, then set poses over time.</source>
         <source>The duplicated selection needs unoccupied key times and enough timeline room.</source>
         <target state="translated">复制的所选内容需要未被占用的关键帧时间和足够的时间线空间。</target>
       </trans-unit>
-      <trans-unit id="The edit was saved, but its animation preview could not be restored.&#10;%@" xml:space="preserve">
-        <source>The edit was saved, but its animation preview could not be restored.
-%@</source>
-        <target state="translated">编辑已存储，但无法恢复其动画预览。
-%@</target>
-      </trans-unit>
       <trans-unit id="The editable animation in this glTF file doesn’t match its playback data." xml:space="preserve">
         <source>The editable animation in this glTF file doesn’t match its playback data.</source>
         <target state="translated">此 glTF 文件中的可编辑动画与其播放数据不一致。</target>
@@ -12480,6 +12474,11 @@ Create an animation, then set poses over time.</source>
         <source>Thin structures</source>
         <target state="translated">细薄结构</target>
         <note>Second set of tips for the Supported Objects page in the object Capture Help screen.</note>
+      </trans-unit>
+      <trans-unit id="These animations can’t move the parts without their group: %@. Undo brings the movement back." xml:space="preserve">
+        <source>These animations can’t move the parts without their group: %@. Undo brings the movement back.</source>
+        <target state="needs-review-translation">部件离开组后，以下动画无法带动它们：%@。撤销即可恢复运动。</target>
+        <note>Hint after Ungroup: %@ is the list of the animations that need the group that is gone, so they no longer move the parts that were in it.</note>
       </trans-unit>
       <trans-unit id="This .gltf file keeps its model data in separate files that Voxel Max can’t open. Export the model as a single .glb file, then import that file." xml:space="preserve">
         <source>This .gltf file keeps its model data in separate files that Voxel Max can’t open. Export the model as a single .glb file, then import that file.</source>
@@ -13716,6 +13715,11 @@ detail without flipping, or Flip Object Anyway.</source>
         <source>z-axis orientation</source>
         <target state="translated">Z 轴方向</target>
         <note>Qubicle file header field</note>
+      </trans-unit>
+      <trans-unit id="“%@” can’t move these parts without their group. Undo brings the movement back." xml:space="preserve">
+        <source>“%@” can’t move these parts without their group. Undo brings the movement back.</source>
+        <target state="needs-review-translation">这些部件离开组后，“%@”无法带动它们。撤销即可恢复运动。</target>
+        <note>Hint after Ungroup: the named animation needs the group that is gone, so it no longer moves the parts that were in it.</note>
       </trans-unit>
       <trans-unit id="“%@” has an animation that can’t be mirrored." xml:space="preserve">
         <source>“%@” has an animation that can’t be mirrored.</source>
@@ -17913,6 +17917,12 @@ These files could not be recovered: %@</source>
         <source>&lt;bold&gt;%@&lt;/bold&gt; %@</source>
         <target state="translated">&lt;bold&gt;%@&lt;/bold&gt; %@</target>
       </trans-unit>
+      <trans-unit id="VXSimpleAction.LongOperation.Export.DoneWithoutEffects" xml:space="preserve">
+        <source>&lt;bold&gt;%@&lt;/bold&gt; %@
+Sounds, smoke and reactions stay in Voxel Max. Other programs show the movement.</source>
+        <target state="needs-review-translation">&lt;bold&gt;%@&lt;/bold&gt; %@
+声音、烟雾和互动反应只在 Voxel Max 中播放。其他 App 会显示运动。</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.LongOperation.Export.ETA" xml:space="preserve">
         <source>Exporting &lt;bold&gt;ETA&lt;/bold&gt;%@</source>
         <target state="translated">正在导出 &lt;bold&gt;剩余&lt;/bold&gt;%@</target>
@@ -19798,6 +19808,10 @@ These files could not be recovered: %@</source>
       <trans-unit id="VXSimpleAction.ToolTip.LongOperation.Export.Done" xml:space="preserve">
         <source />
         <target state="translated" />
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.LongOperation.Export.DoneWithoutEffects" xml:space="preserve">
+        <source />
+        <target state="needs-review-translation" />
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.LongOperation.Export.ETA" xml:space="preserve">
         <source />
