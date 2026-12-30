@@ -11797,16 +11797,16 @@ Create an animation, then set poses over time.</source>
         <source>SKIP</source>
         <target state="new" />
       </trans-unit>
-      <trans-unit id="Some earlier steps of this object are missing or damaged and can’t be undone. The object itself is complete." xml:space="preserve">
-        <source>Some earlier steps of this object are missing or damaged and can’t be undone. The object itself is complete.</source>
-        <target state="new" />
-      </trans-unit>
-      <trans-unit id="Some earlier steps of this scene are missing or damaged and can’t be undone. The scene itself is complete." xml:space="preserve">
-        <source>Some earlier steps of this scene are missing or damaged and can’t be undone. The scene itself is complete.</source>
-        <target state="new" />
-      </trans-unit>
       <trans-unit id="Some of the saved steps are missing or damaged. Nothing was changed." xml:space="preserve">
         <source>Some of the saved steps are missing or damaged. Nothing was changed.</source>
+        <target state="new" />
+      </trans-unit>
+      <trans-unit id="Some steps of this object are missing or damaged and can’t be undone or redone. The object itself is complete." xml:space="preserve">
+        <source>Some steps of this object are missing or damaged and can’t be undone or redone. The object itself is complete.</source>
+        <target state="new" />
+      </trans-unit>
+      <trans-unit id="Some steps of this scene are missing or damaged and can’t be undone or redone. The scene itself is complete." xml:space="preserve">
+        <source>Some steps of this scene are missing or damaged and can’t be undone or redone. The scene itself is complete.</source>
         <target state="new" />
       </trans-unit>
       <trans-unit id="SPP" xml:space="preserve">
