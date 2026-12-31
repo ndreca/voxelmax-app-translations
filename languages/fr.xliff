@@ -11431,8 +11431,8 @@ Créez une animation et définissez des poses au fil du temps.</target>
         <target state="translated">Résoudre les conflits</target>
       </trans-unit>
       <trans-unit id="RevisionController.ResolveConflicts.ToolTip" xml:space="preserve">
-        <source>Document has conflicting changes. Choose which version to keep.</source>
-        <target state="translated">Le document contient des modifications en conflit. Choisissez la version à conserver.</target>
+        <source>This scene was changed on more than one device. The version you choose keeps the name. Every other version is saved as its own scene.</source>
+        <target state="needs-review-translation">Cette scène a été modifiée sur plusieurs appareils. La version que vous choisissez conserve le nom. Chaque autre version est enregistrée comme une scène à part.</target>
       </trans-unit>
       <trans-unit id="Right" xml:space="preserve">
         <source>Right</source>
@@ -12535,6 +12535,11 @@ Créez une animation et définissez des poses au fil du temps.</target>
       <trans-unit id="The segment changed or could not be animated." xml:space="preserve">
         <source>The segment changed or could not be animated.</source>
         <target state="translated">Le segment a changé ou n’a pas pu être animé.</target>
+      </trans-unit>
+      <trans-unit id="The scene was changed somewhere else while it was open here." xml:space="preserve">
+        <source>The scene was changed somewhere else while it was open here.</source>
+        <target state="needs-review-translation">La scène a été modifiée ailleurs alors qu’elle était ouverte ici.</target>
+        <note>Why the open scene isn’t saved over its file: another device or app saved the scene in the meantime. Followed by where the person’s work was saved instead.</note>
       </trans-unit>
       <trans-unit id="The selected animation has a target outside this export." xml:space="preserve">
         <source>The selected animation has a target outside this export.</source>
@@ -14686,6 +14691,10 @@ Continuez la modification ou fermez le document et poursuivez à partir de la co
 Keep editing, or close anyway and lose the unsaved changes.</source>
         <target state="translated">Impossible d’enregistrer « %@ » à son emplacement actuel ou de créer une copie de récupération.
 Continuez la modification ou fermez quand même, en perdant les modifications non enregistrées.</target>
+      </trans-unit>
+      <trans-unit id="Alert.Document.SaveFailed.OtherVersionHint" xml:space="preserve">
+        <source>The other version was saved to “%1$@” in %2$@.</source>
+        <target state="needs-review-translation">L’autre version a été enregistrée dans « %1$@ », dans %2$@.</target>
       </trans-unit>
       <trans-unit id="Alert.Document.SaveFailed.OutdatedMessage" xml:space="preserve">
         <source>“%1$@” couldn’t be saved where it is stored.

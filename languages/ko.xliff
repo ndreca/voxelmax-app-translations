@@ -11295,8 +11295,8 @@ Create an animation, then set poses over time.</source>
         <target state="translated">충돌 해결</target>
       </trans-unit>
       <trans-unit id="RevisionController.ResolveConflicts.ToolTip" xml:space="preserve">
-        <source>Document has conflicting changes. Choose which version to keep.</source>
-        <target state="translated">문서에 충돌하는 변경 사항이 있습니다. 유지할 버전을 선택하십시오.</target>
+        <source>This scene was changed on more than one device. The version you choose keeps the name. Every other version is saved as its own scene.</source>
+        <target state="needs-review-translation">이 장면은 두 대 이상의 기기에서 변경되었습니다. 선택한 버전은 이름을 그대로 유지합니다. 다른 버전은 각각 별도의 장면으로 저장됩니다.</target>
       </trans-unit>
       <trans-unit id="Right" xml:space="preserve">
         <source>Right</source>
@@ -12391,6 +12391,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="The segment changed or could not be animated." xml:space="preserve">
         <source>The segment changed or could not be animated.</source>
         <target state="translated">구간이 변경되었거나 애니메이션을 적용할 수 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="The scene was changed somewhere else while it was open here." xml:space="preserve">
+        <source>The scene was changed somewhere else while it was open here.</source>
+        <target state="needs-review-translation">이 장면이 여기에서 열려 있는 동안 다른 곳에서 변경되었습니다.</target>
+        <note>Why the open scene isn’t saved over its file: another device or app saved the scene in the meantime. Followed by where the person’s work was saved instead.</note>
       </trans-unit>
       <trans-unit id="The selected animation has a target outside this export." xml:space="preserve">
         <source>The selected animation has a target outside this export.</source>
@@ -14542,6 +14547,10 @@ Keep editing, or close and continue from the recovered copy.</source>
 Keep editing, or close anyway and lose the unsaved changes.</source>
         <target state="translated">‘%@’을(를) 원래 위치에 저장할 수 없으며 복구 사본도 작성할 수 없습니다.
 계속 편집하거나, 그래도 닫고 저장되지 않은 변경 사항을 버리십시오.</target>
+      </trans-unit>
+      <trans-unit id="Alert.Document.SaveFailed.OtherVersionHint" xml:space="preserve">
+        <source>The other version was saved to “%1$@” in %2$@.</source>
+        <target state="needs-review-translation">다른 버전을 %2$@의 ‘%1$@’에 저장했습니다.</target>
       </trans-unit>
       <trans-unit id="Alert.Document.SaveFailed.OutdatedMessage" xml:space="preserve">
         <source>“%1$@” couldn’t be saved where it is stored.
