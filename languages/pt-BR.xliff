@@ -12614,6 +12614,11 @@ Crie uma animação e defina poses ao longo do tempo.</target>
         <target state="needs-review-translation">Não é mais possível ler o pacote de tradução, por isso ele foi removido.</target>
         <note>Shown at launch when the stored translation pack is damaged or unreadable</note>
       </trans-unit>
+      <trans-unit id="The video’s sounds couldn’t be added." xml:space="preserve">
+        <source>The video’s sounds couldn’t be added.</source>
+        <target state="needs-review-translation">Não foi possível adicionar os sons do vídeo.</target>
+        <note>Export: why an animation didn’t become a video. The pictures were done, but the sounds of the scene couldn’t be put into the file, so no video was kept. It can be exported again.</note>
+      </trans-unit>
       <trans-unit id="The whole selection must fit at unoccupied key times." xml:space="preserve">
         <source>The whole selection must fit at unoccupied key times.</source>
         <target state="translated">A seleção inteira deve caber em posições livres de quadros principais.</target>

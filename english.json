@@ -4444,6 +4444,7 @@
   "The selection cannot move by that many frames": "The selection cannot move by that many frames",
   "The selection changed, overlaps another key, or cannot fit in the animation.": "The selection changed, overlaps another key, or cannot fit in the animation.",
   "The translation pack can’t be read anymore, so it was removed.": "The translation pack can’t be read anymore, so it was removed.",
+  "The video’s sounds couldn’t be added.": "The video’s sounds couldn’t be added.",
   "The whole selection must fit at unoccupied key times.": "The whole selection must fit at unoccupied key times.",
   "There isn’t enough room in the work area to turn this. Make the work area larger and try again.": "There isn’t enough room in the work area to turn this. Make the work area larger and try again.",
   "Thermal": "Thermal",
