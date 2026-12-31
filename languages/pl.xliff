@@ -11699,7 +11699,7 @@ Create an animation, then set poses over time.</source>
         <target state="new" />
       </trans-unit>
       <trans-unit id="RevisionController.ResolveConflicts.ToolTip" xml:space="preserve">
-        <source>Document has conflicting changes. Choose which version to keep.</source>
+        <source>This scene was changed on more than one device. The version you choose keeps the name. Every other version is saved as its own scene.</source>
         <target state="new" />
       </trans-unit>
       <trans-unit id="Right" xml:space="preserve">
@@ -12819,6 +12819,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="The segment changed or could not be animated." xml:space="preserve">
         <source>The segment changed or could not be animated.</source>
         <target state="new" />
+      </trans-unit>
+      <trans-unit id="The scene was changed somewhere else while it was open here." xml:space="preserve">
+        <source>The scene was changed somewhere else while it was open here.</source>
+        <target state="new" />
+        <note>Why the open scene isn’t saved over its file: another device or app saved the scene in the meantime. Followed by where the person’s work was saved instead.</note>
       </trans-unit>
       <trans-unit id="The selected animation has a target outside this export." xml:space="preserve">
         <source>The selected animation has a target outside this export.</source>
@@ -14963,6 +14968,10 @@ Keep editing, or close and continue from the recovered copy.</source>
       <trans-unit id="Alert.Document.SaveFailed.NoCopyMessage" xml:space="preserve">
         <source>“%@” couldn’t be saved where it is stored, and no recovery copy could be written.
 Keep editing, or close anyway and lose the unsaved changes.</source>
+        <target state="new" />
+      </trans-unit>
+      <trans-unit id="Alert.Document.SaveFailed.OtherVersionHint" xml:space="preserve">
+        <source>The other version was saved to “%1$@” in %2$@.</source>
         <target state="new" />
       </trans-unit>
       <trans-unit id="Alert.Document.SaveFailed.OutdatedMessage" xml:space="preserve">

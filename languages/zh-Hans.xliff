@@ -11295,8 +11295,8 @@ Create an animation, then set poses over time.</source>
         <target state="translated">解决冲突</target>
       </trans-unit>
       <trans-unit id="RevisionController.ResolveConflicts.ToolTip" xml:space="preserve">
-        <source>Document has conflicting changes. Choose which version to keep.</source>
-        <target state="translated">文稿中有冲突的更改。请选取要保留的版本。</target>
+        <source>This scene was changed on more than one device. The version you choose keeps the name. Every other version is saved as its own scene.</source>
+        <target state="needs-review-translation">此场景已在多台设备上更改。您选取的版本会保留名称，其他每个版本都会存储为单独的场景。</target>
       </trans-unit>
       <trans-unit id="Right" xml:space="preserve">
         <source>Right</source>
@@ -12391,6 +12391,11 @@ Create an animation, then set poses over time.</source>
       <trans-unit id="The segment changed or could not be animated." xml:space="preserve">
         <source>The segment changed or could not be animated.</source>
         <target state="translated">该区段已更改或无法添加动画。</target>
+      </trans-unit>
+      <trans-unit id="The scene was changed somewhere else while it was open here." xml:space="preserve">
+        <source>The scene was changed somewhere else while it was open here.</source>
+        <target state="needs-review-translation">此场景在这里打开时，已在其他地方被更改。</target>
+        <note>Why the open scene isn’t saved over its file: another device or app saved the scene in the meantime. Followed by where the person’s work was saved instead.</note>
       </trans-unit>
       <trans-unit id="The selected animation has a target outside this export." xml:space="preserve">
         <source>The selected animation has a target outside this export.</source>
@@ -14542,6 +14547,10 @@ Keep editing, or close and continue from the recovered copy.</source>
 Keep editing, or close anyway and lose the unsaved changes.</source>
         <target state="translated">无法在原位置存储“%@”，也无法写入恢复副本。
 您可以继续编辑，或仍然关闭并丢弃未存储的更改。</target>
+      </trans-unit>
+      <trans-unit id="Alert.Document.SaveFailed.OtherVersionHint" xml:space="preserve">
+        <source>The other version was saved to “%1$@” in %2$@.</source>
+        <target state="needs-review-translation">另一个版本已存储到 %2$@ 中的“%1$@”。</target>
       </trans-unit>
       <trans-unit id="Alert.Document.SaveFailed.OutdatedMessage" xml:space="preserve">
         <source>“%1$@” couldn’t be saved where it is stored.
