@@ -4393,7 +4393,7 @@
   "The editable animation in this glTF file doesn’t match its playback data.": "The editable animation in this glTF file doesn’t match its playback data.",
   "The explicitly selected glTF animation clip no longer exists": "The explicitly selected glTF animation clip no longer exists",
   "The export frame did not finish rendering.": "The export frame did not finish rendering.",
-  "The file ends after the longest movement. Shorter loops may jump when it starts again.": "The file ends after the longest movement. Shorter loops may jump when it starts again.",
+  "The file doesn’t hold the whole movement. A part may stand still, stop early or jump when it starts again.": "The file doesn’t hold the whole movement. A part may stand still, stop early or jump when it starts again.",
   "The glTF runtime geometry input changed after fixed-consumer qualification": "The glTF runtime geometry input changed after fixed-consumer qualification",
   "The glTF scene contains an unsupported native animation runtime version (%@).": "The glTF scene contains an unsupported native animation runtime version (%@).",
   "The glTF scene's owned native execution data does not match its required portable graph.": "The glTF scene's owned native execution data does not match its required portable graph.",
