@@ -12281,6 +12281,10 @@ Create an animation, then set poses over time.</source>
         <source>The export frame did not finish rendering.</source>
         <target state="translated">导出帧未完成渲染。</target>
       </trans-unit>
+      <trans-unit id="The file ends after the longest movement. Shorter loops may jump when it starts again." xml:space="preserve">
+        <source>The file ends after the longest movement. Shorter loops may jump when it starts again.</source>
+        <target state="needs-review-translation">文件在最长的运动播放完后结束。重新开始播放时，较短的循环可能会跳一下。</target>
+      </trans-unit>
       <trans-unit id="The glTF runtime geometry input changed after fixed-consumer qualification" xml:space="preserve">
         <source>The glTF runtime geometry input changed after fixed-consumer qualification</source>
         <target state="translated">glTF 运行时几何体输入在固定使用方验证后发生了更改</target>
