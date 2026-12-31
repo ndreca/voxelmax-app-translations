@@ -12569,9 +12569,9 @@ Creați o animație, apoi setați posturi în timp.</target>
         <source>The export frame did not finish rendering.</source>
         <target state="translated">Randarea cadrului de export nu s-a încheiat.</target>
       </trans-unit>
-      <trans-unit id="The file ends after the longest movement. Shorter loops may jump when it starts again." xml:space="preserve">
-        <source>The file ends after the longest movement. Shorter loops may jump when it starts again.</source>
-        <target state="needs-review-translation">Fișierul se termină după cea mai lungă mișcare. Buclele mai scurte pot sări când începe din nou.</target>
+      <trans-unit id="The file doesn’t hold the whole movement. A part may stand still, stop early or jump when it starts again." xml:space="preserve">
+        <source>The file doesn’t hold the whole movement. A part may stand still, stop early or jump when it starts again.</source>
+        <target state="needs-review-translation">Fișierul nu conține toată mișcarea. O parte poate sta pe loc, se poate opri prea devreme sau poate sări când începe din nou.</target>
       </trans-unit>
       <trans-unit id="The glTF runtime geometry input changed after fixed-consumer qualification" xml:space="preserve">
         <source>The glTF runtime geometry input changed after fixed-consumer qualification</source>

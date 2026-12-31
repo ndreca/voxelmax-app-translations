@@ -12425,9 +12425,9 @@ Erstelle eine Animation und lege im Zeitverlauf Posen fest.</target>
         <source>The export frame did not finish rendering.</source>
         <target state="translated">Das Rendering des Export-Frames wurde nicht abgeschlossen.</target>
       </trans-unit>
-      <trans-unit id="The file ends after the longest movement. Shorter loops may jump when it starts again." xml:space="preserve">
-        <source>The file ends after the longest movement. Shorter loops may jump when it starts again.</source>
-        <target state="needs-review-translation">Die Datei endet nach der längsten Bewegung. Kürzere Schleifen können springen, wenn sie von vorn beginnt.</target>
+      <trans-unit id="The file doesn’t hold the whole movement. A part may stand still, stop early or jump when it starts again." xml:space="preserve">
+        <source>The file doesn’t hold the whole movement. A part may stand still, stop early or jump when it starts again.</source>
+        <target state="needs-review-translation">Die Datei enthält nicht die ganze Bewegung. Ein Teil kann stillstehen, zu früh aufhören oder springen, wenn sie von vorn beginnt.</target>
       </trans-unit>
       <trans-unit id="The glTF runtime geometry input changed after fixed-consumer qualification" xml:space="preserve">
         <source>The glTF runtime geometry input changed after fixed-consumer qualification</source>
