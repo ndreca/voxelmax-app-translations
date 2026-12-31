@@ -18083,6 +18083,12 @@ Impossibile recuperare questi file: %@</target>
         <source>&lt;bold&gt;%@&lt;/bold&gt; %@</source>
         <target state="translated">&lt;bold&gt;%@&lt;/bold&gt; %@</target>
       </trans-unit>
+      <trans-unit id="VXSimpleAction.LongOperation.Export.DoneWithoutEffects" xml:space="preserve">
+        <source>&lt;bold&gt;%@&lt;/bold&gt; %@
+Sounds, smoke and reactions stay in Voxel Max. Other programs show the movement.</source>
+        <target state="needs-review-translation">&lt;bold&gt;%@&lt;/bold&gt; %@
+Suoni, fumo e reazioni restano in Voxel Max. Le altre app mostrano il movimento.</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.LongOperation.Export.ETA" xml:space="preserve">
         <source>Exporting &lt;bold&gt;ETA&lt;/bold&gt;%@</source>
         <target state="translated">Esporto &lt;bold&gt;Tempo rim.&lt;/bold&gt;%@</target>
@@ -19968,6 +19974,10 @@ Impossibile recuperare questi file: %@</target>
       <trans-unit id="VXSimpleAction.ToolTip.LongOperation.Export.Done" xml:space="preserve">
         <source />
         <target state="translated" />
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.LongOperation.Export.DoneWithoutEffects" xml:space="preserve">
+        <source />
+        <target state="needs-review-translation" />
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.LongOperation.Export.ETA" xml:space="preserve">
         <source />
