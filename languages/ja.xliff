@@ -12281,6 +12281,10 @@ Create an animation, then set poses over time.</source>
         <source>The export frame did not finish rendering.</source>
         <target state="translated">書き出しフレームのレンダリングが完了しませんでした。</target>
       </trans-unit>
+      <trans-unit id="The file doesn’t hold the whole movement. A part may stand still, stop early or jump when it starts again." xml:space="preserve">
+        <source>The file doesn’t hold the whole movement. A part may stand still, stop early or jump when it starts again.</source>
+        <target state="needs-review-translation">ファイルには動きのすべては入っていません。一部が止まったままになったり、途中で止まったり、最初に戻るときに飛んだりすることがあります。</target>
+      </trans-unit>
       <trans-unit id="The glTF runtime geometry input changed after fixed-consumer qualification" xml:space="preserve">
         <source>The glTF runtime geometry input changed after fixed-consumer qualification</source>
         <target state="translated">固定の実行先に適合した後でglTFランタイムのジオメトリ入力が変更されました</target>

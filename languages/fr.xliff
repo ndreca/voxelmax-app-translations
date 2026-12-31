@@ -12425,6 +12425,10 @@ Créez une animation et définissez des poses au fil du temps.</target>
         <source>The export frame did not finish rendering.</source>
         <target state="translated">Le rendu de l’image d’exportation n’a pas abouti.</target>
       </trans-unit>
+      <trans-unit id="The file doesn’t hold the whole movement. A part may stand still, stop early or jump when it starts again." xml:space="preserve">
+        <source>The file doesn’t hold the whole movement. A part may stand still, stop early or jump when it starts again.</source>
+        <target state="needs-review-translation">Le fichier ne contient pas tout le mouvement. Une partie peut rester immobile, s’arrêter trop tôt ou sauter quand il recommence.</target>
+      </trans-unit>
       <trans-unit id="The glTF runtime geometry input changed after fixed-consumer qualification" xml:space="preserve">
         <source>The glTF runtime geometry input changed after fixed-consumer qualification</source>
         <target state="translated">L’entrée de géométrie de l’exécution glTF a changé après la qualification du consommateur fixe</target>
