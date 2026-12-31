@@ -13134,9 +13134,9 @@ Create an animation, then set poses over time.</source>
         <target state="needs-review-translation">Voxel Max에서 더 이상 ‘%@’을(를) 읽을 수 없습니다. 접근 권한을 복원하려면 해당 항목이 있는 폴더를 다시 연 다음 다시 시도하십시오.</target>
         <note>Message shown when a scene can’t be moved, exported or shared because Voxel Max lost access to it.</note>
       </trans-unit>
-      <trans-unit id="Voxel Max can’t fit this much movement into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement." xml:space="preserve">
-        <source>Voxel Max can’t fit this much movement into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement.</source>
-        <target state="needs-review-translation">움직임이 너무 많아 Voxel Max에서 glTF 파일에 담을 수 없습니다. 대신 USDZ 또는 DAE로 공유하거나 움직임을 줄이십시오.</target>
+      <trans-unit id="Voxel Max can’t fit the movement of “%@” into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement." xml:space="preserve">
+        <source>Voxel Max can’t fit the movement of “%@” into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement.</source>
+        <target state="needs-review-translation">‘%@’의 움직임이 너무 많아 Voxel Max에서 glTF 파일에 담을 수 없습니다. 대신 USDZ 또는 DAE로 공유하거나 움직임을 줄이십시오.</target>
       </trans-unit>
       <trans-unit id="Voxel Max can’t open this type of file." xml:space="preserve">
         <source>Voxel Max can’t open this type of file.</source>
@@ -17934,6 +17934,12 @@ These files could not be recovered: %@</source>
         <source>&lt;bold&gt;%@&lt;/bold&gt; %@</source>
         <target state="translated">&lt;bold&gt;%@&lt;/bold&gt; %@</target>
       </trans-unit>
+      <trans-unit id="VXSimpleAction.LongOperation.Export.DoneWithoutEffects" xml:space="preserve">
+        <source>&lt;bold&gt;%@&lt;/bold&gt; %@
+Sounds, smoke and reactions stay in Voxel Max. Other programs show the movement.</source>
+        <target state="needs-review-translation">&lt;bold&gt;%@&lt;/bold&gt; %@
+소리, 연기, 반응은 Voxel Max에서만 재생됩니다. 다른 앱에서는 움직임이 표시됩니다.</target>
+      </trans-unit>
       <trans-unit id="VXSimpleAction.LongOperation.Export.ETA" xml:space="preserve">
         <source>Exporting &lt;bold&gt;ETA&lt;/bold&gt;%@</source>
         <target state="translated">내보내는 중 &lt;bold&gt;남은 시간&lt;/bold&gt;%@</target>
@@ -19819,6 +19825,10 @@ These files could not be recovered: %@</source>
       <trans-unit id="VXSimpleAction.ToolTip.LongOperation.Export.Done" xml:space="preserve">
         <source />
         <target state="translated" />
+      </trans-unit>
+      <trans-unit id="VXSimpleAction.ToolTip.LongOperation.Export.DoneWithoutEffects" xml:space="preserve">
+        <source />
+        <target state="needs-review-translation" />
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.LongOperation.Export.ETA" xml:space="preserve">
         <source />
