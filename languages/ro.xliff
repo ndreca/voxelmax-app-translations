@@ -12758,6 +12758,11 @@ Creați o animație, apoi setați posturi în timp.</target>
         <target state="needs-review-translation">Pachetul de traducere nu mai poate fi citit, așa că a fost eliminat.</target>
         <note>Shown at launch when the stored translation pack is damaged or unreadable</note>
       </trans-unit>
+      <trans-unit id="The video’s sounds couldn’t be added." xml:space="preserve">
+        <source>The video’s sounds couldn’t be added.</source>
+        <target state="needs-review-translation">Sunetele videoclipului nu au putut fi adăugate.</target>
+        <note>Export: why an animation didn’t become a video. The pictures were done, but the sounds of the scene couldn’t be put into the file, so no video was kept. It can be exported again.</note>
+      </trans-unit>
       <trans-unit id="The whole selection must fit at unoccupied key times." xml:space="preserve">
         <source>The whole selection must fit at unoccupied key times.</source>
         <target state="translated">Întreaga selecție trebuie să încapă în momente libere pentru chei.</target>
