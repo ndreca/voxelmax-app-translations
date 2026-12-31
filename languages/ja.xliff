@@ -12470,6 +12470,11 @@ Create an animation, then set poses over time.</source>
         <target state="signed-off">翻訳パックを読み込めなくなったため、削除しました。</target>
         <note>Shown at launch when the stored translation pack is damaged or unreadable</note>
       </trans-unit>
+      <trans-unit id="The video’s sounds couldn’t be added." xml:space="preserve">
+        <source>The video’s sounds couldn’t be added.</source>
+        <target state="needs-review-translation">ビデオのサウンドを追加できませんでした。</target>
+        <note>Export: why an animation didn’t become a video. The pictures were done, but the sounds of the scene couldn’t be put into the file, so no video was kept. It can be exported again.</note>
+      </trans-unit>
       <trans-unit id="The whole selection must fit at unoccupied key times." xml:space="preserve">
         <source>The whole selection must fit at unoccupied key times.</source>
         <target state="translated">選択範囲全体が、キーフレームのない時間に収まる必要があります。</target>

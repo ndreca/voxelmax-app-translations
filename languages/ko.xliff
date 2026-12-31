@@ -12470,6 +12470,11 @@ Create an animation, then set poses over time.</source>
         <target state="needs-review-translation">번역 팩을 더 이상 읽을 수 없어 제거되었습니다.</target>
         <note>Shown at launch when the stored translation pack is damaged or unreadable</note>
       </trans-unit>
+      <trans-unit id="The video’s sounds couldn’t be added." xml:space="preserve">
+        <source>The video’s sounds couldn’t be added.</source>
+        <target state="needs-review-translation">비디오의 사운드를 추가할 수 없습니다.</target>
+        <note>Export: why an animation didn’t become a video. The pictures were done, but the sounds of the scene couldn’t be put into the file, so no video was kept. It can be exported again.</note>
+      </trans-unit>
       <trans-unit id="The whole selection must fit at unoccupied key times." xml:space="preserve">
         <source>The whole selection must fit at unoccupied key times.</source>
         <target state="translated">선택 항목 전체가 비어 있는 키 프레임 시간에 들어가야 합니다.</target>
