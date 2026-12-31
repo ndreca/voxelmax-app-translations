@@ -12281,6 +12281,10 @@ Create an animation, then set poses over time.</source>
         <source>The export frame did not finish rendering.</source>
         <target state="translated">내보낼 프레임을 끝까지 렌더링하지 못했습니다.</target>
       </trans-unit>
+      <trans-unit id="The file ends after the longest movement. Shorter loops may jump when it starts again." xml:space="preserve">
+        <source>The file ends after the longest movement. Shorter loops may jump when it starts again.</source>
+        <target state="needs-review-translation">파일은 가장 긴 움직임이 끝나는 곳에서 끝납니다. 다시 시작할 때 더 짧은 루프의 움직임이 튈 수 있습니다.</target>
+      </trans-unit>
       <trans-unit id="The glTF runtime geometry input changed after fixed-consumer qualification" xml:space="preserve">
         <source>The glTF runtime geometry input changed after fixed-consumer qualification</source>
         <target state="translated">고정 소비자 검증 후 glTF 런타임 지오메트리 입력이 변경되었습니다</target>
