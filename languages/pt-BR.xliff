@@ -417,6 +417,11 @@
         <source>%@ · No keys yet</source>
         <target state="translated">%@ · Nenhum quadro principal ainda</target>
       </trans-unit>
+      <trans-unit id="%@ · Offline" xml:space="preserve">
+        <source>%@ · Offline</source>
+        <target state="needs-review-translation">%@ · Off-line</target>
+        <note>Title of a row of scenes while the list on voxelmax.com can't be reached.</note>
+      </trans-unit>
       <trans-unit id="%@ · Unavailable" xml:space="preserve">
         <source>%@ · Unavailable</source>
         <target state="translated">%@ · Indisponível</target>
@@ -6987,11 +6992,6 @@
         <target state="needs-review-translation">Não é possível pré-visualizar este arquivo</target>
         <note>Translation preview: title when a file can't be loaded</note>
       </trans-unit>
-      <trans-unit id="Can’t reach the online Gallery. These scenes are on this device." xml:space="preserve">
-        <source>Can’t reach the online Gallery. These scenes are on this device.</source>
-        <target state="needs-review-translation">Não é possível acessar a Galeria on-line. Estas cenas estão neste dispositivo.</target>
-        <note>Above the animated scenes in New Scene while the list of scenes on voxelmax.com can't be loaded.</note>
-      </trans-unit>
       <trans-unit id="Capture Help (Help, Object Capture)" xml:space="preserve">
         <source>Capture Help</source>
         <target state="translated">Ajuda de captura</target>
@@ -7613,10 +7613,6 @@ Selecione-o na cena ou no Gerenciador de recursos.</target>
       <trans-unit id="Creates a new Voxel Scene" xml:space="preserve">
         <source>Creates a new Voxel Scene</source>
         <target state="translated">Cria uma nova cena de voxels</target>
-      </trans-unit>
-      <trans-unit id="Creates a scene that plays its animation" xml:space="preserve">
-        <source>Creates a scene that plays its animation</source>
-        <target state="translated">Cria uma cena que reproduz sua animação</target>
       </trans-unit>
       <trans-unit id="Crystalize" xml:space="preserve">
         <source>Crystalize</source>
@@ -18040,14 +18036,6 @@ Não foi possível recuperar estes arquivos: %@</target>
         <source>Foundry</source>
         <target state="translated">Foundry</target>
       </trans-unit>
-      <trans-unit id="VXSimpleAction.Import.Restore.Samples" xml:space="preserve">
-        <source>Show Example Scenes</source>
-        <target state="translated">Mostrar cenas de exemplo</target>
-      </trans-unit>
-      <trans-unit id="VXSimpleAction.Import.Show.AnimatedScenesShortcut" xml:space="preserve">
-        <source>Show Animated Scenes Shortcut</source>
-        <target state="translated">Mostrar atalho de cenas animadas</target>
-      </trans-unit>
       <trans-unit id="VXSimpleAction.Import.Samples" xml:space="preserve">
         <source>Example Scenes</source>
         <target state="translated">Cenas de exemplo</target>
@@ -19933,14 +19921,6 @@ Sons, fumaça e reações ficam no Voxel Max. Outros apps mostram o movimento.</
         <target state="translated">💡Arraste o símbolo ⓘ até um item da barra de ferramentas para ver como ele funciona.</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Import.AnimatedScenes" xml:space="preserve">
-        <source />
-        <target state="translated" />
-      </trans-unit>
-      <trans-unit id="VXSimpleAction.ToolTip.Import.Restore.Samples" xml:space="preserve">
-        <source />
-        <target state="translated" />
-      </trans-unit>
-      <trans-unit id="VXSimpleAction.ToolTip.Import.Show.AnimatedScenesShortcut" xml:space="preserve">
         <source />
         <target state="translated" />
       </trans-unit>
