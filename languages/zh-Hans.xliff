@@ -402,6 +402,11 @@
         <source>%@ · No keys yet</source>
         <target state="translated">%@ · 尚无关键帧</target>
       </trans-unit>
+      <trans-unit id="%@ · Offline" xml:space="preserve">
+        <source>%@ · Offline</source>
+        <target state="needs-review-translation">%@ · 离线</target>
+        <note>Title of a row of scenes while the list on voxelmax.com can't be reached.</note>
+      </trans-unit>
       <trans-unit id="%@ · Unavailable" xml:space="preserve">
         <source>%@ · Unavailable</source>
         <target state="translated">%@ · 不可用</target>
@@ -1247,8 +1252,8 @@
         <note>Name of a part, group or clip in the bundled scenes; numbers after it are kept. Context: Animated Scenes: Heavy Bag › Aerial 1; Animated Scenes: Heavy Bag › Aerial 2; Animated Scenes: Heavy Bag › Head</note>
       </trans-unit>
       <trans-unit id="BundledName.Ancient Temple" xml:space="preserve">
-        <source>Ancient Temple</source>
-        <target state="translated">古代神庙</target>
+        <source>Ancient</source>
+        <target state="needs-review-translation">古代</target>
         <note>Name of a part, group or clip in the bundled scenes; numbers after it are kept. Context: Example Models</note>
       </trans-unit>
       <trans-unit id="BundledName.Arm" xml:space="preserve">
@@ -1367,8 +1372,8 @@
         <note>Name of a part, group or clip in the bundled scenes; numbers after it are kept. Context: Animated Scenes: Robot Workcell › Control cabinet</note>
       </trans-unit>
       <trans-unit id="BundledName.Camera" xml:space="preserve">
-        <source>Camera</source>
-        <target state="translated">相机</target>
+        <source>Shiny Camera</source>
+        <target state="needs-review-translation">闪亮相机</target>
         <note>Name of a part, group or clip in the bundled scenes; numbers after it are kept. Context: Example Models</note>
       </trans-unit>
       <trans-unit id="BundledName.Chameleon Branch" xml:space="preserve">
@@ -1827,8 +1832,8 @@
         <note>Name of a part, group or clip in the bundled scenes; numbers after it are kept. Context: Example Models</note>
       </trans-unit>
       <trans-unit id="BundledName.PacManArcade" xml:space="preserve">
-        <source>PacManArcade</source>
-        <target state="translated">Pac-Man 街机</target>
+        <source>Video Games</source>
+        <target state="needs-review-translation">电子游戏</target>
         <note>Name of a part, group or clip in the bundled scenes; numbers after it are kept. Context: Example Models</note>
       </trans-unit>
       <trans-unit id="BundledName.Pallet" xml:space="preserve">
@@ -1997,8 +2002,8 @@
         <note>Name of a part, group or clip in the bundled scenes; numbers after it are kept. Context: Animated Scenes: Tidepool Octopus › Scallop 1; Animated Scenes: Tidepool Octopus › Scallop 2; Animated Scenes: Tidepool Octopus › Shells</note>
       </trans-unit>
       <trans-unit id="BundledName.SciFiCorridor" xml:space="preserve">
-        <source>SciFiCorridor</source>
-        <target state="translated">科幻走廊</target>
+        <source>Star Ship Corridor</source>
+        <target state="needs-review-translation">飞船走廊</target>
         <note>Name of a part, group or clip in the bundled scenes; numbers after it are kept. Context: Example Models</note>
       </trans-unit>
       <trans-unit id="BundledName.ScreenBody" xml:space="preserve">
@@ -2242,8 +2247,8 @@
         <note>Name of a part, group or clip in the bundled scenes; numbers after it are kept. Context: Animated Scenes: Robot Workcell › Arm</note>
       </trans-unit>
       <trans-unit id="BundledName.TurtleIsland" xml:space="preserve">
-        <source>TurtleIsland</source>
-        <target state="translated">海龟岛</target>
+        <source>Super Mario Turtle Island</source>
+        <target state="needs-review-translation">超级马力欧海龟岛</target>
         <note>Name of a part, group or clip in the bundled scenes; numbers after it are kept. Context: Example Models</note>
       </trans-unit>
       <trans-unit id="BundledName.Upper Arm" xml:space="preserve">
@@ -6916,11 +6921,6 @@
         <target state="needs-review-translation">无法预览此文件</target>
         <note>Translation preview: title when a file can't be loaded</note>
       </trans-unit>
-      <trans-unit id="Can’t reach the online Gallery. These scenes are on this device." xml:space="preserve">
-        <source>Can’t reach the online Gallery. These scenes are on this device.</source>
-        <target state="needs-review-translation">无法连接到在线图库。这些场景存储在此设备上。</target>
-        <note>Above the animated scenes in New Scene while the list of scenes on voxelmax.com can't be loaded.</note>
-      </trans-unit>
       <trans-unit id="Capture Help (Help, Object Capture)" xml:space="preserve">
         <source>Capture Help</source>
         <target state="translated">捕捉帮助</target>
@@ -7526,10 +7526,6 @@ Select it in the scene or the Asset Manager.</source>
       <trans-unit id="Creates a new Voxel Scene" xml:space="preserve">
         <source>Creates a new Voxel Scene</source>
         <target state="translated">创建新的体素场景</target>
-      </trans-unit>
-      <trans-unit id="Creates a scene that plays its animation" xml:space="preserve">
-        <source>Creates a scene that plays its animation</source>
-        <target state="translated">创建会播放动画的场景</target>
       </trans-unit>
       <trans-unit id="Crystalize" xml:space="preserve">
         <source>Crystalize</source>
@@ -13148,9 +13144,9 @@ Create an animation, then set poses over time.</source>
         <target state="needs-review-translation">Voxel Max 无法再读取“%@”。请重新打开包含它的文件夹以恢复访问权限，然后再试一次。</target>
         <note>Message shown when a scene can’t be moved, exported or shared because Voxel Max lost access to it.</note>
       </trans-unit>
-      <trans-unit id="Voxel Max can’t fit the movement of “%@” into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement." xml:space="preserve">
-        <source>Voxel Max can’t fit the movement of “%@” into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement.</source>
-        <target state="needs-review-translation">“%@”的运动过多，Voxel Max 无法将其放入 glTF 文件。请改用 USDZ 或 DAE 格式共享，或减少运动。</target>
+      <trans-unit id="Voxel Max can’t fit this much movement into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement." xml:space="preserve">
+        <source>Voxel Max can’t fit this much movement into a glTF file. Share it as USDZ or DAE instead, or remove some of the movement.</source>
+        <target state="needs-review-translation">运动过多，Voxel Max 无法将其放入 glTF 文件。请改用 USDZ 或 DAE 格式共享，或减少运动。</target>
       </trans-unit>
       <trans-unit id="Voxel Max can’t open this type of file." xml:space="preserve">
         <source>Voxel Max can’t open this type of file.</source>
@@ -17896,14 +17892,6 @@ These files could not be recovered: %@</source>
         <source>Foundry</source>
         <target state="translated">Foundry</target>
       </trans-unit>
-      <trans-unit id="VXSimpleAction.Import.Restore.Samples" xml:space="preserve">
-        <source>Show Example Scenes</source>
-        <target state="translated">显示示例场景</target>
-      </trans-unit>
-      <trans-unit id="VXSimpleAction.Import.Show.AnimatedScenesShortcut" xml:space="preserve">
-        <source>Show Animated Scenes Shortcut</source>
-        <target state="translated">显示“动画场景”快捷入口</target>
-      </trans-unit>
       <trans-unit id="VXSimpleAction.Import.Samples" xml:space="preserve">
         <source>Example Scenes</source>
         <target state="translated">示例场景</target>
@@ -19789,14 +19777,6 @@ Sounds, smoke and reactions stay in Voxel Max. Other programs show the movement.
         <target state="translated">💡将 ⓘ 符号拖放到任一工具栏项目上，即可查看其用法。</target>
       </trans-unit>
       <trans-unit id="VXSimpleAction.ToolTip.Import.AnimatedScenes" xml:space="preserve">
-        <source />
-        <target state="translated" />
-      </trans-unit>
-      <trans-unit id="VXSimpleAction.ToolTip.Import.Restore.Samples" xml:space="preserve">
-        <source />
-        <target state="translated" />
-      </trans-unit>
-      <trans-unit id="VXSimpleAction.ToolTip.Import.Show.AnimatedScenesShortcut" xml:space="preserve">
         <source />
         <target state="translated" />
       </trans-unit>
