@@ -6987,6 +6987,11 @@
         <target state="needs-review-translation">Vorschau dieser Datei nicht möglich</target>
         <note>Translation preview: title when a file can't be loaded</note>
       </trans-unit>
+      <trans-unit id="Can’t reach the online Gallery. These scenes are on this device." xml:space="preserve">
+        <source>Can’t reach the online Gallery. These scenes are on this device.</source>
+        <target state="needs-review-translation">Die Online-Galerie ist nicht erreichbar. Diese Szenen sind auf diesem Gerät.</target>
+        <note>Above the animated scenes in New Scene while the list of scenes on voxelmax.com can't be loaded.</note>
+      </trans-unit>
       <trans-unit id="Capture Help (Help, Object Capture)" xml:space="preserve">
         <source>Capture Help</source>
         <target state="translated">Hilfe zur Erfassung</target>
