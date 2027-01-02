@@ -119,7 +119,7 @@
         <note>Privacy - Camera Usage Description</note>
       </trans-unit>
       <trans-unit id="NSHumanReadableCopyright" xml:space="preserve">
-        <source>Copyright © 2020 Voxel Max. All rights reserved.</source>
+        <source>Copyright © 2027 Voxel Max. All rights reserved.</source>
         <target state="new" />
         <note>Copyright (human-readable)</note>
       </trans-unit>
